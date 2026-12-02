@@ -3,7 +3,7 @@
         \begin{column}{0.5\textwidth}
             \begin{itemize}
                 \item \hyperlink{EMsystems}{Sistemi EM},  
-            \end{itemize}<++>
+            \end{itemize}
         \end{column}
         \begin{column}{0.5\textwidth}
             
@@ -209,16 +209,278 @@ Poich\'e $\frac{E_b}{A}=\frac{T}{A}+\frac{V}{A}\simeq -16~\mathrm{MeV}$, schemat
 \item \textbf{Espressione generale di $dt/d\tau_{\rm p}$ in RG.} Poniamo $\sigma=+1$ per la segnatura $(+---)$ e $\sigma=-1$ per $(-+++)$. Dalla normalizzazione $g_{\mu\nu}u_{\rm p}^\mu u_{\rm p}^\nu=\sigma c^2$ segue, scegliendo $t$ crescente lungo la traiettoria, $q_{\rm p}=\frac{dt}{d\tau_{\rm p}}=\left[\sigma\left(g_{00}+2g_{0i}\frac{v_{\rm p}^i}{c}+g_{ij}\frac{v_{\rm p}^iv_{\rm p}^j}{c^2}\right)\right]^{-1/2}$. La metrica \'e valutata sulla traiettoria della particella. La stessa formula vale per l'osservatore, sostituendo $\vec v_{\rm p}$ con $\vec v_{\rm o}$ e valutando la metrica sulla sua traiettoria. Vale anche per metriche dipendenti dal tempo e moti accelerati.
 \item \textbf{Osservatore fermo nelle coordinate.} Per un osservatore con $x_{\rm o}^i=\mathrm{costante}$, in una regione dove questa traiettoria \'e temporale: $\vec v_{\rm o}=0$, $d\tau_{\rm o}=\sqrt{|g_{00}|}\,dt$, $U_{\rm o}^\mu=\frac{1}{\sqrt{|g_{00}|}}(c,\vec 0)$. Il suo tempo proprio coincide con $t$ quando $|g_{00}|=1$. Per una particella in movimento, invece, $d\tau_{\rm p}/dt$ dipende anche dalla sua velocit\'a, secondo la formula precedente.
 \item \textbf{Velocit\'a fisica della particella rispetto all'osservatore.} Quando le due traiettorie si incontrano, confrontiamo le quadrivelocit\'a nello stesso evento. Il fattore di Lorentz relativo \'e $\Gamma_{\rm rel}=\frac{\sigma}{c^2}g_{\mu\nu}u_{\rm p}^\mu U_{\rm o}^\nu=\frac{1}{\sqrt{1-V_{\rm rel}^2/c^2}}$. $V_{\rm rel}$ \'e la velocit\'a fisica misurata localmente dall'osservatore. Nel suo riferimento ortonormale: $U_{\rm o}^{\hat a}=(c,\vec 0)$, $u_{\rm p}^{\hat a}=\Gamma_{\rm rel}(c,\vec V_{\rm rel})$. In generale $\Gamma_{\rm rel}$ e $q_{\rm p}=dt/d\tau_{\rm p}$ sono quantit\'a diverse. In RS, in un sistema inerziale solidale con l'osservatore, coincidono: $q_{\rm p}=\Gamma_{\rm rel}$. 
+    \item \textbf{Derivata covariante: regola mnemonica.}
+\emph{Parziale, pi\'u per gli indici alti, meno per gli indici bassi}:
+un termine con $\Gamma$ per ciascun indice del tensore.
+\[
+\begin{aligned}
+\nabla_\rho f
+&=\partial_\rho f,\\
+\nabla_\rho V^\mu
+&=\partial_\rho V^\mu
+ +\Gamma^\mu{}_{\rho\lambda}V^\lambda,\\
+\nabla_\rho\omega_\nu
+&=\partial_\rho\omega_\nu
+ -\Gamma^\lambda{}_{\rho\nu}\omega_\lambda,\\
+\nabla_\rho T^\mu{}_\nu
+&=\partial_\rho T^\mu{}_\nu
+ +\Gamma^\mu{}_{\rho\lambda}T^\lambda{}_\nu
+ -\Gamma^\lambda{}_{\rho\nu}T^\mu{}_\lambda.
+\end{aligned}
+\]
+L'indice di derivazione $\rho$ compare sempre in basso nella $\Gamma$.
+L'indice corretto viene sostituito nel tensore dall'indice sommato
+$\lambda$ e compare nella $\Gamma$ mantenendo la posizione alta o bassa.
+I segni non dipendono dalla segnatura e assicurano che le correzioni
+si cancellino nella derivata di uno scalare:
+\[
+\nabla_\rho(\omega_\mu V^\mu)
+=\partial_\rho(\omega_\mu V^\mu).
+\]
     \end{itemize}
 \end{frame}
 
+\begin{frame}[t]{Forma covariante del fluido perfetto in RS}
+\small\raggedright
+Poniamo $c=1$: $\varepsilon$ e $P$ sono, rispettivamente,
+la densit\'a di energia e la pressione nel sistema comovente.
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.48\textwidth}
+\textbf{Segnatura $(+---)$}
+\[
+\begin{gathered}
+u^\mu u_\mu=+1.
+\end{gathered}
+\]
+\[
+\boxed{
+T^{\mu\nu}=(\varepsilon+P)u^\mu u^\nu-P\eta^{\mu\nu}
+}
+\]
+Nel sistema comovente $u^\mu=(1,0,0,0)$:
+\[
+\begin{aligned}
+T^{00}&=(\varepsilon+P)-P(+1)=\varepsilon,\\
+T^{ii}&=-P(-1)=P.
+\end{aligned}
+\]
+\end{column}
+\begin{column}{0.48\textwidth}
+\textbf{Segnatura $(-+++)$}
+\[
+\begin{gathered}
+u^\mu u_\mu=-1.
+\end{gathered}
+\]
+\[
+\boxed{
+T^{\mu\nu}=(\varepsilon+P)u^\mu u^\nu+P\eta^{\mu\nu}
+}
+\]
+Nel sistema comovente $u^\mu=(1,0,0,0)$:
+\[
+\begin{aligned}
+T^{00}&=(\varepsilon+P)+P(-1)=\varepsilon,\\
+T^{ii}&=+P(+1)=P.
+\end{aligned}
+\]
+\end{column}
+\end{columns}
+In entrambe le convenzioni:
+$T^{0i}=T^{i0}=0$ e $T^{ij}=0$ per $i\ne j$.
+Qui $i,j=1,2,3$; in $T^{ii}$ \textbf{non} si somma su $i$.
+
+\textbf{Conservazione energia-impulso in RS}.
+Con segnatura $(+---)$, $u^\mu u_\mu=1$. La quadrivelocit\'a $u^\mu$ \'e tangente alla traiettoria di un elemento di fluido e individua la sua \textbf{direzione temporale}. Per il vettore $F^\nu\equiv\partial_\mu T^{\mu\nu}$ definiamo $\Pi_\parallel^\alpha{}_\nu=u^\alpha u_\nu$, $\Delta^\alpha{}_\nu=\delta^\alpha{}_\nu-u^\alpha u_\nu$. La decomposizione temporale e spaziale \'e $F^\alpha=\underbrace{u^\alpha(u_\nu F^\nu)}_{\text{parte parallela}}+\underbrace{\Delta^\alpha{}_\nu F^\nu}_{\text{parte ortogonale}}$.
+Nel riferimento inerziale \textbf{istantaneamente comovente}, nel punto: $u^\mu=(1,0,0,0)$, $\Pi_\parallel^\alpha{}_\nu=\operatorname{diag}(1,0,0,0)$, $\Delta^\alpha{}_\nu=\operatorname{diag}(0,1,1,1)$.
+\begin{itemize}
+\item $u_\nu F^\nu=0$ seleziona il \textbf{bilancio energetico}: una equazione.
+\item $\Delta^\alpha{}_\nu F^\nu=0$ seleziona il \textbf{bilancio dell'impulso}
+nello spazio del fluido: tre equazioni indipendenti.
+\end{itemize}
+\end{frame}
 \begin{frame}{Solution of Einstein Eq.}
     \begin{itemize}
         \item Sch metric outside a static spherical star.
         \item Kerr metric outside rotating BH
         \item Einstein equation for interior solution of a spherically static star: Oppenheimer-Volkoff eqs. (numerically solved)
-
     \end{itemize}
+\end{frame}
+
+\begin{frame}[t]{Eulero relativistica: segnature e limite classico}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+\setlength{\abovedisplayshortskip}{1pt}
+\setlength{\belowdisplayshortskip}{2pt}
+Fluido perfetto senza forze esterne, $x^0=ct$.
+$\sigma=+1$ per $(+---)$, $\sigma=-1$ per $(-+++)$;
+$u_\mu u^\mu=\sigma c^2$.
+Poniamo $w=\varepsilon+P$, $D=u^\mu\partial_\mu=d/d\tau$ lungo il fluido,
+$\theta=\partial_\mu u^\mu$, $a^\alpha=Du^\alpha$.
+\[
+T^{\mu\nu}=\frac{w}{c^2}u^\mu u^\nu-\sigma P\eta^{\mu\nu},
+\qquad
+\Delta^{\alpha\nu}=\eta^{\alpha\nu}
+-\sigma\frac{u^\alpha u^\nu}{c^2}.
+\]
+\begin{columns}[T,onlytextwidth]
+\begin{column}{.52\textwidth}
+\raggedright
+\textbf{1. Conservazione e proiezione.}
+La regola del prodotto fornisce
+\[
+\begin{aligned}
+0=\partial_\mu T^{\mu\nu}
+&=\frac{u^\nu}{c^2}(Dw+w\theta)\\
+&\quad+\frac{w}{c^2}a^\nu-\sigma\partial^\nu P.
+\end{aligned}
+\]
+Da $D(u_\mu u^\mu)=2u_\mu a^\mu=0$,
+il proiettore soddisfa $\Delta u=0$ e $\Delta a=a$.
+Quindi
+\[
+\begin{aligned}
+0&=\Delta^\alpha{}_\nu\partial_\mu T^{\mu\nu}\\
+ &=\frac{w}{c^2}a^\alpha
+ -\sigma\Delta^{\alpha\nu}\partial_\nu P,
+\end{aligned}
+\]
+\[
+\boxed{\frac{\varepsilon+P}{c^2}a^\alpha
+=\sigma\Delta^{\alpha\nu}\partial_\nu P}.
+\]
+L'ortogonalit\'a a $u$ lascia \textbf{tre equazioni indipendenti}.
+\end{column}
+\begin{column}{.45\textwidth}
+\raggedright
+\textbf{2. I segni nella legge del moto.}
+\[
+\begin{array}{c|c}
+\text{segnatura}&(w/c^2)a^\alpha\\ \hline
+(+---)&+\Delta^{\alpha\nu}\partial_\nu P\\[2pt]
+(-+++)&-\Delta^{\alpha\nu}\partial_\nu P
+\end{array}
+\]
+Nel comovente $\sigma\Delta^{ij}=-\delta^{ij}$:
+il gradiente accelera verso pressioni minori.
+\textbf{3. Limite non relativistico.}
+Per $v\ll c$, con $\rho$ densit\'a di massa propria,
+$\varepsilon=\rho c^2+\varepsilon_{\rm int}$
+e $P,\varepsilon_{\rm int}\ll\rho c^2$, con
+$D_t=\partial_t+\mathbf v\cdot\boldsymbol\nabla$ e
+$u^\mu=\gamma(c,\mathbf v)$,
+\[
+\begin{aligned}
+D&=\gamma D_t\longrightarrow D_t,\\
+a^i&=\gamma D_t(\gamma v^i)
+\longrightarrow D_tv^i,\\
+\frac{w}{c^2}&\longrightarrow\rho,\\
+\sigma\Delta^{i\nu}\partial_\nu P
+&\longrightarrow-\partial_iP.
+\end{aligned}
+\]
+\end{column}
+\end{columns}
+\[
+\boxed{\rho\left[\partial_t\mathbf v
++(\mathbf v\cdot\boldsymbol\nabla)\mathbf v\right]
+=-\boldsymbol\nabla P}
+\qquad\text{(Eulero classica).}
+\]
+\end{frame}
+
+\begin{frame}{Fluido perfetto in RG}
+    \begin{itemize}
+        \item In uno spaziotempo curvo, con la \emph{stessa} convenzione $+---$: $T^{\mu\nu}=(\varepsilon+P)u^\mu u^\nu-Pg^{\mu\nu}$. Le equazioni di bilancio sono $\nabla_\mu T^{\mu\nu}=0$, $\nabla_\mu(n_Bu^\mu)=0$. Nel riferimento localmente ortonormale comovente, la metrica \'e minkowskiana e $T^{\hat\mu\hat\nu}=\operatorname{diag}(\varepsilon,P,P,P)$. I \emph{componenti coordinati} $T^{\mu\nu}$, invece, dipendono dalla metrica e non coincidono in generale con questi quattro numeri.
+        \item \textbf{Regola mnemonica:} il termine $Pg^{\mu\nu}$ ha segno opposto al segno temporale della metrica; il termine con $u^\mu u^\nu$ resta positivo: $T^{\mu\nu}=\frac{\varepsilon+P}{c^2}u^\mu u^\nu-\sigma Pg^{\mu\nu}$, $\sigma=\begin{cases}
++1 & (+---),\\
+-1 & (-+++),
+\end{cases}$, $u_\mu u^\mu=\sigma c^2$.
+\textbf{Controllo:} nel riferimento ortonormale comovente, per entrambe le segnature, $T^{\hat\mu\hat\nu}=\operatorname{diag}(\varepsilon,P,P,P)$.
+\item Fluido statico in metrica sferica $(+---)$. Con $ds^2=e^{2\nu}dt^2-e^{2\lambda}dr^2-r^2d\Omega^2$, il fluido \'e fermo nelle coordinate statiche: $u^\mu=e^{-\nu}(1,0,0,0)$. Pertanto $\begin{aligned}
+T^{tt}&=(\varepsilon+P)e^{-2\nu}-Pe^{-2\nu}=\varepsilon e^{-2\nu},\\
+T^{rr}&=-Pg^{rr}=Pe^{-2\lambda},\\
+T^{\theta\theta}&=\frac P{r^2},\qquad
+T^{\phi\phi}=\frac P{r^2\sin^2\theta}.
+\end{aligned}$. La forma \emph{mista} \'e particolarmente semplice: $T^\mu{}_{\nu}=\operatorname{diag}(\varepsilon,-P,-P,-P)$. Questo chiarisce perch\'e non si deve scrivere $T^{rr}=P$ in coordinate Schwarzschild: \'e vero solo in una base ortonormale.
+\item Osservatore generico e energia misurata. 
+Sia $w^\mu$ la quadrivelocit\'a di un osservatore ($w^\mu w_\mu=1$). La densit\'a di energia che misura \'e $\varepsilon_{(w)}=T_{\mu\nu}w^\mu w^\nu$. Per il fluido perfetto: $\varepsilon_{(w)}=(\varepsilon+P)(u\cdot w)^2-P$. Se $w^\mu=u^\mu$ (comovente), $u\cdot w=1$ e $\varepsilon_{(u)}=\varepsilon$.La densit\'a di energia e la pressione termodinamiche sono scalari \emph{propri} del fluido; in un altro riferimento la combinazione degli elementi del tensore rappresenta energia, impulsi e flussi misurati.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[t]{Equazione di Eulero in RG: derivazione covariante}
+\small\raggedright
+Fluido perfetto senza forze esterne, in uno spaziotempo generico; connessione di Levi-Civita, $\nabla_\rho g^{\mu\nu}=0$.$\sigma=+1$ per $(+---)$, $\sigma=-1$ per $(-+++)$; $u_\mu u^\mu=\sigma c^2$. $T^{\mu\nu}=\frac{\varepsilon+P}{c^2}u^\mu u^\nu-\sigma Pg^{\mu\nu}$, $D=u^\mu\nabla_\mu$, $\theta=\nabla_\mu u^\mu,\quad a^\alpha=Du^\alpha$.
+\begin{columns}[T,onlytextwidth]
+\begin{column}{.52\textwidth}
+\raggedright
+\textbf{1. Sviluppo della conservazione.}
+Regola del prodotto e $\nabla g=0$ danno
+\[
+\begin{aligned}
+0=\nabla_\mu T^{\mu\nu}
+&=\frac{u^\nu}{c^2}\big[D(\varepsilon+P)\\
+&\qquad\quad+(\varepsilon+P)\theta\big]\\
+&\quad+\frac{\varepsilon+P}{c^2}a^\nu
+-\sigma\nabla^\nu P.
+\end{aligned}
+\]
+Per lo scalare $P$, $\nabla_\nu P=\partial_\nu P$.
+Normalizzazione e $\nabla g=0$ danno
+\[
+0=D(u_\mu u^\mu)=2u_\mu a^\mu.
+\]
+\textbf{2. Proiezione nello spazio del fluido.}
+\[
+\Delta^\alpha{}_\nu
+=\delta^\alpha{}_\nu-\sigma\frac{u^\alpha u_\nu}{c^2},
+\quad\Delta u=0,\quad\Delta a=a.
+\]
+\[
+\begin{aligned}
+0&=\Delta^\alpha{}_\nu\nabla_\mu T^{\mu\nu}\\
+ &=\frac{\varepsilon+P}{c^2}a^\alpha
+-\sigma\Delta^{\alpha\nu}\nabla_\nu P.
+\end{aligned}
+\]
+Sono \textbf{tre equazioni indipendenti}, ortogonali a $u$.
+\end{column}
+\begin{column}{.45\textwidth}
+\raggedright
+\textbf{3. Equazione di Eulero relativistica.}
+Con $\Delta^{\alpha\nu}=g^{\alpha\nu}
+-\sigma u^\alpha u^\nu/c^2$,
+\[
+\boxed{\frac{\varepsilon+P}{c^2}a^\alpha
+=\sigma\Delta^{\alpha\nu}\nabla_\nu P}.
+\]
+\[
+\begin{array}{c|c}
+\text{segnatura}&[(\varepsilon+P)/c^2]a^\alpha\\ \hline
+(+---)&+\Delta^{\alpha\nu}\nabla_\nu P\\[2pt]
+(-+++)&-\Delta^{\alpha\nu}\nabla_\nu P
+\end{array}
+\]
+\textbf{Dove entra la connessione?}
+\[
+\begin{aligned}
+a^\alpha
+&=u^\mu\nabla_\mu u^\alpha\\
+&=\frac{du^\alpha}{d\tau}
++\Gamma^\alpha{}_{\mu\nu}u^\mu u^\nu.
+\end{aligned}
+\]
+La densit\'a inerziale \'e $(\varepsilon+P)/c^2$.
+\textbf{Nel comovente ortonormale},
+$\sigma\Delta^{\hat i\hat j}=-\delta^{ij}$:
+\[
+\boxed{\frac{\varepsilon+P}{c^2}a^{\hat i}
+=-\partial_{\hat i}P}.
+\]
+Il fluido accelera verso pressioni minori.
+\end{column}
+\end{columns}
 \end{frame}
 
 \begin{frame}{EOS e materia fortemente degenere}\frameinlbftrue

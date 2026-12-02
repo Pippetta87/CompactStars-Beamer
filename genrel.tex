@@ -18,7 +18,7 @@ Per uno studio futuro seguirei questi riferimenti.
 \item Coordinate $x^\mu=(t,x,y,z)$; indici greci $0,1,2,3$, latini spaziali $1,2,3$; somma su indici ripetuti.
 \item \textbf{Convenzione di questi appunti:} segnatura $+---$ (why??); $c=1$ e, dalla sezione sulle TOV, spesso $G=1$; metriche e formule del libro vanno tradotte dalla segnatura $-+++$. 
 \item Tempo proprio di una traiettoria materiale: $d\tau^2=g_{\mu\nu}dx^\mu dx^\nu>0$, $u^\mu=dx^\mu/d\tau$, $u^\mu u_\mu=1$.
-\item Si indicano con $\varepsilon$ la densita' di energia \emph{locale} e con $P$ la pressione isotropa \emph{locale}; entrambe sono scalari nel sistema comovente.
+\item Si indicano con $\varepsilon$ la densit\'a di energia \emph{locale} e con $P$ la pressione isotropa \emph{locale}; entrambe sono scalari nel sistema comovente.
 \end{itemize}
  \end{frame}
 
@@ -91,7 +91,7 @@ rimangono invariate.
             \item Un fotone ha quadrimpulso $\tensor{p}{^{\mu}}=\hbar\tensor{k}{^{\mu}}$, $\tensor{p}{^{\mu}}\tensor{p}{_{\mu}}=0$. Un osservatore con quadrivelocit\'a $\tensor{u}{^{\mu}}$ misura energia $E_{obs}=-\tensor{p}{_{\mu}}\tensor{u}{^{\mu}}$, quindi $\omega_{obs}=-\tensor{k}{_{\mu}}\tensor{u}{^{\mu}}$.
             \item Fotone emesso in $(e)$, rilevato in $(d)$: $\frac{\nu_d}{\nu_e}=\frac{(\tensor{p}{_{\mu}}\tensor{u}{^{\mu}})_d}{(\tensor{p}{_{\mu}}\tensor{u}{^{\mu}})_e}$.
             \item Fotone lungo $+x$: nel SI in cui $(e)$ \'e fermo $\tensor{p}{^{\mu}}=(\frac{E_e}{c},\frac{E_e}{c},0,0)$. Rivelatore si allontana con $v>0$: $\tensor{u}{_d^{\mu}}=\gamma(c,v,0,0)$, $\gamma=\frac{1}{\sqrt{1-\frac{v^2}{c^2}}}$. La frequenza misurata dal rivelatore si ottiene da $E_d=-\tensor{p}{_{\mu}}\tensor{u}{^{\mu}}=\gamma E_e(1-\frac{v}{c})$: $\frac{\nu_d}{\nu_e}=\gamma(1-\frac{v}{c})=\sqrt{\frac{1-\frac{v}{c}}{1+\frac{v}{c}}}$ - formula esatta Doppler longitudinale.
-            \item $\lambda=\frac{\nu}{c}$: per le lunghezze d'onda misurate misurate nei riferimenti locali $\frac{\lambda_d}{\lambda_e}=\sqrt{\frac{1+\frac{v}{c}}{1-\frac{v}{c}}}$, per $\frac{v}{c}\ll1$ $\frac{\lambda_d}{\lambda_e}\approx1+\frac{v}{c}+O(\frac{v^2}{c^2})$ quindi $\frac{\Delta \lambda}{\lambda_e}\approx \frac{v}{c}$. 
+            \item $\lambda=\frac{c}{\nu}$: per le lunghezze d'onda misurate misurate nei riferimenti locali $\frac{\lambda_d}{\lambda_e}=\sqrt{\frac{1+\frac{v}{c}}{1-\frac{v}{c}}}$, per $\frac{v}{c}\ll1$ $\frac{\lambda_d}{\lambda_e}\approx1+\frac{v}{c}+O(\frac{v^2}{c^2})$ quindi $\frac{\Delta \lambda}{\lambda_e}\approx \frac{v}{c}$. 
         \end{itemize}
 \end{frame}
 
@@ -104,10 +104,10 @@ Luce emessa dal fondo del razzo fermo e ricevuta all'altra estremit\'a in alto i
 \end{itemize}
 Poich\'e ($\nu=c/\lambda$) $N\approx1+\frac{\Phi}{c^2}$, $\tensor{u}{^{\mu}}=\frac{c}{N}\tensor{\xi}{^{\mu}}$, $N=\sqrt{|\tensor{g}{_{00}}|}$, $\frac{\nu_d}{\nu_e}=\frac{(\tensor{p}{_{\mu}}\tensor{u}{^{\mu}})_d}{(\tensor{p}{_{\mu}}\tensor{u}{^{\mu}})_e}=\frac{\frac{c}{N_d}(\tensor{p}{_{\mu}}\tensor{\xi}{^{\mu}})_d}{\frac{c}{N_e}(\tensor{p}{_{\mu}}\tensor{\xi}{^{\mu}})_e}\frac{N_e}{N_d}$: $\frac{\nu_d}{\nu_e}\simeq 1-\frac{\Delta\Phi}{c^2}$, $z\equiv\frac{\lambda_d-\lambda_e}{\lambda_e}\simeq\frac{\Delta\Phi}{c^2}$. Per luce emessa dalla superficie $R$ e ricevuta all'infinito, $\Phi(R)=-GM/R$ e $\Phi(\infty)=0$: $z\simeq\frac{GM}{Rc^2}$ (solo campo debole).
 \begin{itemize}
-    \item Nel SR istantaneamente solidale con obs $\tensor{u'}{^{\mu}}=(c,0,0,0)$ e quadrimpulso particella $\tensor{p'}{^{\mu}}=(\frac{E'}{c},\vec{p'})$: $E'=c\tensor{p'}{^0}$.
-    \item $E_{obs}=E'=c\tensor{p'}{^0}$.
-    \item $\tensor{p'}{_{\mu}}\tensor{u'}{^{\mu}}=(-\frac{E'}{c})c+0=-E'$, $\tensor{p'}{_{\mu}}=\tensor{\eta}{_{\mu\nu}}\tensor{p'}{^{\nu}}$.
-    \item Infatti ritroviamo la formula di trasformazione $E_{obs}=-\tensor{p}{_{_\mu}}\tensor{u}{^{\mu}}=-[-\frac{E}{c}\gamma c+\gamma\scap{p}{v}]=\gamma(E-\scap{p}{v})$. 
+    \item Nel SR istantaneamente solidale con obs $\tensor{{u'}}{^{\mu}}=(c,0,0,0)$ e quadrimpulso particella $\tensor{{p'}}{^{\mu}}=(\frac{E'}{c},\vec{p'})$: $E'=c\tensor{{p'}}{^0}$.
+    \item $E_{obs}=E'=c\tensor{{p'}}{^0}$.
+    \item $\tensor{{p'}}{_{\mu}}\tensor{{u'}}{^{\mu}}=(-\frac{E'}{c})c+0=-E'$, $\tensor{{p'}}{_{\mu}}=\tensor{\eta}{_{\mu\nu}}\tensor{{p'}}{^{\nu}}$.
+    \item Infatti ritroviamo la formula di trasformazione $E_{obs}=-\tensor{p}{_{\mu}}\tensor{u}{^{\mu}}=-[-\frac{E}{c}\gamma c+\gamma\scap{p}{v}]=\gamma(E-\scap{p}{v})$. 
 \end{itemize}
 RedShift gravitazionale:
 \begin{itemize}
@@ -144,12 +144,12 @@ Quindi
 \[
 \mathbf a=-\frac{m_{\rm g}}{m_{\rm i}}\boldsymbol\nabla\Phi.
 \]
-Se la caduta libera e' universale, il rapporto $m_g/m_i$ e' lo stesso per tutti i corpi; scegliendo unita' coerenti, $m_g=m_i$.
+Se la caduta libera \'e universale, il rapporto $m_g/m_i$ \'e lo stesso per tutti i corpi; scegliendo unit\'a coerenti, $m_g=m_i$.
 \end{column}
 \begin{column}{0.49\textwidth}
 \textbf{WEP:} corpi di prova con condizioni iniziali uguali seguono la stessa traiettoria in caduta libera, indipendentemente dalla composizione.
 \medskip
-La traiettoria e' caratterizzata dalla geometria, non dalla massa del corpo di prova.
+La traiettoria \'e caratterizzata dalla geometria, non dalla massa del corpo di prova.
 \medskip
 \textit{Ipotesi:} corpo di prova, effetti mareali e di spin trascurabili.
 \end{column}
@@ -165,7 +165,7 @@ La traiettoria e' caratterizzata dalla geometria, non dalla massa del corpo di p
  g_{\mu\nu}(p)=\eta_{\mu\nu},\qquad \partial_\alpha g_{\mu\nu}(p)=0,
 \]
 ma in generale $\partial_\alpha\partial_\beta g_{\mu\nu}(p)\ne0$: la curvatura e gli effetti mareali restano osservabili in regioni finite.
-\item \textbf{SEP (forte):} estensione degli esperimenti locali anche a sistemi autogravitanti e a esperimenti gravitazionali; richiesta piu' forte dell'EEP. Per le stelle compatte l'energia di legame gravitazionale puo' essere importante: distinguere WEP, EEP e SEP evita identificazioni improprie. Formulazione utilizzata da Clifford Will:
+\item \textbf{SEP (forte):} estensione degli esperimenti locali anche a sistemi autogravitanti e a esperimenti gravitazionali; richiesta piu' forte dell'EEP. Per le stelle compatte l'energia di legame gravitazionale pu\'o essere importante: distinguere WEP, EEP e SEP evita identificazioni improprie. Formulazione utilizzata da Clifford Will:
     \begin{itemize}
         \item Il WEP vale anche per corpi dotati di energia gravitazionale propria significativa.
         \item L'esito di un esperimento locale, gravitazionale o non gravitazionale, non dipende dalla velocit\'a del laboratorio in caduta libera.
@@ -195,18 +195,55 @@ ma in generale $\partial_\alpha\partial_\beta g_{\mu\nu}(p)\ne0$: la curvatura e
 
 \subsection{Metrica, tempo proprio e indici}
 
-\begin{frame}[t]{Minkowski, classificazione degli intervalli $(+---)$, normalizzazione quadrivelocit\'a (RG vs RS)}\small\raggedright
+\begin{frame}[t]{Tensore metrico e tempo proprio.}\linkdest{tempoproprio}\small\raggedright
+    \begin{itemize}
+        \item {\footnotesize $ds^2=g_{\mu\nu}(x)\,dx^\mu dx^\nu$, $g_{\mu\rho}g^{\rho\nu}=\delta_\mu{}^\nu$. Alzare e abbassare indici: $A_\mu=g_{\mu\nu}A^\nu$, $A^\mu=g^{\mu\nu}A_\nu$, $A_\mu B^\mu$ scalare. In Minkowski, se $A^\mu=(A^0,A^x,A^y,A^z)$, $A_\mu=(A^0,-A^x,-A^y,-A^z)$.\par}
+        \item {\footnotesize $g_{\mu\nu}$ \'e simmetrico: 10 componenti indipendenti in quattro dimensioni; il suo determinante deve essere non nullo. Componenti indipendenti S: $\frac{D(D+1)}{2}$, A: $\frac{D(D-1)}{2}$.\par}
+\item In coordinate sferiche, \emph{senza curvatura}: $ds^2=dt^2-dr^2-r^2(d\theta^2+\sin^2\theta\,d\phi^2)$. Una metrica non costante nelle coordinate non implica necessariamente curvatura dello spaziotempo.
+\item \textbf{Tempo proprio e coordinate.} Lungo una curva timelike, un orologio ideale misura $d\tau^2=|g_{\mu\nu}dx^\mu dx^\nu|$, anche se accelerato. Il tempo coordinato $t$ assegna date agli eventi. In RS, in coordinate inerziali, $d\tau=dt\sqrt{1-v^2}$. La caduta libera \'e invece caratterizzata da $\nabla_u u=0$: essere fermi nelle coordinate non garantisce inerzialit\'a.
 
-In coordinate cartesiane inerziali e in unita' $c=1$:
-\[
-\eta_{\mu\nu}=\operatorname{diag}(1,-1,-1,-1),\qquad
-ds^2=dt^2-dx^2-dy^2-dz^2.
-\]
+    \textbf{Tempo proprio in relativit\'a ristretta.} Il tempo proprio $\tau$ \'e quello misurato da un orologio ideale lungo la propria traiettoria timelike, anche se accelerata. In coordinate inerziali, con $\mathbf v=d\mathbf x/dt$, $d\tau=dt\sqrt{1-\frac{v^2}{c^2}}$, $\frac{dt}{d\tau}=\gamma=\frac{1}{\sqrt{1-v^2/c^2}}$. Il tempo coordinato $t$ \'e assegnato dagli orologi fermi e sincronizzati nel riferimento inerziale scelto. Per ciascuno di questi orologi $d\tau=dt$; per un orologio in moto la relazione dipende dalla sua velocit\'a, eventualmente variabile nel tempo.
+
+    \textbf{Tempo proprio in relativit\'a generale.} La stessa misura fisica \'e determinata dalla metrica lungo
+    la traiettoria dell'orologio: $d\tau^2=\frac{\sigma}{c^2}\,g_{\mu\nu}\,dx^\mu dx^\nu$, $\sigma=\begin{cases}+1,&(+---),\\-1,&(-+++)\end{cases}$. Il tempo accumulato $\Delta\tau=\int d\tau$ dipende dalla curva, ma non dalle coordinate usate per descriverla. Il tempo coordinato $t$ non coincide generalmente con la lettura di un orologio e non identifica automaticamente un osservatore inerziale. Con $x^0=ct$, lungo una traiettoria timelike a coordinate spaziali fisse: $dx^i=0$ quindi $d\tau=\sqrt{|g_{00}|}\,dt$.
+Un osservatore fermo nelle coordinate pu\'o essere accelerato; la caduta libera \'e invece caratterizzata da $u^\nu\nabla_\nu u^\mu=0$.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[t]{Derivata covariante}\small\raggedright
+    \begin{itemize}
+\item La derivata covariante $\nabla_X V$ descrive la variazione del campo vettoriale $V$ nella direzione $X$, secondo una connessione scelta. In una base coordinata: $\nabla_\mu V^\nu=\partial_\mu V^\nu+\Gamma^\nu{}_{\mu\rho}V^\rho$, $\nabla_XV=X^\mu\nabla_\mu V$. Il termine con $\Gamma$ tiene conto della regola di confronto fra vettori in punti vicini. Per uno scalare, $\nabla_\mu f=\partial_\mu f$.
+
+\textbf{Dalla derivazione dei vettori di base.} Si scrive $V=V^\nu e_\nu$ e si definiscono i coefficienti della connessione mediante $\nabla_\mu e_\nu=\Gamma^\rho{}_{\mu\nu}e_\rho$. Applicando la regola del prodotto, si derivano sia le componenti $V^\nu$ sia i vettori di base: raccogliendo le componenti del risultato si ottiene l'espressione precedente.
+
+\textbf{Dalla richiesta di covarianza.} Si studia come cambia $\partial_\mu V^\nu$ sotto un cambio di coordinate. Compaiono termini aggiuntivi che impediscono la trasformazione tensoriale. Il termine con $\Gamma$ deve compensarli, rendendo $\nabla_\mu V^\nu$ un tensore. Questa richiesta determina la legge di trasformazione dei coefficienti, ma non sceglie un'unica connessione.
+
+\textbf{Dal trasporto parallelo.} Si trasporta il vettore del punto vicino nel punto iniziale, cos\'i da confrontare due vettori nello stesso spazio tangente. La loro differenza, divisa per il passo e passando al limite, definisce la derivata covariante lungo la curva. Scegliere la regola di trasporto equivale a scegliere la connessione.
+
+\item \textbf{Come si fissano i coefficienti in RG.} La connessione di Levi-Civita \'e individuata dalla compatibilit\'a metrica, $\nabla_\rho g_{\mu\nu}=0$, e dall'assenza di torsione. Espandendo la prima condizione e combinando tre permutazioni degli indici si ricava l'espressione dei simboli di Christoffel in termini della metrica e delle sue derivate prime.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[t]{Geodetiche.}\linkdest{rggeodetiche}\small\raggedright
+    \begin{itemize}
+        \item \textbf{Geodetica e parametro affine.} Una curva \'e una geodetica se ammette un parametro \(\lambda\) per cui il vettore tangente \(v^\mu=dx^\mu/d\lambda\) \'e trasportato parallelamente lungo la curva. Un tale parametro \(\lambda\) si dice \emph{affine}. Abbassando l'indice della tangente, la condizione si scrive $v_\mu=g_{\mu\nu}v^\nu$, $\frac{dv_\mu}{d\lambda}=\frac12\,\partial_\mu g_{\alpha\beta}\,v^\alpha v^\beta$. Due parametri affini della stessa geodetica sono legati da \(\tilde\lambda=A\lambda+B\), con \(A\ne0\). Per una geodetica temporale si pu\'o scegliere \(\lambda=\tau\).
+    \item \textbf{Applicazione alle geodetiche.} Per una curva \(x^\mu(\lambda)\), il vettore tangente ha componenti \(v^\mu=dx^\mu/d\lambda\) e \(v_\mu=g_{\mu\nu}v^\nu\). La curva \'e una geodetica con parametro affine \(\lambda\) se $\TDy{\lambda}{\tensor{v}{_{\mu}}}=\frac12\,\partial_\mu g_{\alpha\beta}\,v^\alpha v^\beta$.
+    \item Tempo proprio: una misura fisica - Il \textbf{tempo proprio} $\tau$ \'e il tempo misurato da un orologio che segue una \textbf{curva temporale}, anche se accelerata: $d\tau^2=\frac{|ds^2|}{c^2}$, $ds^2=g_{\mu\nu}\,dx^\mu dx^\nu$.
+Questa scrittura vale per entrambe le segnature $(+---)$ e $(-+++)$.
+\item Parametro affine: scelta di parametrizzazione - parametro $\lambda$ \'e \textbf{affine} lungo geodetica se il vettore tangente definito rispetto a esso viene \textbf{trasportato parallelamente} lungo la curva: $k^\mu\equiv\frac{dx^\mu}{d\lambda}$, $\frac{Dk^\mu}{d\lambda}\equiv k^\nu\nabla_\nu k^\mu=0$. Si usa per geodetiche \textbf{temporali, nulle o spaziali}.
+\item {\footnotesize Geodetica temporale: caduta libera - Il tempo proprio \'e un parametro affine: ponendo $u^\mu=dx^\mu/d\tau$, si ha $u^\nu\nabla_\nu u^\mu=0$. Tutti altri parametri affini della stessa geodetica sono $\boxed{\lambda=a\tau+b}$, $ a\ne0$, $a,b$ costanti. Libert\'a riguarda soltanto la \textbf{scala} e l'\textbf{origine} del parametro.\par}
+\item {\footnotesize \textbf{Osservatore accelerato:} possiede un tempo proprio, ma la traiettoria non \'e geodetica: $u^\nu\nabla_\nu u^\mu\ne0$. \textbf{Fotone nel vuoto:} segue una geodetica nulla, che ammette un parametro affine; essendo $ds^2=0$, il tempo proprio lungo la curva \'e costante e \textbf{non pu\'o parametrizzarla}.\par}
+\item {\footnotesize Per una traiettoria materiale: $d\tau=\sqrt{g_{\mu\nu}dx^\mu dx^\nu}$, $u^\mu\equiv\frac{dx^\mu}{d\tau}$, $g_{\mu\nu}u^\mu u^\nu=1$. In relativit\'a speciale, $d\tau=dt\sqrt{1-v^2}$ e $u^\mu=\gamma(1,\mathbf v)$, $u_\mu=\gamma(1,-\mathbf v)$, $\gamma=(1-v^2)^{-1/2}$.
+Il quadrimpulso di una particella libera \'e $p^\mu=mu^\mu=(E,\mathbf p)$: $p^\mu p_\mu=m^2\quad\Longrightarrow\quad E^2=\mathbf p^2+m^2$.
+\textit{Le formule con $c\ne1$ hanno} $x^0=ct$, $u^\mu=dx^\mu/d\tau$ e $u^\mu u_\mu=c^2$.\par}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[t]{Minkowski, classificazione degli intervalli $(+---)$ e curve temporali.}\small\raggedright
+In coordinate cartesiane inerziali e in unit\'a $c=1$: $\eta_{\mu\nu}=\operatorname{diag}(1,-1,-1,-1)$, $ds^2=dt^2-dx^2-dy^2-dz^2$.
 \begin{itemize}
-\item $ds^2>0$: intervallo timelike; una particella massiva puo' percorrerlo e $ds=d\tau$.
-\item $ds^2=0$: intervallo null, come una traiettoria luminosa.
-\item $ds^2<0$: intervallo spacelike; non corrisponde allo spostamento di una singola particella causale.
-    \item {\footnotesize Curva temporale (o di tipo tempo). Una curva $x^\mu(\lambda)$ nello spaziotempo \'e temporale se la sua
+\item $ds^2>0$: intervallo timelike; una particella massiva pu\'o percorrerlo e $ds=d\tau$, $ds^2=0$: intervallo null, come una traiettoria luminosa, $ds^2<0$: intervallo spacelike; non corrisponde allo spostamento di una singola particella causale.
+    \item Curva temporale (o di tipo tempo). Una curva $x^\mu(\lambda)$ nello spaziotempo \'e temporale se la sua
 tangente $V^\mu=dx^\mu/d\lambda$ soddisfa, in ogni punto, $g_{\mu\nu}V^\mu V^\nu
 \begin{cases}
 >0 & \text{con segnatura }(+---),\\
@@ -217,33 +254,16 @@ del cono di luce e la velocit\'a misurata localmente soddisfa $v<c$. Infatti, in
 +c^2 & (+---),\\
 -c^2 & (-+++).
 \end{cases}$
-Una curva temporale pu\'o essere una geodetica, percorsa in caduta libera, oppure una traiettoria accelerata, come quella di un razzo.
-L'aggettivo ''temporale'' descrive la natura causale della tangente; la curva pu\'o comprendere anche movimento nello spazio.\par}
+Una curva temporale pu\'o essere una geodetica, percorsa in caduta libera, oppure una traiettoria accelerata, come quella di un razzo. L'aggettivo ''temporale'' descrive la natura causale della tangente; la curva pu\'o comprendere anche movimento nello spazio.
 \end{itemize}
-In coordinate sferiche, \emph{senza curvatura}:
-\[
-ds^2=dt^2-dr^2-r^2(d\theta^2+\sin^2\theta\,d\phi^2).
-\]
-Una metrica non costante nelle coordinate non implica necessariamente curvatura dello spaziotempo.
-\item \textbf{Velocit\'a coordinate e quadrivelocit\'a.}
-    Definiamo $v_{\rm p}^i=\frac{dx_{\rm p}^i}{dt}$, $v_{\rm o}^i=\frac{dx_{\rm o}^i}{dt}$, $q_{\rm p}=\frac{dt}{d\tau_{\rm p}}$, $q_{\rm o}=\frac{dt}{d\tau_{\rm o}}$. Con $x^0=ct$, la regola della catena fornisce esattamente $\boxed{u_{\rm p}^\mu=q_{\rm p}(c,\vec v_{\rm p})$, $U_{\rm o}^\mu=q_{\rm o}(c,\vec v_{\rm o})}$. Quindi $dx_{\rm p}^i/d\tau_{\rm p}=q_{\rm p}v_{\rm p}^i$ \'e una componente della quadrivelocit\'a. In RS, in coordinate inerziali: $q_{\rm p}=\gamma_{\rm p}=\frac{1}{\sqrt{1-v_{\rm p}^2/c^2}}$, $u_{\rm p}^\mu=\gamma_{\rm p}(c,\vec v_{\rm p})$.
-\item \textbf{Espressione generale di $dt/d\tau_{\rm p}$ in RG.} Poniamo $\sigma=+1$ per la segnatura $(+---)$ e $\sigma=-1$ per $(-+++)$. Dalla normalizzazione $g_{\mu\nu}u_{\rm p}^\mu u_{\rm p}^\nu=\sigma c^2$ segue, scegliendo $t$ crescente lungo la traiettoria, $q_{\rm p}=\frac{dt}{d\tau_{\rm p}}=\left[\sigma\left(g_{00}+2g_{0i}\frac{v_{\rm p}^i}{c}+g_{ij}\frac{v_{\rm p}^iv_{\rm p}^j}{c^2}\right)\right]^{-1/2}$. La metrica \'e valutata sulla traiettoria della particella. La stessa formula vale per l'osservatore, sostituendo $\vec v_{\rm p}$ con $\vec v_{\rm o}$ e valutando la metrica sulla sua traiettoria. Vale anche per metriche dipendenti dal tempo e moti accelerati.
 \end{frame}
 
-\begin{frame}[t]{Tensore metrico: indici alti e bassi $(+---)$. Geodetiche.}\linkdest{rggeodetiche}\small\raggedright
-    \begin{itemize}
-        \item {\footnotesize $ds^2=g_{\mu\nu}(x)\,dx^\mu dx^\nu$, $g_{\mu\rho}g^{\rho\nu}=\delta_\mu{}^\nu$. Alzare e abbassare indici: $A_\mu=g_{\mu\nu}A^\nu$, $A^\mu=g^{\mu\nu}A_\nu$, $A_\mu B^\mu$ scalare. In Minkowski, se $A^\mu=(A^0,A^x,A^y,A^z)$, $A_\mu=(A^0,-A^x,-A^y,-A^z)$.\par}
-        \item {\footnotesize $g_{\mu\nu}$ e' simmetrico: 10 componenti indipendenti in quattro dimensioni; il suo determinante deve essere non nullo. Componenti indipendenti S: $\frac{D(D+1)}{2}$, A: $\frac{D(D-1)}{2}$.\par}
-        \item \textbf{Geodetica e parametro affine.} Una curva \'e una geodetica se ammette un parametro \(\lambda\) per cui il vettore tangente \(v^\mu=dx^\mu/d\lambda\) \'e trasportato parallelamente lungo la curva. Un tale parametro \(\lambda\) si dice \emph{affine}. Abbassando l'indice della tangente, la condizione si scrive $v_\mu=g_{\mu\nu}v^\nu$, $\frac{dv_\mu}{d\lambda}=\frac12\,\partial_\mu g_{\alpha\beta}\,v^\alpha v^\beta$. Due parametri affini della stessa geodetica sono legati da \(\tilde\lambda=A\lambda+B\), con \(A\ne0\). Per una geodetica temporale si pu\'o scegliere \(\lambda=\tau\).
-    \item \textbf{Applicazione alle geodetiche.} Per una curva \(x^\mu(\lambda)\), il vettore tangente ha componenti \(v^\mu=dx^\mu/d\lambda\) e \(v_\mu=g_{\mu\nu}v^\nu\). La curva \'e una geodetica con parametro affine \(\lambda\) se $\TDy{\lambda}{\tensor{v}{_{\mu}}}=\frac12\,\partial_\mu g_{\alpha\beta}\,v^\alpha v^\beta$.
-    \item Tempo proprio: una misura fisica - Il \textbf{tempo proprio} $\tau$ \'e il tempo misurato da un orologio che segue una \textbf{curva temporale}, anche se accelerata: $d\tau^2=\frac{|ds^2|}{c^2}$, $ds^2=g_{\mu\nu}\,dx^\mu dx^\nu$.
-Questa scrittura vale per entrambe le segnature $(+---)$ e $(-+++)$.
-\item Parametro affine: scelta di parametrizzazione - parametro $\lambda$ \'e \textbf{affine} lungo geodetica se il vettore tangente definito rispetto a esso viene \textbf{trasportato parallelamente} lungo la curva: $k^\mu\equiv\frac{dx^\mu}{d\lambda}$, $\frac{Dk^\mu}{d\lambda}\equiv k^\nu\nabla_\nu k^\mu=0$. Si usa per geodetiche \textbf{temporali, nulle o spaziali}.
-\item {\footnotesize Geodetica temporale: caduta libera - Il tempo proprio \'e un parametro affine: ponendo $u^\mu=dx^\mu/d\tau$, si ha $u^\nu\nabla_\nu u^\mu=0$. Tutti altri parametri affini della stessa geodetica sono $\boxed{\lambda=a\tau+b}$, $ a\ne0$, $a,b$ costanti. Libert\'a riguarda soltanto la \textbf{scala} e l'\textbf{origine} del parametro.\par}
-\item {\footnotesize \textbf{Osservatore accelerato:} possiede un tempo proprio, ma la traiettoria non \'e geodetica: $u^\nu\nabla_\nu u^\mu\ne0$. \textbf{Fotone nel vuoto:} segue una geodetica nulla, che ammette un parametro affine; essendo $ds^2=0$, il tempo proprio lungo la curva \'e costante e \textbf{non pu\'o parametrizzarla}.\par}
-\item {\footnotesize Per una traiettoria materiale: $d\tau=\sqrt{g_{\mu\nu}dx^\mu dx^\nu}$, $u^\mu\equiv\frac{dx^\mu}{d\tau}$, $g_{\mu\nu}u^\mu u^\nu=1$. In relativita' speciale, $d\tau=dt\sqrt{1-v^2}$ e $u^\mu=\gamma(1,\mathbf v)$, $u_\mu=\gamma(1,-\mathbf v)$, $\gamma=(1-v^2)^{-1/2}$.
-Il quadrimpulso di una particella libera e' $p^\mu=mu^\mu=(E,\mathbf p)$: $p^\mu p_\mu=m^2\quad\Longrightarrow\quad E^2=\mathbf p^2+m^2$.
-\textit{Le formule con $c\ne1$ hanno} $x^0=ct$, $u^\mu=dx^\mu/d\tau$ e $u^\mu u_\mu=c^2$.\par}
+\begin{frame}[t]{Normalizzazione quadrivelocit\'a (RG vs RS)}\small\raggedright
+\begin{itemize}
+    \item \textbf{Scelta dell'osservatore e del riferimento.} Fissiamo un sistema di coordinate $S=\{x^\mu\}$, nel quale esprimiamo tutte le componenti: $u_{\rm p}^\mu$ descrive la particella $P$, mentre $U_{\rm o}^\mu$ descrive l'osservatore $O$. I pedici ${\rm p}$ e ${\rm o}$ identificano gli oggetti, non i sistemi di riferimento. La scelta di $O$ specifica \textbf{chi misura localmente il moto di $P$}: per esempio, un osservatore statico oppure uno in caduta libera. Nell'evento in cui $P$ passa accanto a $O$, possiamo usare il riferimento locale ortonormale solidale con $O$. Indicando queste componenti con indici $\hat a$: $U_{\rm o}^{\hat a}=(c,\vec 0)$, $u_{\rm p}^{\hat a}=\Gamma_{\rm rel}(c,\vec V_{\rm rel})$, $\Gamma_{\rm rel}=\frac{1}{\sqrt{1-V_{\rm rel}^2/c^2}}$. Qui $\vec V_{\rm rel}$ \'e la velocit\'a fisica misurata da $O$. Il fattore coordinato $q_{\rm p}=dt/d\tau_{\rm p}$ dipende invece dalle coordinate $S$ scelte e generalmente differisce da $\Gamma_{\rm rel}$. Per ricavare la normalizzazione di $u_{\rm p}^\mu$ bastano la traiettoria di $P$ e la metrica;
+l'osservatore $O$ interviene quando vogliamo descrivere le sue misure della particella.
+    \item \textbf{Velocit\'a coordinate e quadrivelocit\'a.} Definiamo $v_{\rm p}^i=\frac{dx_{\rm p}^i}{dt}$, $q_{\rm p}=\frac{dt}{d\tau_{\rm p}}$. Con $x^0=ct$, la regola della catena fornisce esattamente $u_{\rm p}^\mu=q_{\rm p}(c,\vec v_{\rm p})$. Quindi $dx_{\rm p}^i/d\tau_{\rm p}=q_{\rm p}v_{\rm p}^i$ \'e una componente della quadrivelocit\'a. In RS, in coordinate inerziali: $q_{\rm p}=\gamma_{\rm p}=\frac{1}{\sqrt{1-v_{\rm p}^2/c^2}}$, $u_{\rm p}^\mu=\gamma_{\rm p}(c,\vec v_{\rm p})$.
+\item \textbf{Espressione generale di $dt/d\tau_{\rm p}$ in RG.} Poniamo $\sigma=+1$ per la segnatura $(+---)$ e $\sigma=-1$ per $(-+++)$. Dalla normalizzazione $g_{\mu\nu}u_{\rm p}^\mu u_{\rm p}^\nu=\sigma c^2$ segue, scegliendo $t$ crescente lungo la traiettoria, $q_{\rm p}=\frac{dt}{d\tau_{\rm p}}=\left[\sigma\left(g_{00}+2g_{0i}\frac{v_{\rm p}^i}{c}+g_{ij}\frac{v_{\rm p}^iv_{\rm p}^j}{c^2}\right)\right]^{-1/2}$. La metrica \'e valutata sulla traiettoria della particella. La stessa formula vale per l'osservatore, sostituendo $\vec v_{\rm p}$ con $\vec v_{\rm o}$ e valutando la metrica sulla sua traiettoria. Vale anche per metriche dipendenti dal tempo e moti accelerati.
 \end{itemize}
 \end{frame}
 
@@ -268,7 +288,7 @@ Questo determina la corretta normalizzazione del coefficiente $2$ nel termine te
 % Sei frame da inserire nel documento Beamer al posto del frame originale.
 % Richiedono soltanto Beamer e amsmath (caricato da Beamer).
 % Convenzione principale: (+---), x^0=ct, g_{00} adimensionale.
-% Il coefficiente indicato con g_{tt} nel frame originale e' qui chiamato g_{00}.
+% Il coefficiente indicato con g_{tt} nel frame originale \'e qui chiamato g_{00}.
 % Riferimenti per la derivazione del limite newtoniano:
 % S. M. Carroll, Lecture Notes on General Relativity, cap. 4, eq. (4.10)-(4.21).
 % https://preposterousuniverse.com/wp-content/uploads/grnotes-four.pdf
@@ -289,7 +309,6 @@ usato nel frame originale quando il fattore $c^2$ \'e scritto esplicitamente.
   \item \textbf{Stazionariet\'a:} $\partial_tg_{\mu\nu}=0$.
   \item \textbf{Moto lento:} $v^i\equiv dx^i/dt$, $|\mathbf v|/c\ll1$.
 \end{itemize}
-La regola della catena d\'a, esattamente,
 \[
 \frac{dx^i}{d\tau}=v^i\frac{dt}{d\tau},\qquad
 \frac{dx^0}{d\tau}=c\frac{dt}{d\tau},\qquad
@@ -333,7 +352,7 @@ Nell'espansione newtoniana manteniamo il contributo dominante in $v/c$:
 \]
 \end{frame}
 
-\begin{frame}[t]{Dal tempo proprio al tempo coordinato: regola della catena}
+\begin{frame}[t]{Dal tempo proprio al tempo coordinato}
 \small\raggedright
 Poniamo $q\equiv dt/d\tau$ e $v^i\equiv dx^i/dt$. La derivata prima \'e
 \[
@@ -352,17 +371,14 @@ Pertanto l'identit\'a esatta \'e
 \frac{d^2x^i/d\tau^2}{q^2}
 =\frac{d^2x^i}{dt^2}+F^i,
 \qquad
-F^i\equiv v^i\frac{d^2t/d\tau^2}{q^2}.}
+F^i\equiv v^i\frac{d^2t/d\tau^2}{q^2}=v^i \frac{\TDy{\tau}{t}}{q^2}}\ \Rightarrow\ \TtwoDy{t}{x\indices{^i}}+F\indices{^i}=\frac{\TtwoDy{t}{x\indices{^i}}}{q^2}\approx-c^2\Gamma\indices{^i_{00}}
 \]
+La geodetica del frame precedente fornisce quindi $\frac{d^2x^i}{dt^2}\simeq-c^2\Gamma^i{}_{00}-F^i$.
 \begin{itemize}
   \item Se $q$ \'e costante, $F^i=0$ e il cambio di parametro \'e affine.
   \item Nel limite newtoniano basta mostrare che $F^i$ \'e di ordine
   superiore rispetto ai contributi mantenuti.
 \end{itemize}
-La geodetica del frame precedente fornisce quindi
-\[
-\frac{d^2x^i}{dt^2}\simeq-c^2\Gamma^i{}_{00}-F^i.
-\]
 \end{frame}
 
 \begin{frame}[t]{Perch\'e la correzione temporale \'e trascurabile}
@@ -374,18 +390,13 @@ Da $x^0=ct$, la componente temporale \emph{completa} della geodetica d\'a
 -2\Gamma^0{}_{0j}v^j
 -\frac1c\Gamma^0{}_{jk}v^jv^k.
 \]
-La stazionariet\'a e il campo debole implicano
-\[
-\Gamma^0{}_{00}=-\frac12g^{0j}\partial_jg_{00},
-\qquad g^{0j}=O(h),\quad \partial_jg_{00}=\partial_jh_{00}:
-\]
-il primo termine \'e un prodotto di due perturbazioni e si trascura
-al primo ordine nel campo. Inoltre, con segnatura $(+---)$,
-\[
-\Gamma^0{}_{0j}\simeq\frac12\partial_jh_{00}.
-\]
-Moltiplicando l'equazione temporale per $v^i$, il primo contributo
-lineare nel campo a $F^i$ \'e dunque
+\begin{itemize}
+    \item  $\Gamma^0{}_{00}=-\frac12g^{0j}\partial_jg_{00}\approx 0$: $\eta$ is diagonal so term is second order in perturbation. 
+    \item $g^{0j}=O(h)$: invers of $\tensor{g}{_{\mu\nu}}=\tensor{\eta}{_{\mu\nu}}+\tensor{h}{_{\mu\nu}}$ is $\tensor{g}{^{\mu\nu}}=\tensor{\eta}{^{\mu\nu}}-\tensor{h}{^{\mu\nu}}+O(h^2)$, $\eta$ is diagonal so $g\indices{^{0j}}=O(h)$.
+    \item  $\partial_jg_{00}=\partial_jh_{00}$: $\eta$ is constant
+    \item $\Gamma^0{}_{0j}\simeq\frac12\partial_jh_{00}$: $\Gamma\indices{^0_{0j}}=\frac12 g\indices{^{00}}\partial_jg\indices{_{00}}+\frac12 g\indices{^{0k}}(\partial_jg\indices{_{k0}}-\partial_kg\indices{_{0j}})$, primo termine $g\indices{^{00}}\approx1$, il secondo termine \'e quadratico.
+\end{itemize}
+Moltiplicando l'equazione temporale per $v^i$, il primo contributo lineare nel campo a $F^i$ \'e dunque
 \[
 F^i\simeq-v^iv^j\partial_jh_{00}.
 \]
@@ -401,12 +412,7 @@ All'ordine newtoniano:
 
 \begin{frame}[t]{Dal potenziale newtoniano a $g_{00}$ $(+---)$}
 \small\raggedright
-La connessione di Levi-Civita \'e
-\[
-\Gamma^i{}_{00}
-=\frac12g^{i\alpha}
-\left(2\partial_0g_{\alpha0}-\partial_\alpha g_{00}\right).
-\]
+La connessione di Levi-Civita \'e $\Gamma\indices{^{\rho}_{\mu\nu}}=\frac12 g\indices{^{\rho\alpha}}(\partial_{\mu}g\indices{_{\alpha\nu}}+\partial_{\nu}g\indices{_{\alpha\mu}}-\partial_{\alpha}g\indices{_{\mu\nu}})$: $\Gamma^i{}_{00}=\frac12g^{i\alpha}\left(2\partial_0g_{\alpha0}-\partial_\alpha g_{00}\right)$.
 La stazionariet\'a annulla le derivate temporali. Al primo ordine nel campo,
 $g^{ij}\simeq-\delta^{ij}$, quindi
 \[
@@ -457,9 +463,21 @@ Con la segnatura opposta cambia il segno della metrica:
   il coefficiente \'e $g_{tt}^{\rm(coord)}=c^2g_{00}$.
 \end{itemize}
 \end{frame}
+
 \section{Geodesiche, connessione e curvatura}
 
 \subsection{Equazione geodetica}\linkdest{rgeqgeo}
+
+\begin{frame}[t]{Levi-Civita e simboli di Christoffel. Compatibilit\'a metrica.}
+\small\raggedright
+\begin{itemize}
+\item \textbf{Connessione.} Fornisce una regola per derivare campi vettoriali e trasportare vettori lungo curve. In una base coordinata: $\nabla_\mu V^\rho=\partial_\mu V^\rho+\Gamma^\rho{}_{\mu\nu}V^\nu$. I $\Gamma^\rho{}_{\mu\nu}$ sono i coefficienti della connessione nella base scelta.
+\item \textbf{Connessione di Levi-Civita.} Data la metrica $g$, \'e l'unica connessione \textbf{compatibile con la metrica} e \textbf{senza torsione}: $\nabla_\rho g_{\mu\nu}=0$, $\Gamma^\rho{}_{\mu\nu}=\Gamma^\rho{}_{\nu\mu}$ in una base coordinata. La compatibilit\'a metrica garantisce che il trasporto parallelo conservi i prodotti scalari.
+\item \textbf{Simboli di Christoffel di seconda specie.} Le due condizioni precedenti determinano: $\Gamma^\rho{}_{\mu\nu}=\frac12g^{\rho\sigma}\left(\partial_\mu g_{\sigma\nu}+\partial_\nu g_{\sigma\mu}-\partial_\sigma g_{\mu\nu}\right)$. Questa \'e l'espressione dei coefficienti della connessione di Levi-Civita in termini della metrica e delle sue derivate prime.
+\item \textbf{Simboli di Christoffel di prima specie.} Si ottengono abbassando il primo indice: $\Gamma_{\rho\mu\nu}\equiv g_{\rho\sigma}\Gamma^\sigma{}_{\mu\nu}$.
+\end{itemize}
+\textbf{Distinzione:} la connessione \'e l'oggetto geometrico; i simboli di Christoffel la rappresentano nella base coordinata. I $\Gamma^\rho{}_{\mu\nu}$ dipendono dalle coordinate e \textbf{non sono componenti di un tensore}.
+\end{frame}
 
 \begin{frame}[t]{Derivate covarianti e simboli di Christoffel}\small\raggedright
     \textbf{Simboli di Christoffel.} Sia \(e_\mu=\partial/\partial x^\mu\) la base coordinata. I simboli di Christoffel sono i coefficienti della derivata covariante dei vettori di base, $\nabla_{e_\mu}e_\nu=\Gamma^\rho{}_{\mu\nu}\,e_\rho$.
@@ -470,29 +488,31 @@ Una derivata ordinaria di un vettore non \'e, in generale, un tensore sotto camb
 \qquad
 \nabla_\mu A_\nu=\partial_\mu A_\nu-\Gamma^\lambda{}_{\mu\nu}A_\lambda.
 \]
-\textbf{Connessione di Levi-Civita.} \'E l'unica connessione compatibile con la metrica \(g\) e priva di torsione. In una base coordinata, le due condizioni si scrivono
+\textbf{Connessione di Levi-Civita.} \'E l'unica connessione compatibile con la metrica \(g\) e priva di torsione. In una base coordinata, le due condizioni si scrivono $\nabla_\sigma g_{\mu\nu}=0$, $\Gamma^\rho{}_{\mu\nu}=\Gamma^\rho{}_{\nu\mu}$. Per la connessione di Levi-Civita: assenza di torsione e compatibilit\'a metrica, $\Gamma^\rho{}_{\mu\nu}=\Gamma^\rho{}_{\nu\mu}$, $\nabla_\lambda g_{\mu\nu}=0$. Segue $\Gamma^\rho{}_{\mu\nu}=\frac12 g^{\rho\sigma}(\partial_\mu g_{\sigma\nu}+\partial_\nu g_{\sigma\mu}-\partial_\sigma g_{\mu\nu})$. I simboli $\Gamma$ \emph{non} sono le componenti di un tensore; in coordinate localmente inerziali si annullano in un punto. \textbf{Derivazione della connessione di Levi-Civita.} In una base coordinata imponiamo compatibilit\'a metrica e torsione nulla: $\nabla_\mu g_{\nu\rho}=0$, $\Gamma^\lambda{}_{\mu\nu}=\Gamma^\lambda{}_{\nu\mu}$. Espandendo la derivata covariante della metrica:
 \[
-\nabla_\sigma g_{\mu\nu}=0,\qquad
-\Gamma^\rho{}_{\mu\nu}=\Gamma^\rho{}_{\nu\mu}.
+0=\partial_\mu g_{\nu\rho}
+-\Gamma^\lambda{}_{\mu\nu}g_{\lambda\rho}
+-\Gamma^\lambda{}_{\mu\rho}g_{\nu\lambda}.
 \]
-Per la connessione di Levi-Civita: assenza di torsione e compatibilit\'a metrica,
+Definiamo $\Gamma_{\rho\mu\nu}\equiv g_{\rho\lambda}\Gamma^\lambda{}_{\mu\nu}$. La torsione nulla implica la simmetria negli ultimi due indici: $\Gamma_{\rho\mu\nu}=\Gamma_{\rho\nu\mu}$.
+Scrivendo tre permutazioni della compatibilit\'a metrica:
 \[
-\Gamma^\rho{}_{\mu\nu}=\Gamma^\rho{}_{\nu\mu},\qquad
-\nabla_\lambda g_{\mu\nu}=0.
+\begin{aligned}
+\partial_\mu g_{\nu\rho}
+&=\Gamma_{\rho\mu\nu}+\Gamma_{\nu\mu\rho},\\
+\partial_\nu g_{\mu\rho}
+&=\Gamma_{\rho\nu\mu}+\Gamma_{\mu\nu\rho},\\
+\partial_\rho g_{\mu\nu}
+&=\Gamma_{\nu\rho\mu}+\Gamma_{\mu\rho\nu}.
+\end{aligned}
 \]
-Segue
-\[
-\Gamma^\rho{}_{\mu\nu}=
-\frac12 g^{\rho\sigma}
-(\partial_\mu g_{\sigma\nu}+\partial_\nu g_{\sigma\mu}-\partial_\sigma g_{\mu\nu}).
-\]
-I simboli $\Gamma$ \emph{non} sono le componenti di un tensore; in coordinate localmente inerziali si annullano in un punto.
+Sommiamo la prima e la seconda, sottraendo la terza. Poich\'e $\Gamma_{\nu\mu\rho}=\Gamma_{\nu\rho\mu}$ e $\Gamma_{\mu\nu\rho}=\Gamma_{\mu\rho\nu}$, questi termini si cancellano e rimane $\partial_\mu g_{\nu\rho}+\partial_\nu g_{\mu\rho}-\partial_\rho g_{\mu\nu}=2\Gamma_{\rho\mu\nu}$. Moltiplicando per $g^{\alpha\rho}$ e usando $g^{\alpha\rho}g_{\rho\lambda}=\delta^\alpha{}_\lambda$: $\Gamma^\alpha{}_{\mu\nu}=\frac12g^{\alpha\rho}\left(\partial_\mu g_{\nu\rho}+\partial_\nu g_{\mu\rho}-\partial_\rho g_{\mu\nu}\right)$. L'espressione \'e \textbf{unica}, perch\'e ogni connessione che soddisfa le due condizioni deve avere questi coefficienti. Viceversa, la formula ottenuta \'e simmetrica in $\mu,\nu$ e soddisfa $\Gamma_{\rho\mu\nu}+\Gamma_{\nu\mu\rho}=\partial_\mu g_{\nu\rho}$, quindi riproduce la compatibilit\'a metrica.
 \end{frame}
 
 \begin{frame}[t]{Geodesiche: principio variazionale (I)}
 \small\raggedright
 Per una curva temporale \(x^\mu(\lambda)\) con \(\dot x^\mu=dx^\mu/d\lambda\),
-il tempo proprio totale in unità \(c=1\) è
+il tempo proprio totale in unità \(c=1\)
 \(\mathcal S[x]=\int_{\lambda_A}^{\lambda_B}d\tau\).
 \begin{columns}[T,onlytextwidth]
   \begin{column}{0.48\textwidth}
@@ -519,8 +539,8 @@ il tempo proprio totale in unità \(c=1\) è
   \end{column}
 \end{columns}
 \begin{itemize}
-    \item Consideriamo una curva timelike $x^\mu(\lambda)$ fra due eventi fissati. Il tempo proprio e' $\mathcal S[x]=\int_{\lambda_A}^{\lambda_B}\sqrt{g_{\mu\nu}(x)\dot x^\mu\dot x^\nu}\,d\lambda,\qquad\dot x^\mu=\frac{dx^\mu}{d\lambda}$. Una geodesica rende stazionario $\mathcal S$ per variazioni che si annullano agli estremi. \textbf{Non} ogni geodesica massimizza globalmente il tempo proprio: puo' essere un massimo locale.
-    \item Per una particella massiva $S=-mc\int_{\lambda_A}^{\lambda_B}\sqrt{g_{\mu\nu}\dot x^\mu\dot x^\nu}\,d\lambda=-mc^2\Delta\tau$. La condizione $\delta S=0$, con estremi fissati, determina la geodetica.
+    \item Caratterizzazione della curva - Consideriamo una curva timelike $x^\mu(\lambda)$ fra due eventi fissati. Il tempo proprio \'e $\mathcal S[x]=\int_{\lambda_A}^{\lambda_B}\sqrt{g_{\mu\nu}(x)\dot x^\mu\dot x^\nu}\,d\lambda$, $\dot x^\mu=\frac{dx^\mu}{d\lambda}$. Una geodesica rende stazionario $\mathcal S$ per variazioni che si annullano agli estremi. \textbf{Non} ogni geodesica massimizza globalmente il tempo proprio: pu\'o essere un massimo locale.
+    \item Caratterizzazione del moto della particella - Per una particella massiva $S=-mc\int_{\lambda_A}^{\lambda_B}\sqrt{g_{\mu\nu}\dot x^\mu\dot x^\nu}\,d\lambda=-mc^2\Delta\tau$. La condizione $\delta S=0$, con estremi fissati, determina la geodetica.
     \item $\dot x^\mu=dx^\mu/d\lambda$ \'e il vettore tangente alla curva. L'integrale in $d\lambda$ somma gli elementi infinitesimi di lunghezza temporale lungo la traiettoria: $ds=\sqrt{g_{\mu\nu}\dot x^\mu\dot x^\nu}\,d\lambda=c\,d\tau$
     \item Fra due eventi fissati, la geodetica soddisfa \(\delta\mathcal S[x]=0\). Su tratti sufficientemente brevi massimizza localmente il tempo proprio.
     \item Con parametro affine \(\lambda\), si pu\'o usare la lagrangiana quadratica $L=\tfrac{1}{2}g_{\mu\nu}(x)\dot x^\mu\dot x^\nu$, $\frac{d}{d\lambda}\frac{\partial L}{\partial\dot x^\rho}
@@ -641,6 +661,227 @@ g^{\alpha\rho}g_{\rho\nu}\ddot x^\nu
 \end{columns}
 \end{frame}
 
+% Frammento Beamer: inserire nel documento con
+% \input{risolvere-equazione-geodetica}
+% Richiede Beamer e amsmath; non definisce macro, sezioni o destinazioni.
+% Convenzioni: segnatura (-+++), salvo confronto esplicito; x^0=ct.
+% Riferimenti:
+% https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S1.html
+% https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S3.html
+
+\begin{frame}[t]{Risolvere l'equazione geodetica: il problema}
+\small\raggedright
+Assegnata la metrica $g_{\mu\nu}(x)$, cerchiamo le quattro funzioni
+$x^\mu(\lambda)$ che descrivono la traiettoria nello spaziotempo:
+\[
+\boxed{
+\frac{d^2x^\mu}{d\lambda^2}
+=-\Gamma^\mu{}_{\alpha\beta}\bigl(x(\lambda)\bigr)
+\frac{dx^\alpha}{d\lambda}\frac{dx^\beta}{d\lambda}.}
+\]
+\begin{itemize}
+\item Sono quattro equazioni differenziali ordinarie del secondo ordine,
+generalmente accoppiate e non lineari.
+\item I coefficienti si ricavano dalla metrica:
+\[
+\Gamma^\mu{}_{\alpha\beta}
+=\frac12g^{\mu\nu}
+\left(\partial_\alpha g_{\nu\beta}
++\partial_\beta g_{\nu\alpha}
+-\partial_\nu g_{\alpha\beta}\right).
+\]
+Durante l'integrazione vanno valutati sulla traiettoria $x(\lambda)$.
+\item Il parametro $\lambda$ deve essere \textbf{affine}.
+Per una geodetica timelike possiamo scegliere $\lambda=\tau$, il tempo proprio.
+Il tempo coordinato $t$ non \'e, in generale, un parametro affine.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[t]{Dati iniziali e tipo di geodetica}
+\small\raggedright
+Poniamo $w^\mu=dx^\mu/d\lambda$. Per determinare una soluzione assegniamo
+\[
+\boxed{x^\mu(\lambda_0)=x_0^\mu,\qquad
+w^\mu(\lambda_0)=w_0^\mu:}
+\]
+un \textbf{evento iniziale} e una \textbf{tangente iniziale}.
+Per un moto fisico scegliamo la tangente diretta verso il futuro.
+\begin{itemize}
+\item \textbf{Particella massiva.} Scegliendo $\lambda=\tau$,
+$w^\mu=u^\mu=dx^\mu/d\tau$. La normalizzazione \'e
+\[
+g_{\mu\nu}u^\mu u^\nu=
+\begin{cases}
+-c^2,&\text{segnatura }(-+++),\\
++c^2,&\text{segnatura }(+---).
+\end{cases}
+\]
+\item \textbf{Fotone.} Si usa un parametro affine, distinto dal tempo proprio,
+con tangente non nulla e $g_{\mu\nu}w^\mu w^\nu=0$.
+\item \textbf{Conservazione del tipo causale.} La compatibilit\'a metrica
+della connessione di Levi-Civita e l'equazione geodetica implicano
+\[
+\frac{d}{d\lambda}g(w,w)
+=2g\bigl(\nabla_w w,w\bigr)=0.
+\]
+La normalizzazione imposta inizialmente si conserva lungo la soluzione.
+Questo significa che una geodetica inizialmente timelike rimane
+timelike, una nulla rimane nulla e una spacelike rimane spacelike.
+La tangente viene trasportata parallelamente e la compatibilit\'a
+metrica ne conserva la norma quadrata
+$g_{\mu\nu}w^\mu w^\nu$, quindi anche il segno.
+Le singole componenti $w^\mu$ possono comunque cambiare lungo
+la traiettoria.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[t]{Esempio: geodetiche in Minkowski}
+\small\raggedright
+In coordinate cartesiane inerziali la metrica \'e costante:
+\[
+g_{\mu\nu}=\eta_{\mu\nu}=\operatorname{diag}(-1,1,1,1),
+\qquad \Gamma^\mu{}_{\alpha\beta}=0.
+\]
+L'equazione geodetica si integra due volte:
+\[
+\frac{d^2x^\mu}{d\lambda^2}=0
+\quad\Longrightarrow\quad
+\frac{dx^\mu}{d\lambda}=w_0^\mu
+\quad\Longrightarrow\quad
+\boxed{x^\mu(\lambda)=x_0^\mu+w_0^\mu(\lambda-\lambda_0).}
+\]
+\begin{itemize}
+\item La soluzione \'e una \textbf{retta nello spaziotempo}.
+\item Per una particella massiva, scegliendo $\lambda=\tau$,
+\[
+t(\tau)=t_0+\gamma(\tau-\tau_0),\qquad
+\mathbf{x}(\tau)=\mathbf{x}_0+\gamma\mathbf{v}(\tau-\tau_0),
+\]
+con $\mathbf v$ costante, $|\mathbf v|<c$ e
+$\gamma=(1-v^2/c^2)^{-1/2}$: moto rettilineo uniforme.
+\item Per una geodetica nulla la stessa soluzione lineare soddisfa
+$\eta_{\mu\nu}w_0^\mu w_0^\nu=0$; la velocit\'a spaziale ha modulo $c$.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[t]{Schwarzschild: usare una quantit\'a conservata}
+\small\raggedright
+Consideriamo una particella massiva in \textbf{caduta radiale}, nella regione
+esterna con $f(r)>0$. Gli angoli restano costanti; con segnatura $(-+++)$:
+\[
+ds^2=-f(r)c^2dt^2+\frac{dr^2}{f(r)},\qquad
+f(r)=1-\frac{2GM}{rc^2}.
+\]
+Il punto indica ora $d/d\tau$. Per ricavare le equazioni geodetiche
+possiamo usare la lagrangiana quadratica
+\[
+\mathcal L=\frac12\left[-f(r)c^2\dot t^{\,2}
++\frac{\dot r^{\,2}}{f(r)}\right],
+\]
+imponendo poi la normalizzazione della quadrivelocit\'a.
+Poich\'e $\mathcal L$ non dipende esplicitamente da $t$,
+\[
+\frac{d}{d\tau}\frac{\partial\mathcal L}{\partial\dot t}=0
+\quad\Longrightarrow\quad
+-f(r)c^2\dot t=\text{costante}.
+\]
+Definiamo la costante adimensionale
+\[
+\boxed{e=f(r)\dot t,\qquad \dot t=\frac{e}{f(r)}.}
+\]
+Per una particella di massa $m$, $e=E/(mc^2)$, dove $E$ \'e l'energia
+conservata associata alla simmetria per traslazioni temporali.
+\end{frame}
+
+\begin{frame}[t]{Schwarzschild: integrare la caduta radiale}
+\small\raggedright
+La normalizzazione $g_{\mu\nu}u^\mu u^\nu=-c^2$ fornisce
+\[
+-fc^2\dot t^{\,2}+\frac{\dot r^{\,2}}{f}=-c^2.
+\]
+Sostituendo $\dot t=e/f$ e moltiplicando per $f$:
+\[
+-c^2e^2+\dot r^{\,2}=-c^2f
+\quad\Longrightarrow\quad
+\boxed{\dot r=\pm c\sqrt{e^2-f(r)},\qquad
+\dot t=\frac{e}{f(r)}.}
+\]
+\begin{itemize}
+\item $e$ \'e fissata dai dati iniziali. Il segno meno descrive il ramo
+di caduta verso raggi minori; il segno pi\'u quello verso raggi maggiori.
+\item Su un tratto con $r$ monotono, la prima equazione si integra come
+\[
+\boxed{\tau-\tau_0=\pm\frac1c\int_{r_0}^{r}
+\frac{dr'}{\sqrt{e^2-f(r')}}.}
+\]
+Invertendo questa relazione otteniamo $r(\tau)$.
+\item Si ricostruisce poi il tempo coordinato:
+\[
+t(\tau)=t_0+\int_{\tau_0}^{\tau}
+\frac{e}{f[r(\tau')]}\,d\tau'.
+\]
+La coppia $\bigl(t(\tau),r(\tau)\bigr)$ descrive la traiettoria radiale.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[t]{Integrazione numerica delle geodetiche}
+\small\raggedright
+Quando non si dispone di una soluzione analitica, si riscrive il problema
+come un sistema del primo ordine. Introducendo
+\[
+w^\mu=\frac{dx^\mu}{d\lambda},
+\]
+le quattro equazioni del secondo ordine diventano otto equazioni:
+\[
+\boxed{
+\begin{aligned}
+\frac{dx^\mu}{d\lambda}&=w^\mu,\\[3pt]
+\frac{dw^\mu}{d\lambda}
+&=-\Gamma^\mu{}_{\alpha\beta}(x)w^\alpha w^\beta.
+\end{aligned}}
+\]
+\begin{itemize}
+\item Si assegnano $x_0^\mu$ e $w_0^\mu$, con la normalizzazione appropriata.
+\item A ogni passo si valutano i coefficienti $\Gamma^\mu{}_{\alpha\beta}$
+nella posizione corrente e si aggiornano posizione e tangente.
+\item Un integratore, per esempio Runge--Kutta con passo adattativo,
+costruisce progressivamente $x^\mu(\lambda)$ e $w^\mu(\lambda)$.
+\item La conservazione di $g_{\mu\nu}w^\mu w^\nu$ e delle eventuali
+quantit\'a conservate fornisce un controllo dell'errore numerico.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[t]{Dati iniziali e condizioni agli estremi}
+\small\raggedright
+Le stesse equazioni geodetiche possono essere affrontate con due tipi
+di dati assegnati.
+\begin{itemize}
+\item \textbf{Problema ai dati iniziali: evolvere un moto.}
+\[
+x^\mu(\lambda_0)=x_0^\mu,\qquad
+\dot x^\mu(\lambda_0)=w_0^\mu.
+\]
+Si conoscono l'evento di partenza e la tangente iniziale.
+In una regione regolare, questi dati determinano una soluzione locale unica.
+\item \textbf{Problema con condizioni al contorno: collegare due eventi.}
+\[
+x^\mu(\lambda_A)=x_A^\mu,\qquad
+x^\mu(\lambda_B)=x_B^\mu.
+\]
+Si cercano le geodetiche che collegano gli eventi assegnati.
+La tangente iniziale deve essere determinata come parte della soluzione;
+globalmente possono esistere pi\'u geodetiche fra gli stessi eventi.
+\item \textbf{Collegamento con il principio variazionale.}
+Nel calcolo di $\delta S=0$ si fissano gli eventi estremi e si varia
+la curva. Una volta ricavata l'equazione geodetica, la si pu\'o integrare
+con dati iniziali oppure con condizioni al contorno.
+\end{itemize}
+\medskip
+{\scriptsize Riferimenti: D.~Tong, \emph{General Relativity},
+\href{https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S1.html}{\S\S\,1.2--1.3}
+e \href{https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S3.html}{\S\,3.3.1}.}
+\end{frame}
+
 \begin{frame}[t]{Equazione geodetica e accelerazione quadrivettoriale}\small\raggedright
 Con il tempo proprio come parametro affine:
 \[
@@ -648,21 +889,26 @@ Con il tempo proprio come parametro affine:
 +\Gamma^\mu{}_{\alpha\beta}
 \frac{dx^\alpha}{d\tau}\frac{dx^\beta}{d\tau}=0.
 \]
-In termini del campo tangente $u^\mu$:
+In termini del campo tangente $u^\mu$: $u^\nu\nabla_\nu u^\mu=\frac{du^\mu}{d\tau}+\Gamma^\mu{}_{\alpha\beta}u^\alpha u^\beta=0$.
+Ponendo $u^\mu=dx^\mu/d\lambda$, con $\lambda$ affine, e descrivendo localmente la tangente come campo $u^\mu(x)$, la regola della catena fornisce $du^\mu/d\lambda=u^\nu\partial_\nu u^\mu$. Dalla definizione di derivata covariante segue
 \[
 u^\nu\nabla_\nu u^\mu
-=\frac{du^\mu}{d\tau}+\Gamma^\mu{}_{\alpha\beta}u^\alpha u^\beta=0.
+=\frac{du^\mu}{d\lambda}
++\Gamma^\mu{}_{\nu\rho}u^\nu u^\rho
+=\frac{d^2x^\mu}{d\lambda^2}
++\Gamma^\mu{}_{\nu\rho}
+\frac{dx^\nu}{d\lambda}\frac{dx^\rho}{d\lambda}=0.
 \]
+L'equazione geodetica si scrive quindi $\nabla_u u=0$: la tangente viene trasportata parallelamente lungo la curva stessa. Usando inoltre la compatibilit\'a metrica, $\nabla_\rho g_{\mu\nu}=0$, $\frac{d}{d\lambda}(g_{\mu\nu}u^\mu u^\nu)=u^\rho\nabla_\rho(g_{\mu\nu}u^\mu u^\nu)=2g_{\mu\nu}u^\mu u^\rho\nabla_\rho u^\nu=0$. La norma quadrata della tangente, e dunque il suo tipo causale, rimane costante lungo la geodetica.
 \begin{itemize}
-\item Per un corpo libero (pressioni/forze non gravitazionali nulle) l'accelerazione propria e' zero.
-\item In coordinate arbitrarie $d^2x^\mu/d\tau^2$ puo' essere non nullo anche in caduta libera: non e' un quadrivettore isolatamente.
+\item Per un corpo libero (pressioni/forze non gravitazionali nulle) l'accelerazione propria \'e zero.
+\item In coordinate arbitrarie $d^2x^\mu/d\tau^2$ pu\'o essere non nullo anche in caduta libera: non \'e un quadrivettore isolatamente.
 \item Per un parametro non affine $\lambda$, l'equazione contiene un termine $f(\lambda)\dot x^\mu$.
 \end{itemize}
 
 \end{frame}
 
 \begin{frame}[t]{Esempio: simboli di Christoffel anche nello spazio piatto}\small\raggedright
-
 Sul piano euclideo in coordinate polari, $dl^2=dr^2+r^2d\phi^2$:
 \[
 \Gamma^r{}_{\phi\phi}=-r,\qquad
@@ -674,12 +920,10 @@ Equazioni geodetiche:
 \ddot\phi+\frac2r\dot r\dot\phi=0.
 \]
 Sono le equazioni di una retta in coordinate polari: connessione non nulla non implica necessariamente curvatura.
-\medskip
 In uno spaziotempo curvo, invece, non si possono annullare tutti i simboli di Christoffel in un'intera regione se $R^\rho{}_{\sigma\mu\nu}\ne0$.
-
 \end{frame}
 
-\subsection{Trasporto parallelo, Riemann e deviazione geodetica}\linkdest{rgriemann}
+\subsection{Trasporto parallelo, Riemann e deviazione geodetica} \linkdest{rgriemann}
 
 \begin{frame}[t]{Campi vettoriali e commutatore di Lie}
 \small\raggedright
@@ -719,26 +963,116 @@ Il passo radiale cambia \(dt/d\tau\), da cui
 \([\partial_r,u]=-M u/(r^2F)\).
 \end{frame}
 
-\begin{frame}[t]{Commutatore covariante: definizione di Riemann}
+\begin{frame}[t]{Campi vettoriali e commutatore di Lie: esempi}
 \small\raggedright
 
-La \textbf{curvatura della connessione} \(\nabla\) determina quanto
-cambia \(V\) dopo il trasporto parallelo attorno a un piccolo circuito
-nelle direzioni \(X,Y\), al primo ordine nell'area. Per Levi-Civita,
-la connessione è fissata dalla metrica.
+\textbf{Campo, derivata e flusso.}
+Un campo vettoriale assegna una tangente a ogni punto:
 \[
-R(X,Y)V=\nabla_X(\nabla_Y V)-\nabla_Y(\nabla_X V)-\nabla_{[X,Y]}V.
+X=X^\mu(x)\partial_\mu,\qquad
+X(f)=X^\mu\partial_\mu f.
 \]
+Le sue curve integrali $x(s)$ sono definite da $dx^\mu/ds=X^\mu[x(s)]$: seguire il flusso significa muoversi lungo queste curve.
 
-La regola del prodotto applicata a \(fV\) dà
+\textbf{Commutatore.}
+Confrontando i due ordini di derivazione:
 \[
-[\nabla_X,\nabla_Y](fV)
-=f[\nabla_X,\nabla_Y]V+[X,Y](f)V.
+\begin{aligned}
+[X,Y](f)&=X(Y(f))-Y(X(f)),\\
+[X,Y]^\nu&=X^\mu\partial_\mu Y^\nu
+           -Y^\mu\partial_\mu X^\nu.
+\end{aligned}
 \]
+Le derivate seconde di $f$ si cancellano: il risultato \'e ancora un campo vettoriale.
+\begin{itemize}
+\item \textbf{Traslazioni che commutano.}
+Nel piano cartesiano, $X=\partial_x$ e $Y=\partial_y$:
+\[
+[X,Y](f)=\partial_x\partial_y f-\partial_y\partial_x f=0.
+\]
+Partendo da $(x,y)$, un passo $a$ lungo $X$ e uno $b$ lungo $Y$
+portano a $(x+a,y+b)$ in entrambi gli ordini.
+
+\item \textbf{Flussi che non commutano.}
+Scegliamo $X=\partial_x$ e $Y=x\partial_y$:
+\[
+[X,Y](f)=\partial_x(x\partial_y f)
+-x\partial_y\partial_x f=\partial_y f,
+\qquad \boxed{[X,Y]=\partial_y}.
+\]
+Il flusso di $Y$ produce uno spostamento verticale proporzionale a $x$:
+\[
+\begin{aligned}
+\text{prima }X\text{, poi }Y &: (x+a,\ y+b(x+a)),\\
+\text{prima }Y\text{, poi }X &: (x+a,\ y+bx).
+\end{aligned}
+\]
+I punti finali differiscono di $(0,ab)$: cambiare prima $x$
+modifica il successivo spostamento verticale.
+\end{itemize}
+
+\textbf{Significato geometrico.}
+Il commutatore descrive la noncommutativit\'a dei flussi.
+Non richiede metrica o connessione e pu\'o essere non nullo
+anche nel piano piatto: non misura direttamente la curvatura.
+\end{frame}
+
+\begin{frame}[t]{Commutatore di Lie: l'esempio di Schwarzschild}
+\small\raggedright
+In unit\'a $G=c=1$, nella regione esterna:
+\[
+F(r)=1-\frac{2M}{r},\qquad r>2M,\qquad |g_{tt}|=F(r).
+\]
+\begin{itemize}
+\item \textbf{Il campo degli osservatori statici.}
+Ogni osservatore rimane a $r,\theta,\phi$ costanti.
+Il suo orologio misura
+\[
+d\tau=\sqrt F\,dt,\qquad
+u=\frac{dx^\mu}{d\tau}\partial_\mu
+=\frac{dt}{d\tau}\partial_t
+=F^{-1/2}\partial_t.
+\]
+Il campo $u$ descrive una famiglia di osservatori statici:
+il fattore $dt/d\tau$ varia da un raggio all'altro.
+La relazione per $d\tau$ vale per entrambe le segnature.
+\item \textbf{Calcolo del commutatore.}
+Per un qualunque campo scalare $f$, usando
+$[\partial_r,\partial_t]=0$ e $F'=2M/r^2$:
+$[\partial_r,u](f)=\partial_r(F^{-1/2}\partial_t f)-F^{-1/2}\partial_t\partial_r f=\partial_r(F^{-1/2})\,\partial_t f=-\frac{M}{r^2F^{3/2}}\,\partial_t f$.
+Poich\'e vale per ogni $f$: $[\partial_r,u]=-\frac{M}{r^2F}\,u$.
+\item \textbf{Interpretazione mediante i flussi.} Un passo radiale $\delta r$ passa da un osservatore statico
+a un altro. Avanzare del tempo proprio $\delta\tau$ produce un intervallo coordinato
+$\delta t=\delta\tau/\sqrt{F(r+\delta r)}$.
+Invertendo l'ordine, si usa invece $F(r)$.
+La differenza fra le date finali \'e $\Delta t\simeq\delta r\,\delta\tau\,\partial_r(F^{-1/2})=-\frac{M\,\delta r\,\delta\tau}{r^2F^{3/2}}$.
+Il commutatore esprime questa differenza fra i due ordini.
+\end{itemize}
+Gli osservatori statici sono sostenuti, quindi accelerati:
+$\nabla_u u\ne0$.
+Il commutatore di Lie confronta i flussi scelti;
+non misura direttamente la curvatura.
+\end{frame}
+
+\begin{frame}[t]{Commutatore covariante: definizione di Riemann}
+\small\raggedright
+La \textbf{curvatura della connessione} \(\nabla\) determina quanto cambia \(V\) dopo il trasporto parallelo attorno a un piccolo circuito nelle direzioni \(X,Y\), al primo ordine nell'area. Per Levi-Civita, la connessione \'e fissata dalla metrica $R(X,Y)V=\nabla_X(\nabla_Y V)-\nabla_Y(\nabla_X V)-\nabla_{[X,Y]}V$.
+\begin{columns}[T]
+    \begin{column}{0.4\textwidth}
+La regola del prodotto applicata a \(fV\) d\'a: $[\nabla_X,\nabla_Y](fV)
+=f[\nabla_X,\nabla_Y]V+[X,Y](f)V$.
 Sottraendo \(\nabla_{[X,Y]}(fV)\) si ottiene \(R(X,Y)(fV)=fR(X,Y)V\).
-In coordinate, \(R(e_\mu,e_\nu)e_\sigma=R^\rho{}_{\sigma\mu\nu}e_\rho\).
-
-\medskip
+In coordinate, \(R(e_\mu,e_\nu)e_\sigma=R^\rho{}_{\sigma\mu\nu}e_\rho\), dove $e_\rho$ sono vettori di una base locale dello spazio tangente.
+    \end{column}
+    \begin{column}{0.6\textwidth}
+        \begin{align*}
+            &Z=[X,Y],\ Z\indices{^{\rho}}=X\indices{^{\alpha}}\partial_{\alpha}Y\indices{^{\rho}}-Y\indices{^{\alpha}}\partial_{\alpha}X\indices{^{\rho}}\\
+            &\nabla_Z(V)\indices{^{\mu}}=[X,Y]\indices{^{\rho}}(\partial_{\rho}V\indices{^{\mu}}+\Gamma\indices{^{\mu}_{\rho\sigma}}V\indices{^{\sigma}})\\
+            &\nabla_Z(fV)=Z(f)V+f\nabla_ZV,\ (\nabla_Z(fV))\indices{^{\mu}}=Z\indices{^{\rho}}[\partial_{\rho}(fV\indices{^{\mu}})+\Gamma\indices{^{\mu}_{\rho\sigma}}fV\indices{^{\sigma}}]\\
+            &=(Z\indices{^{\rho}}\partial_{\rho}f)V\indices{^{\mu}}+fZ\indices{^{\rho}}(\partial_{\rho}V\indices{^{\mu}}+\Gamma\indices{^{\mu}_{\rho\sigma}}V\indices{^{\sigma}})\tag{Regola di Leibniz}
+        \end{align*}
+    \end{column}
+\end{columns}
 \textbf{Marea radiale in Schwarzschild.}
 Con \(e_{\hat r}=\sqrt F\,\partial_r\) si ha
 \[
@@ -751,15 +1085,12 @@ radiale \(\xi^{\hat r}\) ha accelerazione relativa \(2M\xi^{\hat r}/r^3\).
 
 \begin{frame}[t]{Commutatore covariante: calcolo in componenti}
 \small\raggedright
-
 Nella \textbf{base coordinata}, \(e_\mu=\partial/\partial x^\mu\) è tangente
 alla linea in cui varia solo \(x^\mu\). Vale \([e_\mu,e_\nu]=0\) perché
 le derivate parziali commutano.
-
 Con \(D_\mu=\nabla_{e_\mu}\) confrontiamo i due ordini di derivazione.
 Dai Christoffel vogliamo ricavare il coefficiente di \(V^\sigma\) in
 \(\bigl([D_\mu,D_\nu]V\bigr)^\rho=R^\rho{}_{\sigma\mu\nu}V^\sigma\).
-
 Si parte da \((D_\nu V)^\rho=\partial_\nu V^\rho+\Gamma^\rho{}_{\nu\sigma}V^\sigma\).
 \[
 \begin{aligned}
@@ -774,73 +1105,30 @@ Si parte da \((D_\nu V)^\rho=\partial_\nu V^\rho+\Gamma^\rho{}_{\nu\sigma}V^\sig
 \]
 Nella sottrazione le derivate parziali seconde di \(V\) si elidono
 per commutatività e i termini con \(\partial V\) si cancellano a coppie.
-Resta il coefficiente
-\[
-\begin{aligned}
-R^\rho{}_{\sigma\mu\nu}
-&=\partial_\mu\Gamma^\rho{}_{\nu\sigma}
-  -\partial_\nu\Gamma^\rho{}_{\mu\sigma}\\
-&\quad+\Gamma^\rho{}_{\mu\lambda}\Gamma^\lambda{}_{\nu\sigma}
-  -\Gamma^\rho{}_{\nu\lambda}\Gamma^\lambda{}_{\mu\sigma}.
-\end{aligned}
-\]
+Resta il coefficiente $R^\rho{}_{\sigma\mu\nu}=\partial_\mu\Gamma^\rho{}_{\nu\sigma}-\partial_\nu\Gamma^\rho{}_{\mu\sigma}+\Gamma^\rho{}_{\mu\lambda}\Gamma^\lambda{}_{\nu\sigma}-\Gamma^\rho{}_{\nu\lambda}\Gamma^\lambda{}_{\mu\sigma}$.
 Per contrazione si ottengono
 \(R_{\sigma\nu}=R^\rho{}_{\sigma\rho\nu}\) e
 \(\mathcal R=g^{\sigma\nu}R_{\sigma\nu}\).
 Alcuni testi adottano la convenzione di segno opposta per Riemann.
 \end{frame}
 
-\begin{frame}[t]{Simmetrie della curvatura}\small\raggedright
-
-Abbassando il primo indice, $R_{\rho\sigma\mu\nu}=g_{\rho\alpha}R^\alpha{}_{\sigma\mu\nu}$:
-\[
-R_{\rho\sigma\mu\nu}=-R_{\sigma\rho\mu\nu},\quad
-R_{\rho\sigma\mu\nu}=-R_{\rho\sigma\nu\mu},\quad
-R_{\rho\sigma\mu\nu}=R_{\mu\nu\rho\sigma}.
-\]
-Identita' algebrica di Bianchi:
-\[
-R_{\rho[\sigma\mu\nu]}=0.
-\]
+\begin{frame}[t]{Simmetrie della curvatura - Tensore di Einstein}\small\raggedright
+Abbassando il primo indice, $R_{\rho\sigma\mu\nu}=g_{\rho\alpha}R^\alpha{}_{\sigma\mu\nu}$: $R_{\rho\sigma\mu\nu}=-R_{\sigma\rho\mu\nu}$, $R_{\rho\sigma\mu\nu}=-R_{\rho\sigma\nu\mu}$, $R_{\rho\sigma\mu\nu}=R_{\mu\nu\rho\sigma}$. Identit\'a algebrica di Bianchi: $R_{\rho[\sigma\mu\nu]}=0$.
 In 4 dimensioni il tensore di Riemann possiede $20$ componenti indipendenti, non $4^4=256$.
 \medskip
-La contrazione $R_{\mu\nu}$ e' simmetrica per una connessione Levi-Civita. Il tensore di Einstein
-\[
-G_{\mu\nu}=R_{\mu\nu}-\frac12g_{\mu\nu}\mathcal R
-\]
-ha divergenza covariante nulla, $\nabla_\mu G^{\mu\nu}=0$ (Bianchi contratta).
-
+La contrazione $R_{\mu\nu}$ \'e simmetrica per una connessione Levi-Civita. Il tensore di Einstein $G_{\mu\nu}=R_{\mu\nu}-\frac12g_{\mu\nu}\mathcal R$ ha divergenza covariante nulla, $\nabla_\mu G^{\mu\nu}=0$ (Bianchi contratta).
 \end{frame}
 
 \begin{frame}[t]{Deviazione geodetica: costruzione geometrica}\small\raggedright
+    Sia $x^\mu(\tau,s)$ una famiglia di geodesiche timelike vicine, $\tau$ lungo la geodetica, $s$ passando a geodetiche vicine. Definiamo: $u^\mu=\frac{\partial x^\mu}{\partial\tau}$, $\xi^\mu=\frac{\partial x^\mu}{\partial s}$.
+    Il tensore mareale relativo alla quadrivelocit\'a $u^\mu$ descrive le accelerazioni relative delle particelle vicine in caduta libera: $\frac{D^2\xi^\mu}{d\tau^2}=-\mathcal H^\mu{}_{\nu}(u)\,\xi^\nu$: $\mathcal H^\mu{}_{\nu}(u)\equiv R^\mu{}_{\alpha\nu\beta}\,u^\alpha u^\beta$.
+Il segno meno segue dall'antisimmetria negli ultimi due indici: $R^\mu{}_{\alpha\beta\nu}=-R^\mu{}_{\alpha\nu\beta}$.
 
-Sia $x^\mu(\tau,s)$ una famiglia di geodesiche timelike vicine. Definiamo:
-\[
-u^\mu=\frac{\partial x^\mu}{\partial\tau},\qquad
-\xi^\mu=\frac{\partial x^\mu}{\partial s}.
-\]
-Se le coordinate $(\tau,s)$ sono regolari, $[u,\xi]=0$, e con torsione nulla:
-\[
-\nabla_u\xi=\nabla_\xi u.
-\]
-La geodeticita' fornisce $\nabla_u u=0$. Allora
-\[
-\nabla_u\nabla_u\xi
-=\nabla_u\nabla_\xi u
-=\nabla_\xi\underbrace{\nabla_u u}_{0}
-+R(u,\xi)u.
-\]
-Con la convenzione di Riemann dichiarata:
-\[
-\frac{D^2\xi^\mu}{d\tau^2}
-=R^\mu{}_{\nu\alpha\beta}u^\nu u^\alpha\xi^\beta.
-\]
+Se le coordinate $(\tau,s)$ sono regolari, $[u,\xi]=0$, e con torsione nulla: $\nabla_u\xi=\nabla_\xi u$. La geodeticit\'a fornisce $\nabla_u u=0$. Allora $\nabla_u\nabla_u\xi=\nabla_u\nabla_\xi u=\nabla_\xi\underbrace{\nabla_u u}_{0}+R(u,\xi)u$. Con la convenzione di Riemann dichiarata: $\frac{D^2\xi^\mu}{d\tau^2}=R^\mu{}_{\nu\alpha\beta}u^\nu u^\alpha\xi^\beta$.
 Il segno cambia in autori che definiscono $R$ tramite il commutatore opposto.
-
 \end{frame}
 
 \begin{frame}[t]{Deviazione geodetica: limite newtoniano}\small\raggedright
-
 Per due particelle in caduta libera con separazione spaziale $\boldsymbol\xi$, le rispettive accelerazioni differiscono:
 \[
 \begin{aligned}
@@ -850,22 +1138,299 @@ Per due particelle in caduta libera con separazione spaziale $\boldsymbol\xi$, l
 &\simeq-\bigl(\partial_i\partial_j\Phi\bigr)\xi^j\,\mathbf e_i.
 \end{aligned}
 \]
+Pertanto $\frac{d^2\xi^i}{dt^2}=-\partial_i\partial_j\Phi\,\xi^j$.
+Il tensore mareale \'e l'Hessiano del potenziale; per una massa puntiforme $\Phi=-GM/r$ produce stiramento radiale e compressione trasversa.
+\textbf{Interpretazione:} in caduta libera il campo gravitazionale uniforme \'e eliminabile localmente, ma il gradiente del campo (curvatura) no.
+Nel limite newtoniano si ritrova l'Hessiano del potenziale: $H_{ij}\equiv\partial_i\partial_j\Phi$, $\mathcal H^i{}_{j}(u)\simeq H^i{}_{j}=\delta^{ik}H_{kj}$. La deviazione geodetica diventa $\frac{d^2\xi^i}{dt^2}=-H^i{}_{j}\,\xi^j=-\delta^{ik}\partial_k\partial_j\Phi\,\xi^j$.
+\end{frame}
+
+% Sostituire il vecchio frame "Simmetrie della curvatura" con questo blocco.
+% In alternativa, al posto del vecchio frame usare:
+% \input{simmetrie-curvatura-einstein-20261126}
+% Frammento da includere nel documento principale: non contiene un preambolo.
+% Richiede Beamer e amsmath, gi\'a presenti nel progetto.
+% Convenzione: R(X,Y)V = nabla_X nabla_Y V - nabla_Y nabla_X V
+%                         - nabla_[X,Y] V.
+% Componenti: R(e_mu,e_nu)e_sigma = R^rho_{sigma mu nu} e_rho.
+% Ricci: R_{mu nu} = R^rho_{mu rho nu}; scalare: mathcal R.
+% Le formule valgono per entrambe le segnature della metrica.
+
+\begin{frame}[t]{Simmetrie della curvatura}
+\small\raggedright
+Per la connessione di Levi-Civita, abbassiamo il primo indice:
+\[
+R_{\rho\sigma\mu\nu}
+=g_{\rho\alpha}R^\alpha{}_{\sigma\mu\nu}.
+\]
+Le simmetrie algebriche sono
+\[
+\begin{aligned}
+R_{\rho\sigma\mu\nu}&=-R_{\sigma\rho\mu\nu}
+&&\text{(antisimmetria nella prima coppia)},\\
+R_{\rho\sigma\mu\nu}&=-R_{\rho\sigma\nu\mu}
+&&\text{(antisimmetria nella seconda coppia)},\\
+R_{\rho\sigma\mu\nu}&=R_{\mu\nu\rho\sigma}
+&&\text{(scambio delle due coppie)}.
+\end{aligned}
+\]
+L'\textbf{identit\'a algebrica di Bianchi} si scrive
+\[
+\boxed{
+R_{\rho\sigma\mu\nu}
++R_{\rho\mu\nu\sigma}
++R_{\rho\nu\sigma\mu}=0
+}
+\qquad\Longleftrightarrow\qquad
+R_{\rho[\sigma\mu\nu]}=0.
+\]
+Queste relazioni riducono le componenti indipendenti a
+\[
+N_R=\frac{D^2(D^2-1)}{12}
+\quad\Longrightarrow\quad
+N_R=20\quad\text{in }D=4\quad\text{(anzich\'e }4^4=256\text{)}.
+\]
+Per costruire un tensore a divergenza nulla useremo anche
+l'\textbf{identit\'a differenziale di Bianchi}.
+\end{frame}
+
+\begin{frame}[t]{Componenti indipendenti di Riemann: calcolo di $N_R$}
+\small\raggedright
+Per Levi-Civita in $D$ dimensioni, $n$ conta le coppie antisimmetriche.
+\begin{enumerate}
+\item \textbf{Coppie antisimmetriche:} $n=\binom D2=\frac{D(D-1)}2$; si scelgono due indici fra $D$.
+\item \textbf{Scambio delle coppie:} matrice $n\times n$ simmetrica, con
+\item \textbf{Bianchi algebrica:} $\binom D4=\frac{D(D-1)(D-2)(D-3)}{24}$ vincoli indipendenti.
+\end{enumerate}
+Sostituendo $n=D(D-1)/2$ e sviluppando ogni fattore:
+\[
+\begin{aligned}
+N_R
+&=\frac{n(n+1)}2-\binom D4=\frac12\,\frac{D(D-1)}2
+  \left[\frac{D(D-1)}2+1\right]
+  -\frac{D(D-1)(D-2)(D-3)}{24}\\
+&=\frac{D(D-1)[D(D-1)+2]}8
+  -\frac{D(D-1)(D-2)(D-3)}{24}\\
+&=\frac{D(D-1)}{24}
+  \left\{3[D(D-1)+2]-(D-2)(D-3)\right\}\\
+&=\frac{D(D-1)}{24}
+  \left[3(D^2-D+2)-(D^2-5D+6)\right]\\
+&=\frac{D(D-1)}{24}
+  \left[3D^2-3D+6-D^2+5D-6\right]\\
+&=\frac{D(D-1)(2D^2+2D)}{24}
+ =\frac{D(D-1)\,2D(D+1)}{24}\\
+&=\frac{D^2(D-1)(D+1)}{12}
+ =\boxed{\frac{D^2(D^2-1)}{12}}.
+\end{aligned}
+\]
+\textbf{Verifica in $D=4$:} $N_R=\frac{4^2(4^2-1)}{12}=\frac{16\cdot15}{12}=\frac{240}{12}=20$.
+\end{frame}
+
+\begin{frame}[t]{Tensore di Ricci e scalare di curvatura}
+\small\raggedright
+Definiamo la contrazione di Ricci, con la convenzione gi\'a fissata:
+\[
+\boxed{
+R_{\mu\nu}=R^\rho{}_{\mu\rho\nu}
+=g^{\rho\sigma}R_{\rho\mu\sigma\nu}.
+}
+\]
+Lo scambio delle coppie e la simmetria di $g^{\rho\sigma}$ danno
+\[
+\begin{aligned}
+R_{\nu\mu}
+&=g^{\rho\sigma}R_{\rho\nu\sigma\mu}\\
+&=g^{\rho\sigma}R_{\sigma\mu\rho\nu}
+&&\text{(scambio delle coppie)},\\
+&=g^{\rho\sigma}R_{\rho\mu\sigma\nu}
+&&\text{(rinomina degli indici muti $\rho\leftrightarrow\sigma$)},\\
+&=R_{\mu\nu}.
+\end{aligned}
+\]
+Contraendo ancora otteniamo lo scalare di curvatura:
+\[
+\boxed{\mathcal R=g^{\mu\nu}R_{\mu\nu}.}
+\]
+Abbiamo cos\'i due tensori simmetrici a due indici,
+$R_{\mu\nu}$ e $\mathcal R\,g_{\mu\nu}$,
+lineari nella curvatura. Cerchiamo una loro combinazione
+la cui divergenza covariante si annulli identicamente.
+\end{frame}
+
+\begin{frame}[t]{Bianchi differenziale: prima contrazione}
+\small\raggedright
+Per la connessione di Levi-Civita vale l'identit\'a differenziale
+\[
+\boxed{
+\nabla_\lambda R^\rho{}_{\sigma\mu\nu}
++\nabla_\mu R^\rho{}_{\sigma\nu\lambda}
++\nabla_\nu R^\rho{}_{\sigma\lambda\mu}=0.
+}
+\]
+Questa relazione coinvolge derivate della curvatura e completa
+le simmetrie algebriche del primo frame.
+
+\medskip
+\textbf{Contraiamo $\rho$ con $\lambda$}, cio\'e li poniamo uguali
+e sommiamo:
+\[
+\nabla_\rho R^\rho{}_{\sigma\mu\nu}
++\nabla_\mu R^\rho{}_{\sigma\nu\rho}
++\nabla_\nu R^\rho{}_{\sigma\rho\mu}=0.
+\]
+L'antisimmetria negli ultimi due indici e la definizione di Ricci implicano
+\[
+R^\rho{}_{\sigma\nu\rho}
+=-R^\rho{}_{\sigma\rho\nu}=-R_{\sigma\nu},
+\qquad
+R^\rho{}_{\sigma\rho\mu}=R_{\sigma\mu}.
+\]
 Pertanto
 \[
-\frac{d^2\xi^i}{dt^2}
-=-\partial_i\partial_j\Phi\,\xi^j.
+\boxed{
+\nabla_\rho R^\rho{}_{\sigma\mu\nu}
+=\nabla_\mu R_{\sigma\nu}-\nabla_\nu R_{\sigma\mu}.
+}
 \]
-Il tensore mareale e' l'Hessiano del potenziale; per una massa puntiforme $\Phi=-GM/r$ produce stiramento radiale e compressione trasversa.
-\medskip
-\textbf{Interpretazione:} in caduta libera il campo gravitazionale uniforme e' eliminabile localmente, ma il gradiente del campo (curvatura) no.
+Questa prima contrazione lega la divergenza di Riemann
+alle derivate di Ricci.
+\end{frame}
 
+\begin{frame}[t]{Bianchi contratta: seconda contrazione}
+\small\raggedright
+Contraiamo la relazione precedente con $g^{\sigma\mu}$. La compatibilit\'a metrica $\nabla g=0$ permette di portare la metrica dentro o fuori dalle derivate. Il segno del membro sinistro segue dall'antisimmetria nella prima coppia:
+\[
+\begin{aligned}
+g^{\sigma\mu}R^\rho{}_{\sigma\mu\nu}
+&=g^{\rho\alpha}g^{\sigma\mu}R_{\alpha\sigma\mu\nu}\\
+&=-g^{\rho\alpha}g^{\sigma\mu}R_{\sigma\alpha\mu\nu}
+=-g^{\rho\alpha}R_{\alpha\nu}
+=-R^\rho{}_{\nu}.
+\end{aligned}
+\]
+Nel membro destro riconosciamo $g^{\sigma\mu}\nabla_\mu R_{\sigma\nu}=\nabla^\sigma R_{\sigma\nu}$, $g^{\sigma\mu}\nabla_\nu R_{\sigma\mu}=\nabla_\nu\mathcal R$
+Quindi
+\[
+-\nabla_\rho R^\rho{}_{\nu}
+=\nabla_\rho R^\rho{}_{\nu}-\nabla_\nu\mathcal R
+\quad\Longrightarrow\quad
+\boxed{\nabla^\mu R_{\mu\nu}=\frac12\nabla_\nu\mathcal R.}
+\]
+Questa \'e l'\textbf{identit\'a di Bianchi contratta}: determina la combinazione di Ricci e scalare con divergenza nulla.
+\end{frame}
+
+% Frame da inserire prima della costruzione del tensore di Einstein.
+\begin{frame}[t]{Motivazione fisica del tensore di Einstein}
+\small\raggedright
+Cerchiamo una legge che colleghi geometria e materia: $E_{\mu\nu}[g]=\kappa T_{\mu\nu}$.
+Il candidato geometrico deve avere caratteristiche appropriate:
+\begin{itemize}
+\item \textbf{Tensoriale:} l'equazione deve valere in qualunque sistema di coordinate.
+\item \textbf{Simmetrico, a due indici:} stessa struttura del tensore energia--impulso,
+$T_{\mu\nu}=T_{\nu\mu}$.
+\item \textbf{Divergenza covariante nulla:} coerenza con la conservazione locale
+dell'energia--impulso totale, $\nabla^\mu T_{\mu\nu}=0$.
+\item \textbf{Locale, con al pi\'u derivate seconde della metrica:}
+scelta semplice con equazioni del secondo ordine e un limite newtoniano appropriato.
+\end{itemize}
+\textbf{Ricci da solo imporrebbe un vincolo eccessivo sulla materia.}
+Per la Bianchi contratta, proporre $R_{\mu\nu}=\kappa T_{\mu\nu}$ darebbe
+\[
+\frac12\nabla_\nu\mathcal R
+=\nabla^\mu R_{\mu\nu}
+=\kappa\nabla^\mu T_{\mu\nu}=0.
+\]
+Si imporrebbe cos\'i uno scalare di curvatura costante,
+restringendo eccessivamente le distribuzioni di materia ammesse.
+
+\textbf{La combinazione di Einstein soddisfa invece un'identit\'a geometrica:}
+\[
+\boxed{G_{\mu\nu}=R_{\mu\nu}-\frac12g_{\mu\nu}\mathcal R},
+\qquad
+\boxed{\nabla^\mu G_{\mu\nu}=0}.
+\]
+Nell'ansatz lineare nella curvatura, con coefficienti costanti,
+restano una normalizzazione e il termine ammesso $\Lambda g_{\mu\nu}$.
+Costruzioni pi\'u generali conducono ad altre teorie gravitazionali.
+\end{frame}
+
+\begin{frame}[t]{Dalla Bianchi contratta al tensore di Einstein}
+\small\raggedright
+Cerchiamo, con $a,b,C$ costanti, una combinazione simmetrica
+lineare nella curvatura, includendo un termine proporzionale alla metrica:
+\[
+H_{\mu\nu}=aR_{\mu\nu}+b\mathcal R\,g_{\mu\nu}+C\,g_{\mu\nu}.
+\]
+Usando $\nabla g=0$ e la Bianchi contratta,
+\[
+\begin{aligned}
+\nabla^\mu H_{\mu\nu}
+&=a\nabla^\mu R_{\mu\nu}+b\nabla_\nu\mathcal R\\
+&=\left(\frac a2+b\right)\nabla_\nu\mathcal R.
+\end{aligned}
+\]
+Per avere divergenza nulla per qualunque metrica, imponiamo
+$b=-a/2$. Con $a=1$ e $C=0$ definiamo
+\[
+\boxed{G_{\mu\nu}=R_{\mu\nu}-\frac12g_{\mu\nu}\mathcal R},
+\qquad
+\boxed{\nabla^\mu G_{\mu\nu}=0}.
+\]
+All'interno di questo ansatz, $H_{\mu\nu}=aG_{\mu\nu}+C\,g_{\mu\nu}$.
+Il termine $\Lambda_{\rm cosm}g_{\mu\nu}$, con $\Lambda_{\rm cosm}$ costante,
+ha anch'esso divergenza nulla.
+
+\medskip
+\textbf{Geometria e legge fisica.}
+L'accoppiamento $G_{\mu\nu}+\Lambda_{\rm cosm}g_{\mu\nu}=\kappa T_{\mu\nu}$
+\'e il passo fisico successivo: la geometria garantisce la compatibilit\'a
+con $\nabla^\mu T_{\mu\nu}=0$; il limite newtoniano fissa
+$\kappa=8\pi G/c^4$.
+La costruzione vale per entrambe le segnature.
+\end{frame}
+
+% Frame riassuntivo da inserire dopo la costruzione del tensore di Einstein.
+% Frammento Beamer: richiede amsmath, gi\'a usato nel progetto.
+\begin{frame}[t]{Contrazioni della curvatura: significato fisico}
+\small\raggedright
+\begin{itemize}
+\item \textbf{Dalle maree alle tracce.}
+Riemann descrive le accelerazioni relative di particelle in caduta libera.
+Ricci ne raccoglie una traccia: $R_{\mu\nu}u^\mu u^\nu$ controlla
+il contributo della curvatura alla focalizzazione di un fascio di geodesiche.
+
+\item \textbf{Analogo newtoniano.}
+In coordinate cartesiane, la matrice mareale deriva dall'Hessiano del potenziale:
+\[
+H_{ij}=\partial_i\partial_j\Phi,\qquad
+\delta a^i=-H^i{}_j\xi^j,\qquad
+\operatorname{tr}H=\nabla^2\Phi=4\pi G\rho.
+\]
+Fuori da una massa puntiforme, la traccia si annulla mentre restano
+stiramento radiale e compressioni trasverse.
+
+\item \textbf{Le contrazioni conservano informazione parziale.}
+Nell'esterno di Schwarzschild, $R_{\mu\nu}=0$ e $\mathcal R=0$,
+ma $R^\rho{}_{\sigma\mu\nu}\ne0$: le maree sono presenti.
+
+\item \textbf{Perch\'e contrarre Bianchi?}
+Le due contrazioni estraggono un vincolo tra le derivate della curvatura:
+\[
+\nabla^\mu R_{\mu\nu}=\frac12\nabla_\nu\mathcal R
+\quad\Longrightarrow\quad
+\boxed{\nabla^\mu G_{\mu\nu}=0}.
+\]
+Questo rende l'accoppiamento $G_{\mu\nu}=\kappa T_{\mu\nu}$
+coerente con la conservazione covariante locale
+$\nabla^\mu T_{\mu\nu}=0$.
+L'equazione di campo introduce il contenuto fisico della teoria.
+\end{itemize}
 \end{frame}
 
 \subsection{Stokes, corrente conservata e Killing}\linkdest{rgstokesconservation}
 
 \begin{frame}[t]{Teorema di Stokes e divergenza covariante}\small\raggedright
 
-Su una regione $\mathcal V$ orientata di una varieta' pseudo-riemanniana:
+Su una regione $\mathcal V$ orientata di una variet\'a pseudo-riemanniana:
 \[
 \int_{\mathcal V}d\omega=\int_{\partial\mathcal V}\omega.
 \]
@@ -878,7 +1443,7 @@ Quindi, con orientazioni appropriate delle normali,
 \int_{\mathcal V}\nabla_\mu J^\mu\sqrt{|g|}\,d^4x
 =\int_{\partial\mathcal V}J^\mu\,d\Sigma_\mu.
 \]
-Qui $d\Sigma_\mu=n_\mu\,d\Sigma$ e' l'elemento orientato della superficie tridimensionale.
+Qui $d\Sigma_\mu=n_\mu\,d\Sigma$ \'e l'elemento orientato della superficie tridimensionale.
 
 \end{frame}
 
@@ -893,18 +1458,18 @@ Consideriamo una regione delimitata da due ipersuperfici spaziali $\Sigma_1,\Sig
 0=\int_{\partial\mathcal V}J_B^\mu\,d\Sigma_\mu
 =N_B[\Sigma_2]-N_B[\Sigma_1]+\Phi_{\mathcal B}.
 \]
-Se il flusso laterale e' nullo ($\Phi_{\mathcal B}=0$), allora
+Se il flusso laterale \'e nullo ($\Phi_{\mathcal B}=0$), allora
 \[
 N_B[\Sigma_2]=N_B[\Sigma_1],\qquad
 N_B[\Sigma]=\int_\Sigma J_B^\mu n_\mu\,d\Sigma.
 \]
-Questa e' la forma covariante del principio utilizzato per definire la \emph{massa barionica} delle stelle.
+Questa \'e la forma covariante del principio utilizzato per definire la \emph{massa barionica} delle stelle.
 
 \end{frame}
 
 \begin{frame}[t]{Vettori di Killing ed energia conservata}\small\raggedright
 
-Un vettore $\xi^\mu$ e' di Killing se
+Un vettore $\xi^\mu$ \'e di Killing se
 \[
 \nabla_\mu\xi_\nu+\nabla_\nu\xi_\mu=0.
 \]
@@ -913,7 +1478,7 @@ Per una geodesica $p^\mu=mu^\mu$ (o fotone $p^\mu$), vale
 \frac d{d\lambda}(p_\mu\xi^\mu)
 =p^\nu p^\mu\nabla_\nu\xi_\mu=0,
 \]
-perche' $p^\mu p^\nu$ e' simmetrico, $\nabla_{(\nu}\xi_{\mu)}=0$.
+perch\'e $p^\mu p^\nu$ \'e simmetrico, $\nabla_{(\nu}\xi_{\mu)}=0$.
 \medskip
 Per un fluido con $\nabla_\mu T^{\mu\nu}=0$:
 \[
@@ -925,22 +1490,180 @@ Per un fluido con $\nabla_\mu T^{\mu\nu}=0$:
 
 \end{frame}
 
+% Sostituisce il vecchio frame "Vettori di Killing ed energia conservata"
+% con tre frame. Si pu\'o inserire mediante:
+% \input{killing-energia-tempi-espliciti-20261127}
+% K indica il campo di Killing; xi resta disponibile per la deviazione geodetica.
+% I fattori di c sono espliciti e si mantengono entrambe le segnature.
+% Il secondo frame assume una metrica STATICA, con g_ti=0.
+% Il N qui usato \'e il lapse statico: per una metrica con shift non nullo
+% gli osservatori lungo K non coincidono in generale con gli ZAMO.
+
+\begin{frame}[t]{Vettori di Killing: parametri e costante del moto}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+\setlength{\abovedisplayshortskip}{1pt}
+\setlength{\belowdisplayshortskip}{2pt}
+Un campo $K^\mu$ \'e di Killing se
+\[
+\nabla_\mu K_\nu+\nabla_\nu K_\mu=0,
+\qquad C_K\equiv p_\mu K^\mu.
+\]
+\begingroup
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}p{0.10\linewidth}p{0.84\linewidth}@{}}
+$\tau_{\rm p}$ & Tempo proprio dell'orologio sulla particella massiva.\\
+$\lambda$ & Parametro affine della geodesica nulla; per un fotone $d\tau=0$.\\
+$t$ & Tempo coordinato; la scelta adattata al Killing temporale sar\'a $K=\partial_t$.\\
+$\tau_{\rm o}$ & Tempo proprio dell'osservatore che misura l'energia della particella.\\
+\end{tabular}
+\endgroup
+
+\medskip
+\textbf{Particella massiva libera:}
+$u_{\rm p}^\mu=dx_{\rm p}^\mu/d\tau_{\rm p}$,
+$p^\mu=mu_{\rm p}^\mu$ e $Dp_\mu/d\tau_{\rm p}=0$. Quindi
+\[
+\begin{aligned}
+\frac{dC_K}{d\tau_{\rm p}}
+&=\frac{Dp_\mu}{d\tau_{\rm p}}K^\mu
+  +p^\mu u_{\rm p}^\nu\nabla_\nu K_\mu\\
+&=\frac1m p^\mu p^\nu\nabla_\nu K_\mu
+ =\frac{p^\mu p^\nu}{2m}
+  (\nabla_\nu K_\mu+\nabla_\mu K_\nu)=0.
+\end{aligned}
+\]
+\textbf{Fotone libero:}
+scegliamo l'affine $\lambda$ normalizzato in modo che
+$p^\mu=dx^\mu/d\lambda$. Allora
+\[
+\frac{Dp_\mu}{d\lambda}=0,
+\qquad
+\frac{dC_K}{d\lambda}
+=p^\mu p^\nu\nabla_\nu K_\mu=0.
+\]
+Se $t$ \'e monotono lungo la traiettoria, la costanza vale anche rispetto a $t$:
+\[
+\frac{dC_K}{dt}
+=\frac{d\tau_{\rm p}}{dt}\frac{dC_K}{d\tau_{\rm p}}=0
+\qquad\text{(per il fotone sostituire $\tau_{\rm p}$ con $\lambda$)}.
+\]
+\end{frame}
+
+\begin{frame}[t]{Energia di Killing: tempo coordinato e orologi locali}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+\setlength{\abovedisplayshortskip}{1pt}
+\setlength{\belowdisplayshortskip}{2pt}
+Poniamo $\sigma=+1$ per $(+---)$ e $\sigma=-1$ per $(-+++)$. Nel
+\textbf{caso statico}, con $N>0$ e $h_{ij}$ metrica spaziale positiva,
+\[
+ds^2=\sigma\left[N^2(\mathbf x)c^2dt^2-h_{ij}dx^i dx^j\right],
+\qquad K=\partial_t.
+\]
+Il flusso di $K$ fa avanzare il tempo coordinato $t$ mantenendo fisse le $x^i$.
+Se si usa $x^0=ct$, lo stesso campo \'e $K=c\,\partial_0$.
+
+\medskip
+\textbf{Orologio statico:} la sua traiettoria ha $x^i$ costanti.
+Il suo tempo proprio $\tau_{\rm o}$ e la sua quadrivelocit\'a sono
+\[
+\boxed{d\tau_{\rm o}=N\,dt},
+\qquad
+U_{\rm o}^\mu=\frac{dx_{\rm o}^\mu}{d\tau_{\rm o}}
+=\frac{K^\mu}{N},
+\qquad g(U_{\rm o},U_{\rm o})=\sigma c^2.
+\]
+\textbf{Orologio sulla particella massiva:} confrontandolo localmente
+con lo statico presente nel punto di passaggio,
+\[
+\gamma_{\rm p/o}
+=\frac{\sigma\,g(u_{\rm p},U_{\rm o})}{c^2}
+=N\frac{dt}{d\tau_{\rm p}},
+\qquad
+\boxed{d\tau_{\rm p}=\frac{N}{\gamma_{\rm p/o}}\,dt}.
+\]
+\textbf{Due energie, con lo stesso quadrimpulso $p^\mu$:}
+\[
+\boxed{\mathcal E\equiv\sigma p_\mu K^\mu},
+\qquad
+\boxed{E_{\rm obs}\equiv\sigma p_\mu U_{\rm o}^\mu
+=\frac{\mathcal E}{N}}.
+\]
+Lungo una geodesica $\mathcal E$ \'e costante; $E_{\rm obs}$ pu\'o variare
+perch\'e la particella attraversa punti con diverso $N$.
+Per $m>0$, $E_{\rm obs}=\gamma_{\rm p/o}mc^2$;
+la stessa relazione $E_{\rm obs}=\mathcal E/N$ vale per i fotoni.
+
+\medskip
+Se lo spaziotempo \'e asintoticamente piatto, la scelta $N\to1$ all'infinito
+normalizza $t$ sull'orologio statico all'infinito e identifica $\mathcal E=E_\infty$.
+\end{frame}
+
+\begin{frame}[t]{Corrente di Killing: conservazione fra due tempi coordinati}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+\setlength{\abovedisplayshortskip}{1pt}
+\setlength{\belowdisplayshortskip}{2pt}
+Per materia e campi con $T^{\mu\nu}=T^{\nu\mu}$ e
+$\nabla_\mu T^{\mu\nu}=0$, il Killing genera la corrente
+\[
+J_K^\mu\equiv T^{\mu\nu}K_\nu,
+\qquad
+\nabla_\mu J_K^\mu
+=(\nabla_\mu T^{\mu\nu})K_\nu
+ +T^{\mu\nu}\nabla_\mu K_\nu=0.
+\]
+Il secondo termine si annulla perch\'e contrae un tensore simmetrico
+con $\nabla_{(\mu}K_{\nu)}=0$.
+
+\medskip
+\textbf{Confronto fra $t_1$ e $t_2$.}
+Le superfici spaziali $\Sigma_t$ sono etichettate dal tempo coordinato.
+Siano $n^\mu$ la normale futura unitaria, $g(n,n)=\sigma$,
+e $d\Sigma$ il volume proprio. Per il Killing temporale normalizzato come sopra,
+\[
+E_K(t)\equiv\frac1c\int_{\Sigma_t}
+ T_{\mu\nu}n^\mu K^\nu\,d\Sigma.
+\]
+Integrando $\nabla_\mu J_K^\mu=0$ sulla regione fra $\Sigma_{t_1}$ e
+$\Sigma_{t_2}$, se il flusso attraverso il bordo laterale \'e nullo,
+\[
+\boxed{E_K(t_2)=E_K(t_1)}.
+\]
+\textbf{Nel caso statico:}
+$n^\mu=U_{\rm o}^\mu/c$, $K^\mu=N U_{\rm o}^\mu$, quindi
+\[
+E_K(t)=\int_{\Sigma_t}N(\mathbf x)\,\varepsilon_{\rm o}\,d\Sigma,
+\qquad
+\varepsilon_{\rm o}
+=\frac{T_{\mu\nu}U_{\rm o}^\mu U_{\rm o}^\nu}{c^2}.
+\]
+Questa \'e la carica di energia di Killing della materia e dei campi.
+Gli istanti $t_1,t_2$ etichettano le superfici; gli orologi statici locali
+misurano intervalli $d\tau_{\rm o}=N(\mathbf x)\,dt$.
+La costruzione di una carica globale richiede un Killing appropriato,
+integrali definiti e condizioni sul flusso al bordo.
+\end{frame}
+
 \section{Equazioni di Einstein e metrica di Schwarzschild}
 
 \subsection{Equazioni del campo}\linkdest{fieldeq}
 
 \begin{frame}[t]{Da Poisson a Einstein}\small\raggedright
-
-L'equazione newtoniana e'
+L'equazione newtoniana \'e
 \[
 \nabla^2\Phi=4\pi G\rho.
 \]
-Nella RG la geometria e' descritta da $g_{\mu\nu}$, e la materia da $T_{\mu\nu}$. Il tensore di Einstein \'e
+Nella RG la geometria \'e descritta da $g_{\mu\nu}$, e la materia da $T_{\mu\nu}$. Il tensore di Einstein \'e
 \[
 G_{\mu\nu}=R_{\mu\nu}-\frac12g_{\mu\nu}\mathcal R,
 \qquad\nabla_\mu G^{\mu\nu}=0.
 \]
-L'equazione di campo (senza costante cosmologica) e'
+L'equazione di campo (senza costante cosmologica) \'e
 \[
 G_{\mu\nu}=\frac{8\pi G}{c^4}T_{\mu\nu}.
 \]
@@ -956,8 +1679,123 @@ Il coefficiente \(8\pi\) si fissa imponendo il limite newtoniano. Con \(x^0=ct\)
 al primo ordine rilevante nel limite newtoniano.
 \end{frame}
 
-\begin{frame}[t]{Il vuoto: contrazione delle equazioni di Einstein}\small\raggedright
+% Sostituisce l'intero frame "Da Poisson a Einstein" con tre frame.
+% Inserimento: \input{poisson-einstein-analogie-20261128}
+% Convenzioni del progetto:
+% R(X,Y)=[nabla_X,nabla_Y]-nabla_[X,Y],
+% R_{sigma nu}=R^rho{}_{sigma rho nu}; x^0=ct.
+% Le due segnature si ottengono con g -> -g, mantenendo questa convenzione.
+% Riferimenti: D. Tong, General Relativity, sezioni 4.5 e 5.1.2:
+% https://www.davidtong.org/teaching/general-relativity/grhtml/S4
+% https://www.davidtong.org/teaching/general-relativity/grhtml/S5
 
+\begin{frame}[t]{Da Poisson a Einstein: potenziale, campo e maree}
+\small\raggedright
+Confrontiamo le due teorie nel \textbf{limite newtoniano}: $|\Phi|/c^2\ll1$, campo quasi stazionario, $g_{0i}$ trascurabili e moti lenti. Usiamo $x^0=ct$ e coordinate spaziali cartesiane di fondo; $\sigma=+1$ per $(+---)$, $\sigma=-1$ per $(-+++)$.
+\[
+g_{\mu\nu}=\eta_{\mu\nu}+h_{\mu\nu},\qquad
+\boxed{g_{00}\simeq\sigma\left(1+\frac{2\Phi}{c^2}\right)},
+\qquad h_{00}\simeq\frac{2\sigma\Phi}{c^2}.
+\]
+\begingroup
+\renewcommand{\arraystretch}{1.6}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{.19\linewidth}p{.31\linewidth}p{.45\linewidth}@{}}
+\raggedright\textbf{Ruolo fisico} & \raggedright\textbf{Gravitazione newtoniana} & \raggedright\textbf{Relativit\'a generale}\tabularnewline \hline
+\raggedright Campo da trovare & \raggedright Potenziale scalare $\Phi$ & \raggedright Metrica $g_{\mu\nu}$; $\Phi$ compare in $g_{00}$.\tabularnewline
+\raggedright Accelerazione di caduta & \raggedright $a^i=-\partial_i\Phi$ & \raggedright $a^i\simeq-c^2\Gamma^i{}_{00}$,\newline
+ $\Gamma^i{}_{00}\simeq\partial_i\Phi/c^2$.\tabularnewline
+\raggedright Maree & \raggedright Hessiano $H_{ij}=\partial_i\partial_j\Phi$ & \raggedright
+ $R^i{}_{00j}\simeq-H^i{}_j/c^2$,\newline
+ $\delta a^i\simeq c^2R^i{}_{00j}\xi^j$.\tabularnewline
+\raggedright Traccia delle maree & \raggedright $\nabla^2\Phi=\delta^{ij}H_{ij}$ & \raggedright
+ $R_{00}\simeq\nabla^2\Phi/c^2$.\tabularnewline\\
+\end{tabular}
+\endgroup
+Qui $a^i=d^2x^i/dt^2$ \'e l'accelerazione coordinata; $\xi^j$ \'e la separazione fra due particelle in caduta libera. I Christoffel dipendono dalle coordinate; le maree sono descritte dalla curvatura. \textbf{Esempio:} per $\Phi=-GM/r$, $g_{00}\simeq\sigma[1-2GM/(rc^2)]$. Il potenziale ha dimensioni di velocit\'a al quadrato; la metrica \'e adimensionale. Anche le componenti spaziali della metrica ricevono correzioni di ordine $\Phi/c^2$. Per $r>0$, $\nabla^2\Phi=0$ ma l'Hessiano pu\'o essere non nullo: analogamente, nel vuoto $R_{\mu\nu}=0$ pu\'o coesistere con maree e Riemann non nullo.
+\end{frame}
+
+\begin{frame}[t]{Da Poisson a Einstein: dalla massa a energia e impulso}
+\small\raggedright
+\textbf{Struttura comune:} derivate del campo gravitazionale
+uguali alla sua sorgente, moltiplicata per una costante di accoppiamento.
+\[
+\underbrace{\nabla^2\Phi}_{\text{derivate seconde del potenziale}}
+=\underbrace{4\pi G\rho}_{\text{sorgente di massa}},
+\qquad
+\underbrace{G_{\mu\nu}[g]}_{\text{curvatura della metrica}}
+=\underbrace{\kappa T_{\mu\nu}}_{\text{sorgente relativistica}}.
+\]
+$\rho$ \'e la densit\'a di massa newtoniana; $T_{\mu\nu}$ raccoglie
+\textbf{densit\'a e flussi di energia e impulso}.
+In un riferimento ortonormale locale dell'osservatore (indici con cappello):
+\begingroup
+\renewcommand{\arraystretch}{1.5}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{.27\linewidth}p{.68\linewidth}@{}}
+\raggedright $T^{\hat0\hat0}=\varepsilon$ & \raggedright Densit\'a di energia misurata dall'osservatore.\tabularnewline
+\raggedright $cT^{\hat i\hat0}$ & \raggedright Flusso di energia nella direzione $i$;
+ $T^{\hat0\hat i}/c$ \'e la densit\'a di impulso.\tabularnewline
+\raggedright $T^{\hat i\hat j}$ & \raggedright Flusso della componente $j$ dell'impulso nella direzione $i$:
+ pressioni e sforzi.\tabularnewline\\
+\end{tabular}
+\endgroup
+Per un fluido perfetto a riposo: $T^{\hat a\hat b}=\operatorname{diag}(\varepsilon,P,P,P)$.
+Nel limite freddo e lento, con energia interna e pressione trascurabili,
+$\varepsilon\simeq\rho c^2$ e nelle coordinate di campo debole $T_{00}\simeq\rho c^2$.
+\textbf{Il lato geometrico} \'e
+\[
+G_{\mu\nu}\equiv R_{\mu\nu}-\frac12g_{\mu\nu}\mathcal R,
+\qquad \nabla_\mu G^{\mu\nu}=0.
+\]
+Contiene derivate seconde della metrica e termini non lineari nelle derivate prime. La sua divergenza nulla \'e compatibile con $\nabla_\mu T^{\mu\nu}=0$. La sorgente relativistica comprende anche pressione, energia interna e campi. Senza costante cosmologica, $\kappa=8\pi G/c^4$; in unit\'a $G=c=1$, $G_{\mu\nu}=8\pi T_{\mu\nu}$.
+\end{frame}
+
+\begin{frame}[t]{Da Poisson a Einstein: verifica del limite e del coefficiente}
+\small\raggedright
+\textbf{1. Geometria.}
+Nel limite del primo frame e con la convenzione di Riemann del progetto:
+\begin{itemize}
+    \item $\Gamma^i{}_{00}\simeq-\frac12g^{ij}\partial_jg_{00}\simeq\frac{\partial_i\Phi}{c^2}$: $\Gamma\indices{^{\rho}_{\mu\nu}}=\frac12 g\indices{^{\rho\alpha}}(\partial_{\mu}g\indices{_{\alpha\nu}}+\partial_{\nu}g\indices{_{\alpha\mu}}-\partial_{\alpha}g\indices{_{\mu\nu}})$, con $\rho=i$ e $\mu=\nu=0$ ho $\Gamma\indices{^i_{00}}=\frac12 g\indices{^{i\alpha}}(2\partial_0g\indices{_{\alpha0}}-\partial_{\alpha}g\indices{_{00}})$, e per la stazionariet\'a $\partial_0g\indices{_{\mu\nu}}=0$, $\Gamma\indices{^i_{00}}=-\frac12 g\indices{^{i\alpha}}\partial_{\alpha}g\indices{_{00}}=-\frac12 g\indices{^{ij}}\partial_jg\indices{_{00}}$. La seconda uguaglianza viene da $g\indices{_{00}}\approx(\pm)[1+\frac{2\Phi}{c^2}]$.
+    \item $R_{00}\simeq\partial_i\Gamma^i{}_{00}=\frac{\nabla^2\Phi}{c^2}$: $R\indices{_{00}}=R\indices{^{\rho}_{0\rho0}}$ ($R\indices{^{\rho}_{\sigma\mu\nu}}=\partial_{\mu}\Gamma\indices{^{\rho}_{\nu\sigma}}-\partial_{\nu}\Gamma\indices{^{\rho}_{\mu\sigma}}+\Christ{\rho}{\mu}{\lambda}\Christ{\lambda}{\nu}{\sigma}-\Christ{\rho}{\nu}{\lambda}\Christ{\lambda}{\mu}{\sigma}$) $R\indices{_{00}}=\partial_{\rho}\Christ{\rho}{0}{0}-\partial_0\Christ{\rho}{\rho}{0}+\Christ{\rho}{\rho}{\lambda}\Christ{\lambda}{0}{0}-\Christ{\rho}{0}{\lambda}\Christ{\lambda}{\rho}{0}$, $\Gamma\propto\partial h$, $\Gamma\Gamma\propto(\partial h)^2$, quindi $R\indices{_{00}}\simeq\partial_{\rho}\Christ{\rho}{0}{0}-\partial_0\Christ{\rho}{\rho}{0}$; $\partial_0g\approx0$ quindi $\partial_{\rho}\Christ{\rho}{0}{0}=\partial_0\Christ{0}{0}{0}+\partial_i\Christ{i}{0}{0}=\partial_i\Christ{i}{0}{0}$: $R\indices{_{00}}\approx\partial_i\Christ{i}{0}{0}=\partial_i \frac{\delta\indices{^{ij}}\partial_j\Phi}{c^2}=\frac{\nabla^2\Phi}{c^2}$.
+\end{itemize}
+Si trascurano derivate temporali e prodotti di Christoffel.
+I segni di $g^{ij}\simeq-\sigma\delta^{ij}$ e
+$\partial_jg_{00}\simeq2\sigma\partial_j\Phi/c^2$ si compensano.
+\textbf{2. Materia e traccia.}
+In quattro dimensioni, contraendo $G_{\mu\nu}=\kappa T_{\mu\nu}$:
+\[
+-\mathcal R=\kappa T
+\quad\Longrightarrow\quad
+R_{\mu\nu}=\kappa\left(T_{\mu\nu}-\frac12g_{\mu\nu}T\right).
+\]
+Per materia lenta e pressione trascurabile,
+$T_{00}\simeq\rho c^2$, $T\equiv g^{\mu\nu}T_{\mu\nu}\simeq\sigma\rho c^2$
+e $g_{00}\simeq\sigma$. Usando $\sigma^2=1$, per entrambe le segnature,
+\[
+R_{00}\simeq\kappa\left(\rho c^2
+-\frac12\sigma^2\rho c^2\right)
+=\frac{\kappa}{2}\rho c^2.
+\]
+\textbf{3. Confronto con Poisson.}
+\[
+\frac{\nabla^2\Phi}{c^2}\simeq\frac{\kappa}{2}\rho c^2
+\quad\Longrightarrow\quad
+\nabla^2\Phi\simeq\frac{\kappa c^4}{2}\rho
+\quad\Longrightarrow\quad
+\boxed{\kappa=\frac{8\pi G}{c^4}}.
+\]
+Il confronto diretto fra i due membri delle equazioni di campo \'e quindi
+\[
+\boxed{\frac{c^2}{2}G_{00}\simeq\nabla^2\Phi},
+\qquad
+\boxed{\frac{T_{00}}{c^2}\simeq\rho}.
+\]
+Il limite newtoniano fissa $\kappa$ una volta scelta la forma di $G_{\mu\nu}$;
+da solo non determina l'intera teoria relativistica.
+\end{frame}
+
+\begin{frame}[t]{Il vuoto: contrazione delle equazioni di Einstein}\small\raggedright
 In assenza di materia e con $\Lambda_{\rm cosm}=0$:
 \[
 G_{\mu\nu}=R_{\mu\nu}-\frac12g_{\mu\nu}\mathcal R=0.
@@ -972,8 +1810,7 @@ Segue
 \[
 \mathcal R=0,\qquad R_{\mu\nu}=0.
 \]
-\textbf{Correzione al sorgente iniziale:} la contrazione corretta coinvolge $g^{\mu\nu}g_{\mu\nu}=4$, non $1$; e' sbagliato dedurre $\mathcal R=0$ usando $\mathcal R=\mathcal R/2$ senza tracciare i quattro indici.
-
+\textbf{Correzione al sorgente iniziale:} la contrazione corretta coinvolge $g^{\mu\nu}g_{\mu\nu}=4$, non $1$; \'e sbagliato dedurre $\mathcal R=0$ usando $\mathcal R=\mathcal R/2$ senza tracciare i quattro indici.
 \end{frame}
 
 \subsection{Schwarzschild, coordinate areali e connessione}\linkdest{schsolution}
@@ -993,11 +1830,11 @@ Definiamo il raggio \emph{areale}
 \[
 r=\rho\sqrt{W(\rho)},\qquad A=4\pi r^2.
 \]
-In un intervallo in cui $r(\rho)$ e' una coordinata valida, la metrica diventa
+In un intervallo in cui $r(\rho)$ \'e una coordinata valida ($r(\rho)$ ha inversa regolare), la metrica diventa
 \[
 \boxed{ds^2=e^{2\nu(r)}dt^2-e^{2\lambda(r)}dr^2-r^2d\Omega^2.}
 \]
-La distanza radiale propria su un'ipersuperficie $t={\rm cost}$ e' $dl=e^{\lambda(r)}dr$.
+La distanza radiale propria su un'ipersuperficie $t={\rm cost}$ \'e $dl=e^{\lambda(r)}dr$.
 
 \end{frame}
 
@@ -1043,7 +1880,7 @@ Applicando $\Gamma^\rho{}_{\mu\nu}=\tfrac12g^{\rho\sigma}(\partial_\mu g_{\sigma
 \]
 Valgono inoltre i corrispondenti scambi dei due indici inferiori.
 \medskip
-\textbf{Correzione:} nel sorgente originale compare $\Gamma^1{}_{10}=\nu'$; il componente giusto e' $\Gamma^0{}_{01}=\nu'$.
+\textbf{Correzione:} nel sorgente originale compare $\Gamma^1{}_{10}=\nu'$; il componente giusto \'e $\Gamma^0{}_{01}=\nu'$.
 
 \end{frame}
 
@@ -1088,7 +1925,7 @@ dalla segnatura della metrica.
 
 Con la \emph{definizione opposta} di Riemann, tutti i $R_{\mu\nu}$ cambiano segno.
 \medskip
-In particolare e' scorretto mescolare il Ricci copiato da una segnatura/convenzione differente con il tensore di Einstein del presente sorgente.
+In particolare \'e scorretto mescolare il Ricci copiato da una segnatura/convenzione differente con il tensore di Einstein del presente sorgente.
 
 \end{frame}
 
@@ -1139,13 +1976,13 @@ All'esterno:
 
 \end{frame}
 
-\begin{frame}[t]{Orizzonte, singolarita' e teorema di Birkhoff}\small\raggedright
+\begin{frame}[t]{Orizzonte, singolarit\'a e teorema di Birkhoff}\small\raggedright
 La soluzione di Schwarzschild \'e stata ricavata assumendo staticit\'a e simmetria sferica in una regione di vuoto. Per applicarla a stelle e buchi neri occorre interpretare geometricamente i valori \(r=r_S\) e \(r=0\), precisare il ruolo dell'ipotesi di staticit\'a e distinguere le proprietà locali della soluzione dalle condizioni globali dello spaziotempo.
 \begin{itemize}
-\item $r=r_S$ e' una singolarita' \emph{di coordinate} della carta di Schwarzschild. Per il buco nero, l'orizzonte e' una superficie null; per una stella ordinaria $R_*>r_S$.
-\item $r=0$ e' una singolarita' fisica della soluzione Schwarzschild estesa al buco nero ($R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}\propto M^2/r^6$).
-\item \textbf{Birkhoff:} in RG con $\Lambda=0$ ogni regione sfericamente simmetrica \emph{di vuoto} e' localmente Schwarzschild; non e' necessario imporre la staticita' della sorgente per concludere che il vuoto esterno e' statico.
-\item Il teorema da solo non impone l'asintotica piattezza per qualunque soluzione globale: la scelta delle condizioni al contorno e' distinta.
+\item $r=r_S$ \'e una singolarit\'a \emph{di coordinate} della carta di Schwarzschild. Per il buco nero, l'orizzonte \'e una superficie null; per una stella ordinaria $R_*>r_S$.
+\item $r=0$ \'e una singolarit\'a fisica della soluzione Schwarzschild estesa al buco nero ($R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}\propto M^2/r^6$).
+\item \textbf{Birkhoff:} in RG con $\Lambda=0$ ogni regione sfericamente simmetrica \emph{di vuoto} \'e localmente Schwarzschild; non \'e necessario imporre la staticit\'a della sorgente per concludere che il vuoto esterno \'e statico.
+\item Il teorema da solo non impone l'asintotica piattezza per qualunque soluzione globale: la scelta delle condizioni al contorno \'e distinta.
 \end{itemize}
 
 \end{frame}
@@ -1154,28 +1991,28 @@ La soluzione di Schwarzschild \'e stata ricavata assumendo staticit\'a e simmetr
 
 \subsection{Significato fisico del tensore energia--impulso}\linkdest{energiaimpulso}
 
-\begin{frame}[t]{Perche' un tensore energia--impulso?}\small\raggedright
+\begin{frame}[t]{Perch\'e un tensore energia--impulso?}\small\raggedright
 
-In RS l'energia e la quantita' di moto sono le quattro componenti del quadrimpulso $p^\mu=(E,\mathbf p)$. Un fluido trasporta questi quantitativi attraverso superfici spaziali e temporali.
+In RS l'energia e la quantit\'a di moto sono le quattro componenti del quadrimpulso $p^\mu=(E,\mathbf p)$. Un fluido trasporta questi quantitativi attraverso superfici spaziali e temporali.
 \medskip
 \textbf{Interpretazione locale in un sistema inerziale:}
 \[
-T^{00}=\text{densita' di energia},\qquad
+T^{00}=\text{densit\'a di energia},\qquad
 T^{0i}=\text{flusso di energia lungo }i,
 \]
 \[
-T^{i0}=\text{densita' del momento }i,\qquad
+T^{i0}=\text{densit\'a del momento }i,\qquad
 T^{ij}=\text{flusso del momento }i\text{ attraverso una superficie normale a }j.
 \]
 Con $c=1$, $T^{0i}=T^{i0}$ per il tensore simmetrico, ma descrivono aspetti fisici distinti della stessa grandezza.
 \medskip
-Le quantita' $T^{00},T^{0i}$ ecc. sono componenti in un riferimento: \emph{non} hanno tutte una interpretazione universale indipendente dal sistema di osservazione.
+Le quantit\'a $T^{00},T^{0i}$ ecc. sono componenti in un riferimento: \emph{non} hanno tutte una interpretazione universale indipendente dal sistema di osservazione.
 
 \end{frame}
 
 \begin{frame}[t]{La materia nel riferimento comovente}\small\raggedright
 
-Un \emph{fluido perfetto} e' isotropo nel proprio riferimento locale e non presenta viscosita' di taglio, flussi di calore o tensioni anisotrope.
+Un \emph{fluido perfetto} \'e isotropo nel proprio riferimento locale e non presenta viscosit\'a di taglio, flussi di calore o tensioni anisotrope.
 \[
 T^{\hat\mu\hat\nu}_{\rm rest}
 =\begin{pmatrix}
@@ -1188,7 +2025,7 @@ T^{\hat\mu\hat\nu}_{\rm rest}
 Gli indici con cappello indicano componenti in una base ortonormale comovente: $g_{\hat\mu\hat\nu}=\eta_{\hat\mu\hat\nu}$.
 \begin{itemize}
 \item $\varepsilon$ comprende massa a riposo e energia interna delle particelle e interazioni.
-\item $P$ misura il trasporto isotropo di quantita' di moto per area e tempo.
+\item $P$ misura il trasporto isotropo di quantit\'a di moto per area e tempo.
 \item I termini $T^{\hat i\hat j}$ per $i\ne j$ sono nulli; un fluido viscoso/an-isotropo non sarebbe perfetto.
 \end{itemize}
 
@@ -1215,7 +2052,7 @@ P=\frac g3\int\frac{d^3p}{(2\pi)^3}\frac{\mathbf p^2}{E(\mathbf p)}f(\mathbf p).
 
 \begin{frame}[t]{Pressione cinetica: significato del fattore $p^2/E$}\small\raggedright
 
-Per una particella relativistica la velocita' e' $\mathbf v=\mathbf p/E$ ($c=1$). Il flusso di quantita' di moto in direzione $i$ attraverso un piano normale a $i$ e' proporzionale a
+Per una particella relativistica la velocit\'a \'e $\mathbf v=\mathbf p/E$ ($c=1$). Il flusso di quantit\'a di moto in direzione $i$ attraverso un piano normale a $i$ \'e proporzionale a
 \[
 p^iv^i=\frac{(p^i)^2}{E}.
 \]
@@ -1239,8 +2076,6 @@ Questo recupera il significato newtoniano di pressione come flusso di impulso e 
 \small\raggedright
 Poniamo $c=1$: $\varepsilon$ e $P$ sono, rispettivamente,
 la densit\'a di energia e la pressione nel sistema comovente.
-
-\medskip
 \begin{columns}[T,onlytextwidth]
 \begin{column}{0.48\textwidth}
 \textbf{Segnatura $(+---)$}
@@ -1287,12 +2122,8 @@ T^{ii}&=+P(+1)=P.
 \]
 \end{column}
 \end{columns}
-
-\smallskip
 In entrambe le convenzioni:
 $T^{0i}=T^{i0}=0$ e $T^{ij}=0$ per $i\ne j$.
-
-\smallskip
 Qui $i,j=1,2,3$; in $T^{ii}$ \textbf{non} si somma su $i$.
 \end{frame}
 
@@ -1324,8 +2155,8 @@ La pressione contribuisce anche all'energia e al momento osservati in un sistema
 
 \begin{frame}[t]{RS: esempio numerico di fluido in moto $(+---)$}\small\raggedright
 
-Prendiamo $\varepsilon=3$ e $P=1$ (stesse unita' di densita' di energia), con $v=0.6c$.
-In unita' $c=1$:
+Prendiamo $\varepsilon=3$ e $P=1$ (stesse unit\'a di densit\'a di energia), con $v=0.6c$.
+In unit\'a $c=1$:
 \[
 \gamma=\frac1{\sqrt{1-0.6^2}}=1.25,\qquad \gamma^2=1.5625.
 \]
@@ -1342,7 +2173,7 @@ Dunque
 T^{\mu\nu}=
 \begin{pmatrix}5.25&3.75&0&0\\3.75&3.25&0&0\\0&0&1&0\\0&0&0&1\end{pmatrix}.
 \]
-La densita' di energia $\varepsilon=3$ e' quella \emph{comovente}: nel sistema esterno si osserva $T^{00}=5.25$.
+La densit\'a di energia $\varepsilon=3$ \'e quella \emph{comovente}: nel sistema esterno si osserva $T^{00}=5.25$.
 
 \end{frame}
 
@@ -1380,15 +2211,11 @@ $T^{\mu\nu}=\varepsilon\eta^{\mu\nu}$ nella segnatura $+---$ (termine di tipo co
 
 % Sostituisce il frame "RS: come si ricava la conservazione relativistica".
 % Sei frame Beamer. Richiede soltanto i normali pacchetti matematici di Beamer.
-% Unita' c=1. Coordinate cartesiane inerziali di Minkowski, x^0=t.
-% La segnatura e' (+---) nei primi cinque frame e (-+++) nell'ultimo.
+% Unit\'a c=1. Coordinate cartesiane inerziali di Minkowski, x^0=t.
+% La segnatura \'e (+---) nei primi cinque frame e (-+++) nell'ultimo.
 
 \begin{frame}[t]{RS: conservazione locale di energia e impulso}
 \small\raggedright
-\setlength{\abovedisplayskip}{3pt plus 1pt minus 1pt}
-\setlength{\belowdisplayskip}{3pt plus 1pt minus 1pt}
-\setlength{\abovedisplayshortskip}{0pt plus 1pt}
-\setlength{\belowdisplayshortskip}{2pt plus 1pt minus 1pt}
 Usiamo $c=1$ e coordinate cartesiane inerziali, con $x^0=t$.
 Per un fluido senza scambi di energia o impulso con sorgenti esterne:
 \[
@@ -1398,8 +2225,6 @@ Per un fluido senza scambi di energia o impulso con sorgenti esterne:
 \]
 La conservazione \'e una \textbf{legge fisica} che imponiamo al tensore
 energia--impulso del sistema.
-
-\medskip
 Integrando su un volume spaziale \textbf{fisso} $V$ e applicando Gauss:
 \[
 \frac{d}{dt}\int_V T^{0\nu}\,d^3x
@@ -1407,8 +2232,6 @@ Integrando su un volume spaziale \textbf{fisso} $V$ e applicando Gauss:
 \]
 Qui $n_i$ sono le componenti della normale spaziale uscente.
 La variazione del contenuto \'e l'opposto del flusso uscente.
-
-\medskip
 \begin{itemize}
 \item $\nu=0$: $T^{00}$ \'e densit\'a di energia e $T^{i0}$ \'e flusso di energia.
 \item $\nu=j$: $T^{0j}$ \'e densit\'a di impulso lungo $j$ e $T^{ij}$
@@ -1420,15 +2243,9 @@ Gli indici $i,j$ vanno da $1$ a $3$.
 
 \begin{frame}[t]{RS: significato delle proiezioni}
 \small\raggedright
-\setlength{\abovedisplayskip}{3pt plus 1pt minus 1pt}
-\setlength{\belowdisplayskip}{3pt plus 1pt minus 1pt}
-\setlength{\abovedisplayshortskip}{0pt plus 1pt}
-\setlength{\belowdisplayshortskip}{2pt plus 1pt minus 1pt}
 Con segnatura $(+---)$, $u^\mu u_\mu=1$.
 La quadrivelocit\'a $u^\mu$ \'e tangente alla traiettoria di un elemento
 di fluido e individua la sua \textbf{direzione temporale}.
-
-\medskip
 Per il vettore $F^\nu\equiv\partial_\mu T^{\mu\nu}$ definiamo
 \[
 \Pi_\parallel^\alpha{}_\nu=u^\alpha u_\nu,\qquad
@@ -1457,10 +2274,6 @@ nello spazio del fluido: tre equazioni indipendenti.
 
 \begin{frame}[t]{RS: espansione della conservazione $(+---)$}
 \small\raggedright
-\setlength{\abovedisplayskip}{3pt plus 1pt minus 1pt}
-\setlength{\belowdisplayskip}{3pt plus 1pt minus 1pt}
-\setlength{\abovedisplayshortskip}{0pt plus 1pt}
-\setlength{\belowdisplayshortskip}{2pt plus 1pt minus 1pt}
 Per il fluido perfetto:
 \[
 T^{\mu\nu}=(\varepsilon+P)u^\mu u^\nu-P\eta^{\mu\nu},
@@ -1475,22 +2288,15 @@ a^\nu\equiv Du^\nu.
 $D$ deriva seguendo il fluido, $\theta$ misura l'espansione locale
 e $a^\nu$ \'e la quadriaccelerazione.
 La metrica $\eta^{\mu\nu}$ \'e costante nelle coordinate scelte.
-
-\medskip
 Applicando la regola del prodotto:
 \[
 \begin{aligned}
-0=\partial_\mu T^{\mu\nu}
-&=u^\mu u^\nu\partial_\mu(\varepsilon+P)
- +(\varepsilon+P)(\partial_\mu u^\mu)u^\nu\\
-&\quad+(\varepsilon+P)u^\mu\partial_\mu u^\nu
- -\partial^\nu P\\
-&=u^\nu\!\left[D(\varepsilon+P)+(\varepsilon+P)\theta\right]\\
-&\quad+(\varepsilon+P)a^\nu-\partial^\nu P.
+    0=F\indices{^{\nu}}=\partial_\mu T^{\mu\nu}
+&=u^\mu u^\nu\partial_\mu(\varepsilon+P)+(\varepsilon+P)(\partial_\mu u^\mu)u^\nu+(\varepsilon+P)u^\mu\partial_\mu u^\nu-\partial^\nu P\\
+&=u^\nu\!\left[D(\varepsilon+P)+(\varepsilon+P)\theta\right]+(\varepsilon+P)a^\nu-\partial^\nu P.
 \end{aligned}
 \]
-Qui $\partial^\nu P=\eta^{\nu\mu}\partial_\mu P$.
-La normalizzazione implica
+Qui $\partial^\nu P=\eta^{\nu\mu}\partial_\mu P$. La normalizzazione implica
 \[
 D(u^\nu u_\nu)=2u_\nu a^\nu=0
 \qquad\Longrightarrow\qquad
@@ -1500,10 +2306,6 @@ D(u^\nu u_\nu)=2u_\nu a^\nu=0
 
 \begin{frame}[t]{RS: proiezione parallela e bilancio energetico}
 \small\raggedright
-\setlength{\abovedisplayskip}{3pt plus 1pt minus 1pt}
-\setlength{\belowdisplayskip}{3pt plus 1pt minus 1pt}
-\setlength{\abovedisplayshortskip}{0pt plus 1pt}
-\setlength{\belowdisplayshortskip}{2pt plus 1pt minus 1pt}
 Contraiamo con $u_\nu$, usando
 $u_\nu u^\nu=1$, $u_\nu a^\nu=0$ e $u_\nu\partial^\nu P=DP$:
 \[
@@ -1514,8 +2316,6 @@ $u_\nu u^\nu=1$, $u_\nu a^\nu=0$ e $u_\nu\partial^\nu P=DP$:
 \end{gathered}
 \]
 \'E il bilancio dell'energia \textbf{nel riferimento del fluido}.
-
-\medskip
 Per un piccolo elemento \textbf{materiale} di volume proprio $V$:
 \[
 D\varepsilon=\frac{d\varepsilon}{d\tau},\qquad
@@ -1535,10 +2335,6 @@ durante l'espansione (per $P>0$). La compressione la aumenta.
 
 \begin{frame}[t]{RS: proiezione ortogonale ed equazione del moto}
 \small\raggedright
-\setlength{\abovedisplayskip}{3pt plus 1pt minus 1pt}
-\setlength{\belowdisplayskip}{3pt plus 1pt minus 1pt}
-\setlength{\abovedisplayshortskip}{0pt plus 1pt}
-\setlength{\belowdisplayshortskip}{2pt plus 1pt minus 1pt}
 Alziamo l'indice del proiettore:
 \[
 \Delta^{\alpha\nu}
@@ -1560,8 +2356,6 @@ Questa \'e l'\textbf{equazione di Eulero relativistica}:
 \[
 \boxed{(\varepsilon+P)a^\alpha=\Delta^{\alpha\nu}\partial_\nu P.}
 \]
-
-\medskip
 Nel riferimento inerziale istantaneamente comovente, nel punto:
 \[
 a^0=0,\qquad \Delta^{ij}=-\delta^{ij}
@@ -1575,10 +2369,6 @@ Ripristinando $c$, la densit\'a inerziale \'e $(\varepsilon+P)/c^2$.
 
 \begin{frame}[t]{RS: conservazione con segnatura $(-+++)$}
 \small\raggedright
-\setlength{\abovedisplayskip}{3pt plus 1pt minus 1pt}
-\setlength{\belowdisplayskip}{3pt plus 1pt minus 1pt}
-\setlength{\abovedisplayshortskip}{0pt plus 1pt}
-\setlength{\belowdisplayshortskip}{2pt plus 1pt minus 1pt}
 Cambiano insieme la normalizzazione, il termine metrico e il proiettore:
 \[
 u^\mu u_\mu=-1,\qquad
@@ -1590,8 +2380,6 @@ T^{\mu\nu}=(\varepsilon+P)u^\mu u^\nu+P\eta^{\mu\nu}.
 \]
 Restano $D=u^\mu\partial_\mu$, $\theta=\partial_\mu u^\mu$,
 $a^\nu=Du^\nu$ e $u_\nu a^\nu=0$.
-
-\medskip
 \textbf{Proiezione energetica:} la contrazione cambia segno complessivo:
 \[
 u_\nu\partial_\mu T^{\mu\nu}
@@ -1599,8 +2387,6 @@ u_\nu\partial_\mu T^{\mu\nu}
 \]
 Il bilancio energetico resta $D\varepsilon+(\varepsilon+P)\theta=0$,
 quindi vale ancora $d(\varepsilon V)=-P\,dV$.
-
-\medskip
 \textbf{Proiezione ortogonale:}
 \[
 0=(\varepsilon+P)a^\alpha+\Delta^{\alpha\nu}\partial_\nu P
@@ -1616,7 +2402,6 @@ Le proiezioni conservano lo stesso significato fisico.
 \end{frame}
 
 \begin{frame}[t]{RS: il limite non relativistico della legge di Eulero $(+---)$}\small\raggedright
-
 Nel limite $v\ll1$, $P\ll\varepsilon\simeq\rho c^2$, ripristinando $c$:
 \[
 D\simeq\partial_t+\mathbf v\cdot\boldsymbol\nabla,\qquad
@@ -1627,12 +2412,11 @@ La proiezione spaziale della conservazione fornisce
 \rho\left[\partial_t\mathbf v+(\mathbf v\cdot\boldsymbol\nabla)\mathbf v\right]
 =-\boldsymbol\nabla P.
 \]
-L'equazione di continuita' per la massa (o i barioni) e' indipendentemente
+L'equazione di continuit\'a per la massa (o i barioni) \'e indipendentemente
 \[
 \partial_t\rho+\boldsymbol\nabla\cdot(\rho\mathbf v)=0.
 \]
 \textbf{Nota critica sul libro:} le formule (2.108)--(2.109) scritte come $\partial_t\varepsilon+\nabla\cdot(\varepsilon\mathbf v)=0$ e $\varepsilon D\mathbf v=-\nabla P$ non sono la forma \emph{esatta} dell'idrodinamica relativistica; richiedono ulteriori approssimazioni.
-
 \end{frame}
 
 \subsection{Fluido perfetto in relativit\'a generale}\linkdest{fluidoRG}
@@ -1648,7 +2432,7 @@ Le equazioni di bilancio sono
 \nabla_\mu T^{\mu\nu}=0,\qquad
 \nabla_\mu(n_Bu^\mu)=0.
 \]
-Nel riferimento localmente ortonormale comovente, la metrica e' minkowskiana e
+Nel riferimento localmente ortonormale comovente, la metrica \'e minkowskiana e
 \[
 T^{\hat\mu\hat\nu}=\operatorname{diag}(\varepsilon,P,P,P).
 \]
@@ -1662,7 +2446,7 @@ Con
 \[
 ds^2=e^{2\nu}dt^2-e^{2\lambda}dr^2-r^2d\Omega^2,
 \]
-il fluido e' fermo nelle coordinate statiche: $u^\mu=e^{-\nu}(1,0,0,0)$.
+il fluido \'e fermo nelle coordinate statiche: $u^\mu=e^{-\nu}(1,0,0,0)$.
 Pertanto
 \[
 \begin{aligned}
@@ -1672,17 +2456,15 @@ T^{\theta\theta}&=\frac P{r^2},\qquad
 T^{\phi\phi}=\frac P{r^2\sin^2\theta}.
 \end{aligned}
 \]
-La forma \emph{mista} e' particolarmente semplice:
+La forma \emph{mista} \'e particolarmente semplice:
 \[
 \boxed{T^\mu{}_{\nu}=\operatorname{diag}(\varepsilon,-P,-P,-P).}
 \]
-Questo chiarisce perche' non si deve scrivere $T^{rr}=P$ in coordinate Schwarzschild: e' vero solo in una base ortonormale.
-
+Questo chiarisce perch\'e non si deve scrivere $T^{rr}=P$ in coordinate Schwarzschild: \'e vero solo in una base ortonormale.
 \end{frame}
 
 \begin{frame}[t]{RG: osservatore generico e energia misurata $(+---)$}\small\raggedright
-
-Sia $w^\mu$ la quadrivelocita' di un osservatore ($w^\mu w_\mu=1$). La densita' di energia che misura e'
+Sia $w^\mu$ la quadrivelocit\'a di un osservatore ($w^\mu w_\mu=1$). La densit\'a di energia che misura \'e
 \[
 \varepsilon_{(w)}=T_{\mu\nu}w^\mu w^\nu.
 \]
@@ -1691,14 +2473,83 @@ Per il fluido perfetto:
 \varepsilon_{(w)}=(\varepsilon+P)(u\cdot w)^2-P.
 \]
 Se $w^\mu=u^\mu$ (comovente), $u\cdot w=1$ e $\varepsilon_{(u)}=\varepsilon$.
-\medskip
-La densita' di energia e la pressione termodinamiche sono scalari \emph{propri} del fluido; in un altro riferimento la combinazione degli elementi del tensore rappresenta energia, impulsi e flussi misurati.
+La densit\'a di energia e la pressione termodinamiche sono scalari \emph{propri} del fluido; in un altro riferimento la combinazione degli elementi del tensore rappresenta energia, impulsi e flussi misurati.
+\end{frame}
 
+\begin{frame}[t]{Densit\`a di energia misurata dall'osservatore}
+\small\raggedright
+$u^\mu$: fluido; $w^\mu$: osservatore; $\varepsilon,P$: grandezze proprie del fluido.
+$\sigma=+1$ per $(+---)$, $\sigma=-1$ per $(-+++)$;
+$u\cdot u=w\cdot w=\sigma c^2$.
+\begin{columns}[T,onlytextwidth]
+\begin{column}{.49\textwidth}
+\raggedright
+\textbf{1. Significato fisico della misura.}
+Nel laboratorio ortonormale locale di $w$:
+\[
+dE_{(w)}=T^{\hat0\hat0}\,dV_{(w)},\qquad
+\varepsilon_{(w)}\equiv\frac{dE_{(w)}}{dV_{(w)}}=T^{\hat0\hat0}.
+\]
+In questa base l'osservatore \`e a riposo:
+\[
+w^{\hat\mu}=(c,0,0,0),\qquad
+w_{\hat\mu}=(\sigma c,0,0,0).
+\]
+Il fluido pu\`o invece essere in moto.
+\textbf{2. Riscrittura valida in ogni base.}
+Contraendo entrambi gli indici di $T$,
+\[
+\begin{aligned}
+\frac1{c^2}T^{\mu\nu}w_\mu w_\nu
+&=\frac1{c^2}T^{\hat0\hat0}(\sigma c)^2\\
+&=T^{\hat0\hat0}=\varepsilon_{(w)}.
+\end{aligned}
+\]
+Contrazione scalare; \textbf{per normalizzazione},
+\[
+\boxed{g^{\mu\nu}w_\mu w_\nu
+=w^\nu w_\nu=\sigma c^2}.
+\]
+\end{column}
+\begin{column}{.48\textwidth}
+\raggedright
+\textbf{3. Inseriamo il fluido perfetto.}
+In una base qualsiasi, per entrambe le segnature,
+\[
+T^{\mu\nu}=\frac{\varepsilon+P}{c^2}u^\mu u^\nu
+-\sigma Pg^{\mu\nu}.
+\]
+Moltiplichiamo \textbf{entrambi i membri} per $w_\mu w_\nu/c^2$:
+\[
+\begin{aligned}
+\varepsilon_{(w)}
+&=\frac1{c^2}T^{\mu\nu}w_\mu w_\nu\\
+&=\frac{\varepsilon+P}{c^4}
+ (u^\mu w_\mu)(u^\nu w_\nu)\\
+&\quad-\frac{\sigma P}{c^2}
+ \underbrace{g^{\mu\nu}w_\mu w_\nu}_{\sigma c^2}\\
+&=\frac{\varepsilon+P}{c^4}(u\cdot w)^2-P.
+\end{aligned}
+\]
+Il primo termine contiene due prodotti scalari uguali; nel secondo,
+$-\sigma P\,\sigma c^2/c^2=-P$.
+Il fattore di Lorentz relativo \`e
+\[
+\gamma_{\rm rel}\equiv\frac{\sigma\,u\cdot w}{c^2}.
+\]
+\end{column}
+\end{columns}
+\[
+\boxed{\varepsilon_{(w)}
+=(\varepsilon+P)\gamma_{\rm rel}^2-P},
+\qquad
+w=u\ \Longrightarrow\ \gamma_{\rm rel}=1,
+\quad\varepsilon_{(w)}=\varepsilon.
+\]
 \end{frame}
 
 \begin{frame}[t]{RG: proiezioni della legge di conservazione $(+---)$}\small\raggedright
-
-Definiamo $D=u^\mu\nabla_\mu$, $\theta=\nabla_\mu u^\mu$ e il proiettore ortogonale $h^{\mu\nu}=g^{\mu\nu}-u^\mu u^\nu$.
+Definiamo $D=u^\mu\nabla_\mu$, $\theta=\nabla_\mu u^\mu$ e il proiettore ortogonale $\Delta^{\mu\nu}=g^{\mu\nu}-u^\mu u^\nu$.
 \[
 0=\nabla_\mu\big[(\varepsilon+P)u^\mu u^\nu-Pg^{\mu\nu}\big].
 \]
@@ -1708,11 +2559,10 @@ Contrazione con $u_\nu$, usando $u_\nu D u^\nu=0$:
 \]
 Proiezione ortogonale:
 \[
-\boxed{(\varepsilon+P)a^\alpha=h^{\alpha\nu}\nabla_\nu P,\quad
+\boxed{(\varepsilon+P)a^\alpha=\Delta^{\alpha\nu}\nabla_\nu P,\quad
 a^\alpha\equiv u^\mu\nabla_\mu u^\alpha.}
 \]
-Questa e' l'equazione di Eulero relativistica in RG. Per $P=0$ e $\varepsilon>0$ implica $a^\alpha=0$: le linee di flusso della polvere sono geodetiche.
-\smallskip
+Questa \'e l'equazione di Eulero relativistica in RG. Per $P=0$ e $\varepsilon>0$ implica $a^\alpha=0$: le linee di flusso della polvere sono geodetiche.
 \textbf{Quadriaccelerazione.}
 Con $u^\mu=dx^\mu/d\tau$, dove $\tau$ è il tempo proprio:
 \[
@@ -1726,7 +2576,6 @@ ortogonale alla quadrivelocità in entrambe le segnature.
 La condizione $a^\alpha=0$ è l'equazione geodetica
 (caduta libera). Un gradiente spaziale di pressione
 può invece produrre $a^\alpha\ne0$.
-\smallskip
 \textbf{Nota sulla segnatura $(-+++)$} ($c=1$).
 Si ha $u^\mu u_\mu=-1$ e
 $T^{\mu\nu}=(\varepsilon+P)u^\mu u^\nu+Pg^{\mu\nu}$.
@@ -1746,33 +2595,37 @@ diretta verso pressioni minori.
 \end{frame}
 
 \begin{frame}[t]{RG: pressione come forza di sostegno della stella $(+---)$}\small\raggedright
-
-Per il fluido statico sferico, $u^\mu=e^{-\nu}\delta^\mu_t$:
-\[
-a^r=u^\nu\nabla_\nu u^r=\Gamma^r{}_{tt}(u^t)^2
-=e^{-2\lambda}\nu'.
-\]
-Il proiettore ha $h^{rr}=g^{rr}=-e^{-2\lambda}$. Dalla proiezione di Eulero:
-\[
-(\varepsilon+P)e^{-2\lambda}\nu'
-=-e^{-2\lambda}\frac{dP}{dr}.
-\]
-Cancellando il fattore geometrico:
-\[
-\boxed{\frac{dP}{dr}=-(\varepsilon+P)\nu'(r).}
-\]
-Questa e' la forma locale dell'equilibrio idrostatico relativistico; combinandola con le equazioni di Einstein si ottiene la TOV.
-
+    \begin{columns}[T]
+        \begin{column}{0.6\textwidth}
+            \begin{align*}
+                &ds^2=\exp{2\nu(r)}\,dt^2-\exp{2\lambda(r)}\,dr^2-r^2\,d\Omega\tag{fluido statico sferico}\\
+                &u^\mu=e^{-\nu}\delta^\mu_t,\ \Gamma^r{}_{tt}(u^t)^2=e^{-2\lambda}\nu'\\
+                &a^r=u\indices{^{\mu}}\nabla\indices{_{\mu}}u^r=u\indices{^{\mu}}\partial\indices{_{\mu}}u\indices{^r}+\Gamma\indices{^r_{\mu\alpha}}u\indices{^{\mu}}u\indices{^{\alpha}}\\
+                &=\Gamma^r{}_{tt}(u^t)^2=\exp{-2\lambda}\nu'
+            \end{align*}
+        \end{column}
+        \begin{column}{0.4\textwidth}
+            \begin{align*}
+                &u\indices{^r}=u\indices{^{\theta}}=u\indices{^{\phi}}=0,\ u\indices{_{\mu}}u\indices{^{\mu}}=1\\
+                &\exp{2\nu}(u\indices{^t})^2=1\ \Rightarrow\ u\indices{^{\mu}}=\exp{-\nu}\delta\indices{^{\mu}_t}\\
+                &\Gamma\indices{^r_{tt}}=\frac12 g\indices{^{rr}}\partial\indices{_r}g\indices{_{tt}}=-\frac12 (-\exp{-2\nu})(2\nu'\exp{2\nu})\\
+                &=\exp{2\nu-2\lambda}\nu'
+            \end{align*}
+        \end{column}
+    \end{columns}
+    
+Il proiettore ha $\Delta^{rr}=g^{rr}=-e^{-2\lambda}$. Dalla proiezione di Eulero: $(\varepsilon+P)e^{-2\lambda}\nu'=-e^{-2\lambda}\frac{dP}{dr}$.
+Cancellando il fattore geometrico: $\frac{dP}{dr}=-(\varepsilon+P)\nu'(r)$.
+Questa \'e la forma locale dell'equilibrio idrostatico relativistico; combinandola con le equazioni di Einstein si ottiene la TOV.
 \end{frame}
 
 \begin{frame}[t]{Fluido anisotropo: esempio di modello non perfetto $(+---)$}\small\raggedright
-
-In presenza di campi intensi o stress anisotropi, la pressione radiale $P_r$ puo' differire da quella tangenziale $P_t$. In una base ortonormale comovente:
+In presenza di campi intensi o stress anisotropi, la pressione radiale $P_r$ pu\'o differire da quella tangenziale $P_t$. In una base ortonormale comovente:
 \[
 T^{\hat\mu\hat\nu}=\operatorname{diag}(\varepsilon,P_r,P_t,P_t),
 \qquad P_r\ne P_t.
 \]
-Nelle coordinate statiche, la forma mista e'
+Nelle coordinate statiche, la forma mista \'e
 \[
 T^\mu{}_{\nu}=\operatorname{diag}(\varepsilon,-P_r,-P_t,-P_t).
 \]
@@ -1782,7 +2635,6 @@ L'equilibrio diviene
 +\frac{2(P_t-P_r)}{r}.
 \]
 \textbf{Conclusione:} la TOV usuale presuppone $P_r=P_t$ (isotropia), quindi il tensore di un fluido perfetto. Campi magnetici macroscopici o sforzi elastici possono richiedere una generalizzazione.
-
 \end{frame}
 
 \begin{frame}[t]{Esempi confrontati: RS e RG $(+---)$}\small\raggedright
@@ -1818,58 +2670,67 @@ Definiamo la funzione di massa gravitazionale $m(r)$ mediante
 \boxed{e^{-2\lambda(r)}=1-\frac{2Gm(r)}{r}}
 \quad(c=1).
 \]
-La condizione di regolarita' al centro e' $m(0)=0$; all'esterno, $m(r)=M$.
+La condizione di regolarit\'a al centro \'e $m(0)=0$; all'esterno, $m(r)=M$.
 \medskip
-Il limite $r=R_*$ della materia e' definito da $P(R_*)=0$ (trascurando atmosfera). Il raggio $R_*$ e' areale: la superficie ha area $4\pi R_*^2$.
+Il limite $r=R_*$ della materia \'e definito da $P(R_*)=0$ (trascurando atmosfera). Il raggio $R_*$ \'e areale: la superficie ha area $4\pi R_*^2$.
 
 \end{frame}
 
 \begin{frame}[t]{TOV (I): equazione per la massa}\small\raggedright
 
-La componente temporale delle equazioni di Einstein, per metrica sferica e fluido perfetto, conduce a
-\[
-\frac{d}{dr}\big[r(1-e^{-2\lambda})\big]=8\pi G r^2\varepsilon.
-\]
-Poiche'
-\[
-r(1-e^{-2\lambda})=2Gm(r),
-\]
-si ottiene
-\[
-\boxed{\frac{dm}{dr}=4\pi r^2\varepsilon(r)}\qquad(G=c=1).
-\]
-Integrando:
-\[
-m(r)=4\pi\int_0^r\varepsilon(r')r'^2dr',\qquad
-M=m(R_*).
-\]
-\textit{Nota:} non e' l'integrale dell'energia sul volume \emph{proprio}, ma la massa gravitazionale definita dalla geometria sferica.
-
+    La componente temporale delle equazioni di Einstein $G\indices{_{tt}}=8\pi GT\indices{_{tt}}$ e dato che $G\indices{^{\mu}_{\nu}}=g\indices{^{\mu\alpha}}G\indices{_{\alpha t}}$ per $\mu=\nu=t$ $G\indices{^t_t}=g\indices{^{t\alpha}}G\indices{_{\alpha t}}=g\indices{^{tt}}G\indices{_{tt}}$, con $g\indices{_{tt}}=\exp{2\nu}$, $g\indices{^{tt}}=\frac{1}{g\indices{_{tt}}}=\exp{-2\nu}$. L'equazione di Einstein diventa $G\indices{^t_t}=8\pi G T\indices{^t_t}=8\pi G\epsilon$ ($T\indices{^t_t}=\epsilon$, $T\indices{_{tt}}=\epsilon\exp{2\nu}$).
+    \begin{columns}[T]
+        \begin{column}{0.5\textwidth}
+            \begin{align*}
+        &\frac{d}{dr}\big[r(1-e^{-2\lambda})\big]=8\pi G r^2\varepsilon\\
+        &\frac{dm}{dr}=4\pi r^2\varepsilon(r)\tag{$G=c=1$}\\
+        &m(r)=4\pi\int_0^r\varepsilon(r')r'^2dr',\ M=m(R_*)\\
+        &g\indices{_{\mu\nu}}\to \Gamma\indices{^{\rho}_{\mu\nu}}\to R\indices{_{\mu\nu}}\to G\indices{^t_t}\\
+        &G\indices{^t_t}=g\indices{^{tt}}R\indices{_{tt}}-\frac12 R,\ R=g\indices{^{\mu\nu}}R\indices{_{\mu\nu}}\\
+        &\Rightarrow R=\exp{-2\nu}R\indices{_{tt}}-\exp{-2\lambda}R\indices{_{rr}}+\frac{2}{r^2}R\indices{_{\theta\theta}}\\
+        &\Rightarrow G\indices{^t_t}=\frac{1-\exp{-2\lambda}}{r^2}+\frac{2\lambda'\exp{-2\lambda}}{r}
+            \end{align*}
+        \end{column}
+        \begin{column}{0.5\textwidth}
+            \begin{align*}
+                &G\indices{^t_t}=\frac{1-\exp{-2\lambda}}{r^2}+\frac{2\lambda'\exp{-\lambda}}{r}\\
+                &=\frac{1}{r^2}\TDof{r}[r(1-\exp{-2\lambda})]\tag{lato geometrico}\\
+                &r(1-e^{-2\lambda})=2Gm(r)\tag{Massa Gravitazionale}\\
+                &ds^2=\exp{2\nu(r)}\,dt^2-\exp{2\lambda(r)}\,dr^2-r^2d\Omega^2\\
+                &R\indices{_{tt}}=\exp{2\nu-2\lambda}(\nu''+\nu'^2-\nu'\lambda'+\frac{2\nu'}{r})\\
+                &R\indices{_{rr}}=-\nu''-\nu'^2+\nu'\lambda'+\frac{2\lambda'}{r}\\
+                &R\indices{_{\theta\theta}}=1-\exp{-2\lambda}(1+r\nu'-r\lambda')\\
+                &R\indices{_{\phi\phi}}=\sin^2{\theta}R\indices{_{\theta\theta}}
+            \end{align*}
+        \end{column}
+    \end{columns}
+\textit{Nota:} non \'e l'integrale dell'energia sul volume \emph{proprio}, ma la massa gravitazionale definita dalla geometria sferica.
 \end{frame}
 
 \begin{frame}[t]{TOV (II): relazione per la funzione temporale}\small\raggedright
-
-La componente radiale delle equazioni di Einstein puo' essere scritta come
-\[
-8\pi G P=-\frac{1-e^{-2\lambda}}{r^2}
-+\frac{2e^{-2\lambda}}{r}\nu'.
-\]
-Sostituendo $e^{-2\lambda}=1-2Gm/r$:
-\[
-8\pi GP=-\frac{2Gm}{r^3}
-+\frac2r\left(1-\frac{2Gm}{r}\right)\nu'.
-\]
-Risolviamo per $\nu'$:
-\[
-\boxed{\nu'(r)=\frac{G\,[m(r)+4\pi r^3P(r)]}
-{r\,[r-2Gm(r)]}.}
-\]
-Il termine $4\pi r^3P$ e' una correzione gravitazionale relativistica; non compare nella forza newtoniana.
-
+    Usiamo la componente radiale dell'equazione di Einstein per determinare $\nu(r)$; poniamo $f(r)=\exp{-2\lambda(r)}=1-\frac{2Gm(r)}{r}$.
+    \begin{columns}[T]
+        \begin{column}{0.6\textwidth}
+            \begin{align*}
+                &G\indices{^r_r}=g\indices{^{rr}}R\indices{_{rr}}-\frac12 R=-fR\indices{_{rr}}-\frac12 R\\
+                &=\frac{1-f}{r^2}-\frac{2f}{r}\nu'\tag{geometria}\\
+                &\Rightarrow \frac{1-f}{r^2}-\frac{2f}{r}\nu'=-8\pi GP\\
+                &\nu'=\frac{\frac{Gm}{r^2}+4\pi GrP}{1-2\frac{Gm}{r}}=\frac{G[m(r)+4\pi r^3P(r)]}{r[r-2Gm(r)]}
+            \end{align*}
+        \end{column}
+        \begin{column}{0.4\textwidth}
+            \begin{align*}
+                &R=\exp{-2\nu}R\indices{_{tt}}-fR\indices{_{rr}}-\frac{2}{r^2}R\indices{_{\theta\theta}}\\
+                &T\indices{^r_r}=-P\tag{Materia}\\
+                &1-\exp{-2\lambda}=\frac{2Gm(r)}{r}\\
+                &\Rightarrow8\pi GP=\frac{2Gm}{r^3}+\frac{2}{r}(1-\frac{2Gm}{r})\nu'\\
+            \end{align*}
+        \end{column}
+    \end{columns}
+Il termine $4\pi r^3P$ \'e una correzione gravitazionale relativistica; non compare nella forza newtoniana.
 \end{frame}
 
 \begin{frame}[t]{TOV (III): conservazione e pressione}\small\raggedright
-
     \begin{columns}[T]
         \begin{column}{0.49\textwidth}
 La conservazione covariante del fluido perfetto fornisce
@@ -1882,7 +2743,7 @@ Sostituendo l'espressione ottenuta dalle equazioni di Einstein:
 \frac{dP}{dr}=-\frac{G(\varepsilon+P)
 [m(r)+4\pi r^3P]}{r[r-2Gm(r)]}.}
 \]
-Questa e' l'equazione \emph{Tolman--Oppenheimer--Volkoff} in unita' $c=1$.
+Questa \'e l'equazione \emph{Tolman--Oppenheimer--Volkoff} in unit\'a $c=1$.
 \[
 \frac{dm}{dr}=4\pi r^2\varepsilon,\qquad
 P=P(\varepsilon)
@@ -1894,7 +2755,7 @@ completano il sistema per $P(r)$, $\varepsilon(r)$ e $m(r)$.
 Per il fluido statico $u^\mu=e^{-\nu}\delta^\mu_t$,
 la quadriaccelerazione radiale è
 $a^r=\Gamma^r{}_{tt}(u^t)^2=e^{-2\lambda}\nu'$.
-Con segnatura $(+---)$, $h^{rr}=-e^{-2\lambda}$:
+Con segnatura $(+---)$, $\Delta^{rr}=-e^{-2\lambda}$:
 la componente radiale di Eulero dà
 \[
 (\varepsilon+P)a^r=h^{rr}P'
@@ -1911,7 +2772,7 @@ di Eulero contiene $-h^{rr}P'$, dando lo stesso risultato.
 \end{frame}
 
 \begin{frame}[t]{TOV: separazione delle correzioni relativistiche}\small\raggedright
-In unita' $G=c=1$ la TOV si puo' fattorizzare:
+In unit\'a $G=c=1$ la TOV si pu\'o fattorizzare:
 \[
 \frac{dP}{dr}=-\frac{Gm\varepsilon}{r^2}
 \left(1+\frac{P}{\varepsilon}\right)
@@ -1919,9 +2780,9 @@ In unita' $G=c=1$ la TOV si puo' fattorizzare:
 \left(1-\frac{2Gm}{r}\right)^{-1}.
 \]
 \begin{enumerate}
-\item $1+P/\varepsilon$: inerzia relativistica e contributo della pressione all'entalpia.
-\item $1+4\pi r^3P/m$: la pressione contribuisce come sorgente gravitazionale.
-\item $(1-2Gm/r)^{-1}$: correzione della geometria spaziale.
+    \item $1+P/\varepsilon$: inerzia relativistica e contributo della pressione all'entalpia. Da Eulero $\nabla\indices{_{\mu}}T\indices{^{\mu\nu}}=0$: la densit\'a inerziale \'e $\epsilon+P$.
+    \item $1+4\pi r^3P/m$: la pressione contribuisce come sorgente gravitazionale. Einstein radiale: $G\indices{^r_r}=-8\pi GP$.
+    \item $(1-2Gm/r)^{-1}$: correzione della geometria spaziale. Divisione per $\exp{-2\lambda}$ dell'equazione radiale: correzione geometria radiale.
 \end{enumerate}
 Nel limite $P\ll\varepsilon$ e $2Gm/r\ll1$:
 \[
@@ -1930,8 +2791,8 @@ Nel limite $P\ll\varepsilon$ e $2Gm/r\ll1$:
 che, con $\varepsilon\simeq\rho c^2$ e $c$ ripristinato, diventa $dP/dr=-Gm\rho/r^2$.
 \end{frame}
 
-\begin{frame}[t]{TOV in unita' SI: fattori di $c$}\small\raggedright
-Se $\varepsilon$ e' una densita' di \emph{energia} (J/m$^3$), $P$ in Pa e $m$ in kg:
+\begin{frame}[t]{TOV in unit\'a SI: fattori di $c$}\small\raggedright
+Se $\varepsilon$ \'e una densit\'a di \emph{energia} (J/m$^3$), $P$ in Pa e $m$ in kg:
 \[
 \boxed{\frac{dm}{dr}=\frac{4\pi r^2}{c^2}\varepsilon(r).}
 \]
@@ -1941,9 +2802,9 @@ Se $\varepsilon$ e' una densita' di \emph{energia} (J/m$^3$), $P$ in Pa e $m$ in
 \frac{[\varepsilon+P]
 \left[m+4\pi r^3P/c^2\right]}{r^2[1-2Gm/(rc^2)]}.}
 \]
-Controllo: $\varepsilon+P$ ha unita' J/m$^3$, il fattore fra parentesi contiene kg, il tutto restituisce Pa/m.
+Controllo: $\varepsilon+P$ ha unit\'a J/m$^3$, il fattore fra parentesi contiene kg, il tutto restituisce Pa/m.
 \medskip
-Non si devono mescolare queste convenzioni con la forma in cui $\rho=\varepsilon/c^2$ e' invece la densita' di \emph{massa}.
+Non si devono mescolare queste convenzioni con la forma in cui $\rho=\varepsilon/c^2$ \'e invece la densit\'a di \emph{massa}.
 \end{frame}
 
 \begin{frame}[t]{Condizioni al centro, al bordo e integrazione numerica}\small\raggedright
@@ -1959,10 +2820,10 @@ P(r)&=P_c-\frac{2\pi G}{3}(\varepsilon_c+P_c)
 (\varepsilon_c+3P_c)r^2+O(r^4).
 \end{aligned}
 \]
-Si integra verso l'esterno fino al primo $R_*$ con $P(R_*)=0$; la massa e' $M=m(R_*)$.
+Si integra verso l'esterno fino al primo $R_*$ con $P(R_*)=0$; la massa \'e $M=m(R_*)$.
 \medskip
 Il raccordo esterno fornisce
-$e^{2\nu(R_*)}=1-2GM/(R_*c^2)$ se $t$ e' normalizzato all'infinito.
+$e^{2\nu(R_*)}=1-2GM/(R_*c^2)$ se $t$ \'e normalizzato all'infinito.
 
 \end{frame}
 
@@ -1981,7 +2842,7 @@ dV_{\rm prop}=e^\lambda r^2\sin\theta\,dr\,d\theta\,d\phi
 \]
 Il volume proprio \emph{non} coincide con il volume euclideo coordinato $4\pi r^2dr$.
 \medskip
-Questa differenza e' centrale per distinguere massa gravitazionale, propria e barionica.
+Questa differenza \'e centrale per distinguere massa gravitazionale, propria e barionica.
 
 \end{frame}
 
@@ -2001,18 +2862,18 @@ M_B&=4\pi m_b\int_0^{R_*}
 \item $M_P$: integrale dell'energia \emph{locale} sul volume proprio.
 \item $M_B=m_bN_B$: numero totale di barioni per massa di riferimento.
 \end{itemize}
-Per energia positiva, $M_P\geq M_G$; $M_B$ e' convenzione-dipendente attraverso $m_b$.
+Per energia positiva, $M_P\geq M_G$; $M_B$ \'e convenzione-dipendente attraverso $m_b$.
 
 \end{frame}
 
-\begin{frame}[t]{Perche' l'EOS chiude le TOV?}\small\raggedright
+\begin{frame}[t]{Perch\'e l'EOS chiude le TOV?}\small\raggedright
 
 Il sistema
 \[
 \frac{dm}{dr}=4\pi r^2\varepsilon,\qquad
 \frac{dP}{dr}=-\frac{G(\varepsilon+P)(m+4\pi r^3P)}{r(r-2Gm)}
 \]
-(dove $c=1$) e' chiuso da $P=P(\varepsilon)$.
+(dove $c=1$) \'e chiuso da $P=P(\varepsilon)$.
 \medskip
 La struttura $M(R)$ non richiede esplicitamente la composizione microscopica, ma composizioni diverse possono determinare EOS differenti.
 \medskip
@@ -2027,7 +2888,7 @@ Serve inoltre una condizione di normalizzazione per $n_B$.
 
 \subsection{Soluzione incomprimibile e limite di Buchdahl}\linkdest{Buchdahllimit}
 
-\begin{frame}[t]{Stella a densita' di energia costante}\small\raggedright
+\begin{frame}[t]{Stella a densit\'a di energia costante}\small\raggedright
 
 Come esercizio analitico, scegliamo $\varepsilon(r)=\varepsilon_*$ per $0\leq r\leq R_*$ (con $G=c=1$).
 \[
@@ -2040,12 +2901,12 @@ Definiamo
 A(r)=\sqrt{1-\frac{2GM r^2}{R_*^3}},\qquad
 A_*=\sqrt{1-\frac{2GM}{R_*}}.
 \]
-La soluzione interna di Schwarzschild per la pressione e'
+La soluzione interna di Schwarzschild per la pressione \'e
 \[
 \boxed{P(r)=\varepsilon_*\,
 \frac{A(r)-A_*}{3A_*-A(r)}.}
 \]
-E' un modello matematico utile per derivare un limite di compattezza; una EOS rigorosamente incomprimibile ha velocita' del suono formalmente infinita e non e' fisicamente causale.
+\'e un modello matematico utile per derivare un limite di compattezza; una EOS rigorosamente incomprimibile ha velocit\'a del suono formalmente infinita e non \'e fisicamente causale.
 
 \end{frame}
 
@@ -2066,20 +2927,20 @@ Quindi
 \frac{2GM}{R_*c^2}=\frac89,
 \qquad \boxed{\frac{GM}{R_*c^2}<\frac49.}
 \]
-Sotto le ipotesi di Buchdahl (stella sferica statica, pressione isotropa, densita' non crescente verso l'esterno, e altre regolarita'), questo limite non dipende dall'EOS incomprimibile specifica.
+Sotto le ipotesi di Buchdahl (stella sferica statica, pressione isotropa, densit\'a non crescente verso l'esterno, e altre regolarita'), questo limite non dipende dall'EOS incomprimibile specifica.
 
 \end{frame}
 
-\begin{frame}[t]{Pressione, causalita' e cautele sul modello incomprimibile}\small\raggedright
+\begin{frame}[t]{Pressione, causalit\'a e cautele sul modello incomprimibile}\small\raggedright
 
 \begin{itemize}
-\item \emph{Dominant energy condition} per il fluido isotropo: tipicamente $|P|\leq\varepsilon$; e' diversa dal requisito di causalita' idrodinamica.
-\item Velocita' del suono: $c_s^2=dP/d\varepsilon$. Per una densita' uniforme indipendente dalla pressione, $d\varepsilon/dP=0$ e formalmente $c_s\to\infty$.
+\item \emph{Dominant energy condition} per il fluido isotropo: tipicamente $|P|\leq\varepsilon$; \'e diversa dal requisito di causalit\'a idrodinamica.
+\item Velocit\'a del suono: $c_s^2=dP/d\varepsilon$. Per una densit\'a uniforme indipendente dalla pressione, $d\varepsilon/dP=0$ e formalmente $c_s\to\infty$.
 \item Imporre $P_c\leq\varepsilon_*$ nella soluzione incomprimibile fornisce un \emph{vincolo addizionale}, ma non rende il materiale causalmente propagante.
-\item Il limite di Buchdahl $GM/(Rc^2)<4/9$ e' distinto dal limite di compattezza $\sim0.354$ ottenuto in altre classi di EOS causalmente ammissibili.
+\item Il limite di Buchdahl $GM/(Rc^2)<4/9$ \'e distinto dal limite di compattezza $\sim0.354$ ottenuto in altre classi di EOS causalmente ammissibili.
 \end{itemize}
 \medskip
-\textbf{Correzione concettuale al testo:} $P\leq\varepsilon$ non e' equivalente a $c_s\leq c$.
+\textbf{Correzione concettuale al testo:} $P\leq\varepsilon$ non \'e equivalente a $c_s\leq c$.
 
 \end{frame}
 
@@ -2087,7 +2948,7 @@ Sotto le ipotesi di Buchdahl (stella sferica statica, pressione isotropa, densit
 
 \begin{frame}[t]{Buchdahl e condizione addizionale sulla pressione}\small\raggedright
 
-La pressione centrale della soluzione incomprimibile e'
+La pressione centrale della soluzione incomprimibile \'e
 \[
 \frac{P_c}{\varepsilon_*}=\frac{1-s}{3s-1},
 \qquad s=\sqrt{1-2\mathcal C},\quad \mathcal C=\frac{GM}{Rc^2}.
@@ -2104,7 +2965,7 @@ Pertanto
 1-2\mathcal C\geq\frac14
 \quad\Longrightarrow\quad \mathcal C\leq\frac38.
 \]
-Questo e' un limite addizionale nell'esempio incomprimibile; $P\leq\varepsilon$ e' una condizione energetica, non prova la causalita' $dP/d\varepsilon\leq1$.
+Questo \'e un limite addizionale nell'esempio incomprimibile; $P\leq\varepsilon$ \'e una condizione energetica, non prova la causalit\'a $dP/d\varepsilon\leq1$.
 
 \end{frame}
 
@@ -2125,7 +2986,7 @@ Questo e' un limite addizionale nell'esempio incomprimibile; $P\leq\varepsilon$ 
 \begin{frame}[t]{Correzioni al file iniziale: errori formali}\small\raggedright
 
 \begin{itemize}
-\item Eliminati marcatori Vim \texttt{<++>} e frame incompleti; ogni frame e' compilabile autonomamente in un documento Beamer.
+\item Eliminati marcatori Vim \texttt{<++>} e frame incompleti; ogni frame \'e compilabile autonomamente in un documento Beamer.
 \item Corretto il calcolo variazionale delle geodesiche: indici liberi/ripetuti, simmetrizzazione e differenziale $\delta x^\mu$.
 \item Completato il commutatore $[\nabla_\mu,\nabla_\nu]V^\rho=R^\rho{}_{\sigma\mu\nu}V^\sigma$ (mancava l'azione della seconda derivata).
 \item Completate le formule di Stokes: da $\nabla_\mu J^\mu=0$ segue l'uguaglianza delle cariche fra due ipersuperfici in assenza di flusso laterale.
@@ -2139,10 +3000,10 @@ Questo e' un limite addizionale nell'esempio incomprimibile; $P\leq\varepsilon$ 
 \begin{itemize}
 \item Geodesiche timelike: \emph{estremizzano} il tempo proprio; massimo locale sotto condizioni, non sempre massimo globale.
 \item Connessione non nulla non implica curvatura non nulla; le coordinate sferiche di Minkowski forniscono un controesempio.
-\item EEP fornisce inerzialita' \emph{locale}; le maree e la deviazione geodetica restano misurabili.
+\item EEP fornisce inerzialit\'a \emph{locale}; le maree e la deviazione geodetica restano misurabili.
 \item In un fluido perfetto la formula covariante del tensore energia--impulso dipende dalla segnatura; le componenti comoventi non vanno confuse con quelle coordinate.
-\item Le equazioni di continuita' ed Eulero non relativistiche sono \emph{limiti}, non l'esatta equazione relativistica $\nabla_\mu T^{\mu\nu}=0$.
-\item Una stella incomprimibile non soddisfa causalita' acustica, pur essendo un ottimo esempio matematico per il limite di Buchdahl.
+\item Le equazioni di continuit\'a ed Eulero non relativistiche sono \emph{limiti}, non l'esatta equazione relativistica $\nabla_\mu T^{\mu\nu}=0$.
+\item Una stella incomprimibile non soddisfa causalit\'a acustica, pur essendo un ottimo esempio matematico per il limite di Buchdahl.
 \end{itemize}
 
 \end{frame}
@@ -2155,10 +3016,10 @@ Questo e' un limite addizionale nell'esempio incomprimibile; $P\leq\varepsilon$ 
 \item Tensore di Einstein e $T^{\mu\nu}$ $\Rightarrow$ equazioni del campo, $G_{\mu\nu}=8\pi T_{\mu\nu}$.
 \item Soluzione statica di vuoto $\Rightarrow$ Schwarzschild e misura gravitazionale di $M$.
 \item Fluido perfetto + conservazione + Einstein $\Rightarrow$ equazioni TOV e relazione $M(R)$ per una EOS scelta.
-\item Esempio a densita' costante $\Rightarrow$ limite di Buchdahl e differenza fra incomprimibilita' e causalita'.
+\item Esempio a densit\'a costante $\Rightarrow$ limite di Buchdahl e differenza fra incomprimibilit\'a e causalita'.
 \end{enumerate}
 \medskip
-Il legame con i capitoli sulle stelle compatte e' la EOS: tutta la microfisica entra nella struttura stellare tramite $P(\varepsilon)$, sotto le ipotesi di fluido perfetto statico e sferico.
+Il legame con i capitoli sulle stelle compatte \'e la EOS: tutta la microfisica entra nella struttura stellare tramite $P(\varepsilon)$, sotto le ipotesi di fluido perfetto statico e sferico.
 
 \end{frame}
 
