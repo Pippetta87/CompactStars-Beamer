@@ -1,0 +1,18 @@
+TOV (I): Equazione per la massa
+    1 Per calcolare R, però, devi rispettare tutti i segni della metrica inversa. Con (+---) e    c=1:
+    R=e^{-2\nu}R_{tt}-e^{-2\lambda}R_{rr}
+    -\frac{R_{\theta\theta}}{r^2}
+    -\frac{R_{\phi\phi}}{r^2\sin^2\theta}.
+    Usando R_{\phi\phi}=\sin^2\theta\,R_{\theta\theta}
+    
+    2 Inserire:
+     La definizione generale del tensore di Einstein è
+    G_{\mu\nu}=R_{\mu\nu}-\frac12g_{\mu\nu}R.
+    Alzando il primo indice:
+     \boxed{
+    G^\mu{}_\nu
+    =g^{\mu\alpha}R_{\alpha\nu}
+    -\frac12\delta^\mu{}_\nu R
+    }.
+  TOV(III): conservazione e pressione
+    1 cambiare h in Delta
