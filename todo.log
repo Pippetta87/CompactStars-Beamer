@@ -18,3 +18,61 @@ TOV (I): Equazione per la massa
     1 cambiare h in Delta
   TOV:separazione delle correzioni relativistiche
     1 aggiungere a succo con passaggio da nu' e eulero
+  Volume proprio dentro una stella TOV: sostituire
+Tre masse per una stella statica: aggiungere i due item
+  \item \textbf{Massa propria: origine del denominatore.}
+Si integra l'energia locale sul volume proprio e si divide per $c^2$:
+$M_P=c^{-2}\int\varepsilon\,dV_{\rm prop}$.
+Per un guscio sferico, $dV_{\rm guscio}=4\pi r^2e^\lambda dr$,
+con $e^\lambda=[1-2Gm(r)/(rc^2)]^{-1/2}$. Pertanto
+\[
+M_P=\frac{4\pi}{c^2}\int_0^{R_*}
+\frac{\varepsilon(r)\,r^2}
+{\sqrt{1-\dfrac{2Gm(r)}{rc^2}}}\,dr.
+\]
+Il denominatore converte lo spessore coordinato $dr$
+nello spessore proprio $d\ell_r=e^\lambda dr$.
+
+\item \textbf{Massa gravitazionale: equazione di Einstein.}
+La componente temporale delle equazioni di Einstein fornisce
+$m'(r)=4\pi r^2\varepsilon(r)/c^2$. Con $m(0)=0$:
+\[
+M_G=m(R_*)=\frac{4\pi}{c^2}
+\int_0^{R_*}\varepsilon(r)\,r^2\,dr.
+\]
+$M_G$ determina la geometria di Schwarzschild esterna;
+$M_P$ somma invece le energie locali sul volume proprio.
+Queste due definizioni conducono a integrali diversi.
+Tre masse per una stella statica: aggiungere a succo insieme a:
+ Perché l’EOS chiude le TOV? e aggiungervi:
+
+\item \textbf{Origine delle TOV e ruolo dell'EOS ($c=1$).}
+La componente temporale di Einstein fornisce $m'=4\pi r^2\varepsilon$.
+L'equilibrio di Eulero, ricavato da $\nabla_\mu T^{\mu\nu}=0$,
+fornisce $P'=-(\varepsilon+P)\nu'$; la componente radiale
+di Einstein determina
+\[
+\nu'=\frac{G[m+4\pi r^3P]}{r(r-2Gm)}.
+\]
+Sostituendo si ottiene l'equazione TOV per $P'$.
+Le due equazioni differenziali contengono tre funzioni incognite:
+$m(r)$, $P(r)$ e $\varepsilon(r)$.
+L'EOS $P=P(\varepsilon)$ fornisce la relazione aggiuntiva
+che chiude il sistema.
+
+\item \textbf{Relazioni termodinamiche e massa barionica.}
+Per materia a $T=0$, in equilibrio e descritta dalla sola
+densit\`a barionica $n_B$, il primo principio fornisce
+$d\varepsilon=\mu_B\,dn_B$.
+L'estensivit\`a dell'energia, tramite
+$E=TS-PV+\mu_BN_B$, fornisce
+$\varepsilon+P=\mu_Bn_B$.
+Eliminando il potenziale chimico:
+\[
+\frac{dn_B}{n_B}=\frac{d\varepsilon}{\varepsilon+P}.
+\]
+Questa relazione permette di ricostruire $n_B$ dall'EOS,
+fissando un valore di riferimento per la normalizzazione.
+La funzione $n_B(r)$ serve poi per calcolare
+$M_B=m_b\int n_B\,dV_{\rm prop}$.
+Stella a densitá di energia costante: aggiungere frame dopo

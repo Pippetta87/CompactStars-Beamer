@@ -1,0 +1,88 @@
+% Un solo frame Beamer; G e c espliciti, epsilon densita' di energia.
+\begin{frame}[t]{Stella a densit\`a costante: derivazione}
+\footnotesize\raggedright
+\setlength{\abovedisplayskip}{.35ex}
+\setlength{\belowdisplayskip}{.35ex}
+\setlength{\abovedisplayshortskip}{.2ex}
+\setlength{\belowdisplayshortskip}{.2ex}
+\setlength{\jot}{0pt}
+$\varepsilon(r)=\varepsilon_*=\mathrm{cost}$ per $0\leq r\leq R_*$;
+$m(0)=0$, $P(R_*)=0$; $G,c$ espliciti.
+
+\begin{columns}[T,onlytextwidth]
+\begin{column}{.49\textwidth}
+\textbf{1. Integrare la massa ($M=m(R_*)$).}
+\[
+\begin{aligned}
+m'&=4\pi r^2\varepsilon_* /c^2,\\
+m(r)&=4\pi\varepsilon_*r^3/(3c^2),\\
+M&=4\pi\varepsilon_*R_*^3/(3c^2),
+\quad m=M(r/R_*)^3.
+\end{aligned}
+\]
+\textbf{2. Esprimere la geometria con $A(r)$.}
+\[
+\begin{aligned}
+e^{-2\lambda}&=1-2Gm(r)/(rc^2)=1-\alpha r^2,\\
+\alpha&\equiv 2GM/(R_*^3c^2)
+=8\pi G\varepsilon_* /(3c^4),\\
+A(r)&\equiv e^{-\lambda(r)}=\sqrt{1-\alpha r^2},\\
+A_*&\equiv A(R_*)=\sqrt{1-2GM/(R_*c^2)}.
+\end{aligned}
+\]
+\textbf{3. Sostituire $m(r)$ nella TOV.}
+\[
+m+\frac{4\pi r^3P}{c^2}
+=\frac{4\pi r^3}{3c^2}(\varepsilon_*+3P),
+\]
+quindi
+\[
+\boxed{P'=-\frac{4\pi G}{3c^4}
+\frac{r(\varepsilon_*+P)(\varepsilon_*+3P)}
+{1-\alpha r^2}.}
+\]
+\end{column}
+\begin{column}{.49\textwidth}
+\textbf{4. Separare le variabili e integrare.}
+\[
+\frac{A'}{A}=-\frac{\alpha r}{1-\alpha r^2},
+\qquad \frac{\alpha}{2\varepsilon_*}
+=\frac{4\pi G}{3c^4}.
+\]
+La TOV diventa
+\[
+\frac{dP}{(\varepsilon_*+P)(\varepsilon_*+3P)}
+=\frac{1}{2\varepsilon_*}\frac{dA}{A}.
+\]
+Le frazioni parziali danno
+\[
+\frac{2\varepsilon_*}{(\varepsilon_*+P)(\varepsilon_*+3P)}
+=\frac{3}{\varepsilon_*+3P}
+-\frac{1}{\varepsilon_*+P}.
+\]
+Integrando dalla superficie ($P=0$, $A=A_*$):
+\[
+\ln\frac{\varepsilon_*+3P}{\varepsilon_*+P}
+=\ln\frac{A(r)}{A_*}.
+\]
+\textbf{5. Esponenziare e isolare la pressione.}
+\[
+A_*(\varepsilon_*+3P)=A(r)(\varepsilon_*+P)
+\]
+\[
+\boxed{P(r)=\varepsilon_*
+\frac{A(r)-A_*}{3A_*-A(r)}}.
+\]
+\end{column}
+\end{columns}
+\smallskip
+\[
+A(0)=1:\quad P_c=\varepsilon_*\frac{1-A_*}{3A_*-1},
+\qquad P_c\ \text{finita e positiva}
+\ \Rightarrow\ 3A_*>1
+\ \Rightarrow\ \frac{2GM}{R_*c^2}<\frac89.
+\]
+\textbf{EOS incomprimibile:}
+$d\varepsilon/dP=0\Rightarrow c_s^2=c^2\,dP/d\varepsilon\to\infty$.
+Il modello serve come riferimento analitico.
+\end{frame}
