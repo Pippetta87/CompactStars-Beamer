@@ -1,0 +1,152 @@
+% Due frame Beamer da inserire con \input; richiedono amsmath.
+\begin{frame}[t]{Temperatura finita (I): energia libera}
+\footnotesize\raggedright
+\setlength{\abovedisplayskip}{.35ex}
+\setlength{\belowdisplayskip}{.35ex}
+\setlength{\abovedisplayshortskip}{.2ex}
+\setlength{\belowdisplayshortskip}{.2ex}
+\setlength{\jot}{0pt}
+Bulk omogeneo, una componente o un solo numero conservato indipendente:
+\[
+n=N/V,\qquad s=S/V,\qquad
+\varepsilon=E/V,\qquad f=F/V.
+\]
+A $T=0$ basta $\varepsilon(n)$; scegliendo $T,n$ a temperatura finita
+conviene usare $f(T,n)$.
+
+\begin{columns}[T,onlytextwidth]
+\begin{column}{.49\textwidth}
+\textbf{1. Dal primo principio a Helmholtz.}
+\[
+dE=T\,dS-P\,dV+\mu\,dN.
+\]
+Definiamo $F=E-TS$ e differenziamo:
+\[
+\begin{aligned}
+dF&=dE-T\,dS-S\,dT\\
+&=-S\,dT-P\,dV+\mu\,dN.
+\end{aligned}
+\]
+\textbf{2. Identificare le derivate di $f(T,n)$.}
+
+Scegliamo $V$ fisso per questo calcolo:
+\[
+dF=V\,df,\qquad dN=V\,dn.
+\]
+Dividendo il differenziale di $F$ per $V$:
+\[
+\boxed{df=-s\,dT+\mu\,dn}.
+\]
+Il primo termine descrive la dipendenza termica;
+il secondo la variazione della densit\`a di particelle.
+\end{column}
+\begin{column}{.49\textwidth}
+\textbf{3. Confrontare con il differenziale matematico.}
+\[
+df=\left(\frac{\partial f}{\partial T}\right)_n dT
++\left(\frac{\partial f}{\partial n}\right)_T dn.
+\]
+I coefficienti forniscono
+\[
+\boxed{s=-\left(\frac{\partial f}{\partial T}\right)_n},
+\qquad
+\boxed{\mu=\left(\frac{\partial f}{\partial n}\right)_T}.
+\]
+$s$ indica l'entropia per volume.
+
+\textbf{4. Ricostruire l'energia.}
+
+Da $f=\varepsilon-Ts$ segue
+\[
+\boxed{\varepsilon=f+Ts
+=f-T\left(\frac{\partial f}{\partial T}\right)_n}.
+\]
+Derivando a $T$ fissata:
+\[
+\left(\frac{\partial\varepsilon}{\partial n}\right)_T
+=\mu+T\left(\frac{\partial s}{\partial n}\right)_T.
+\]
+A $T>0$ compare quindi un contributo entropico
+nella derivata dell'energia.
+\end{column}
+\end{columns}
+\smallskip
+\textbf{Volume fisso:} una condizione di derivazione, senza ipotesi
+di incomprimibilit\`a. Nel bulk l'identit\`a per $df$ resta valida
+anche se $dV\neq0$, usando Eulero.
+\end{frame}
+
+\begin{frame}[t]{Temperatura finita (II): pressione}
+\footnotesize\raggedright
+\setlength{\abovedisplayskip}{.35ex}
+\setlength{\belowdisplayskip}{.35ex}
+\setlength{\abovedisplayshortskip}{.2ex}
+\setlength{\belowdisplayshortskip}{.2ex}
+\setlength{\jot}{0pt}
+Nel bulk $F(T,V,N)=Vf(T,N/V)$.
+Per calcolare $P$ si fissano $T,N$; la densit\`a $n=N/V$ cambia.
+
+\begin{columns}[T,onlytextwidth]
+\begin{column}{.49\textwidth}
+\textbf{1. Derivare rispetto al volume.}
+\[
+P=-\left(\frac{\partial F}{\partial V}\right)_{T,N},
+\qquad
+\left(\frac{\partial n}{\partial V}\right)_N=-\frac nV.
+\]
+Regola del prodotto e della catena:
+\[
+\begin{aligned}
+\left(\frac{\partial F}{\partial V}\right)_{T,N}
+&=f+V\left(\frac{\partial f}{\partial n}\right)_T
+\left(-\frac nV\right)\\
+&=f-n\left(\frac{\partial f}{\partial n}\right)_T.
+\end{aligned}
+\]
+Quindi
+\[
+\boxed{P=n\left(\frac{\partial f}{\partial n}\right)_T-f
+=n\mu-f}.
+\]
+Con $f=\varepsilon-Ts$, ritroviamo anche
+\[
+\boxed{\varepsilon+P=Ts+\mu n}.
+\]
+\end{column}
+\begin{column}{.49\textwidth}
+\textbf{2. Energia libera per particella.}
+\[
+a(T,n)\equiv F/N=f/n,\qquad f=na.
+\]
+Applicando la regola del prodotto a $T$ fissata:
+\[
+\left(\frac{\partial f}{\partial n}\right)_T
+=a+n\left(\frac{\partial a}{\partial n}\right)_T.
+\]
+Pertanto
+\[
+\begin{aligned}
+P&=n\left[a+n\left(\frac{\partial a}{\partial n}\right)_T\right]-na\\
+&=\boxed{n^2\left(\frac{\partial a}{\partial n}\right)_T}.
+\end{aligned}
+\]
+\textbf{3. Che cosa cambia rispetto a $T=0$?}
+
+Scriviamo $\varepsilon'=d\varepsilon/dn$ e
+$f_n=(\partial f/\partial n)_T$.
+\[
+\begin{array}{c|c}
+T=0&T>0\\ \hline
+\varepsilon(n)&f(T,n)=\varepsilon-Ts\\
+\mu=\varepsilon'&\mu=f_n\\
+P=n\varepsilon'-\varepsilon&P=nf_n-f
+\end{array}
+\]
+\end{column}
+\end{columns}
+\smallskip
+\textbf{Perch\'e serve una funzione di due variabili?}
+Una curva $P(n)$ a $T$ fissata descrive una sola isoterma.
+La funzione $f(T,n)$ determina $P,s,\varepsilon,\mu$ anche al variare
+della temperatura.
+\end{frame}
