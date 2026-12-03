@@ -1,0 +1,82 @@
+% Un solo frame Beamer; richiede soltanto amsmath.
+\begin{frame}[t]{Limite termodinamico: dove va $P\,dV$?}
+\footnotesize\raggedright
+\setlength{\abovedisplayskip}{.35ex}
+\setlength{\belowdisplayskip}{.35ex}
+\setlength{\abovedisplayshortskip}{.2ex}
+\setlength{\belowdisplayshortskip}{.2ex}
+\setlength{\jot}{0pt}
+Materia bulk omogenea ed estensiva. Il passaggio alle densit\`a
+ammette $dV\neq0$.
+
+\begin{columns}[T,onlytextwidth]
+\begin{column}{.49\textwidth}
+\textbf{1. Primo principio e definizioni.}
+\[
+dU=T\,dS-P\,dV+{\textstyle\sum_i}\mu_i\,dN_i,
+\]
+\[
+U=\varepsilon V,\qquad S=sV,\qquad N_i=n_iV.
+\]
+\textbf{2. Differenziare anche il volume.}
+\[
+\begin{aligned}
+dU&=V\,d\varepsilon+\varepsilon\,dV,\\
+dS&=V\,ds+s\,dV,\\
+dN_i&=V\,dn_i+n_i\,dV.
+\end{aligned}
+\]
+\textbf{3. Sostituire e raccogliere i termini.}
+\[
+\begin{aligned}
+V\,d\varepsilon={}&V\left(T\,ds+{\textstyle\sum_i}\mu_i\,dn_i\right)\\
+&+\underbrace{\left(Ts-P+{\textstyle\sum_i}\mu_i n_i-\varepsilon\right)}_{=\,0\text{ per Eulero}}dV.
+\end{aligned}
+\]
+L'estensivit\`a fornisce l'identit\`a di Eulero:
+\[
+\varepsilon=Ts-P+{\textstyle\sum_i}\mu_i n_i.
+\]
+Si annulla il \emph{coefficiente} di $dV$, senza imporre $dV=0$:
+\[
+\boxed{d\varepsilon=T\,ds+{\textstyle\sum_i}\mu_i\,dn_i}.
+\]
+\end{column}
+\begin{column}{.49\textwidth}
+\textbf{4. Verifica: comprimere il sistema.}
+
+Compressione adiabatica reversibile:
+$dS=dN_i=0$, mentre $dV\neq0$.
+Le densit\`a cambiano perch\'e $s=S/V$ e $n_i=N_i/V$:
+\[
+ds=-s\,\frac{dV}{V},
+\qquad dn_i=-n_i\,\frac{dV}{V}.
+\]
+Quindi l'identit\`a per le densit\`a restituisce
+\[
+\begin{aligned}
+d\varepsilon
+&=-\left(Ts+{\textstyle\sum_i}\mu_i n_i\right)\frac{dV}{V}\\
+&=-\frac{\varepsilon+P}{V}\,dV.
+\end{aligned}
+\]
+\textbf{5. Tornare all'energia totale.}
+\[
+\begin{aligned}
+dU&=d(\varepsilon V)=V\,d\varepsilon+\varepsilon\,dV\\
+&=-(\varepsilon+P)\,dV+\varepsilon\,dV\\
+&=\boxed{-P\,dV}.
+\end{aligned}
+\]
+Per $P>0$ e $dV<0$, si ottiene $dU>0$:
+il lavoro di compressione aumenta l'energia.
+
+\smallskip
+\textbf{Il lavoro resta incluso in $ds$ e $dn_i$.}
+\end{column}
+\end{columns}
+\smallskip
+\textbf{Distinzione:} fissare $V$ in una derivata seleziona una condizione
+di calcolo; l'incomprimibilit\`a \`e una propriet\`a dell'EOS
+(comprimibilit\`a nulla).
+\end{frame}
