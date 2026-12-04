@@ -1,0 +1,101 @@
+% Sostituisce il frame "Gas libero a temperatura finita: Fermi--Dirac".
+% Due frame da inserire con \input{fermi-dirac-due-frame-20261204}.
+% Unita' naturali: hbar=c=k_B=1; E(k) e mu includono l'energia a riposo.
+% f_+ e f_- sono occupazioni, non densita' di energia libera.
+% Riferimenti:
+% D. Tong, Statistical Physics, sezioni 3.6 e 3.6.2,
+% https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S3.html
+% F. J. Sevilla, O. Pina, Thermodynamics of the Relativistic Fermi gas
+% in D Dimensions, https://arxiv.org/abs/1407.7187
+
+\begin{frame}[t]{Fermi--Dirac (I): occupazioni e limite a $T=0$}
+\vspace*{3mm}
+\small\raggedright
+Gas libero nel bulk, con degenerazione interna $g$ e
+$\hbar=c=k_B=1$: $E(k)=\sqrt{k^2+m^2}$.
+Per un singolo stato quantistico, Pauli permette occupazioni
+$\nu_k=0,1$. Nell'ensemble gran canonico i due pesi sono,
+rispettivamente, $1$ ed $e^{-[E(k)-\mu]/T}$; quindi
+\[
+ f_+(k)\equiv\langle\nu_k\rangle
+ =\frac{0\cdot1+1\cdot e^{-[E(k)-\mu]/T}}
+ {1+e^{-[E(k)-\mu]/T}}
+ =\boxed{\frac1{e^{[E(k)-\mu]/T}+1}}.
+\]
+$f_+$ \`e un'occupazione media fra $0$ e $1$.
+A $T>0$ il bordo si smussa: gli stati con $E<\mu$ sono
+prevalentemente pieni, quelli con $E>\mu$ prevalentemente vuoti.
+Ponendo $\mu_0=\lim_{T\to0}\mu(T,n)$, si prende il limite:
+\[
+ f_+(k)\ \longrightarrow\
+ \begin{cases}
+  1,&E(k)<\mu_0,\\
+  0,&E(k)>\mu_0.
+ \end{cases}
+ \qquad
+ \text{Il bordo occupato ha }E(k_F)=E_F.
+\]
+\textbf{Perch\'e $\mu_0=E_F$?}
+Per un gas libero a densit\`a positiva, aggiungere un fermione
+significa collocarlo al bordo della sfera di Fermi.
+Derivando gli integrali freddi rispetto a $k_F$:
+\[
+ \mu_0=\frac{d\varepsilon}{dn}
+ =\frac{d\varepsilon/dk_F}{dn/dk_F}
+ =\frac{gk_F^2E_F/(2\pi^2)}{gk_F^2/(2\pi^2)}
+ =\boxed{E_F=\sqrt{k_F^2+m^2}}.
+\]
+La massa a riposo \`e inclusa: $\mu_0-m=E_F^{\rm kin}$.
+A $T>0$, $\mu(T,n)$ si ricava invece imponendo la densit\`a;
+in generale $\mu(T,n)\ne E_F(n)$.
+
+\smallskip
+{\scriptsize Rif.: D. Tong,
+\href{https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S3.html}
+{Statistical Physics, sezioni 3.6 e 3.6.2}.}
+\end{frame}
+
+\begin{frame}[t]{Fermi--Dirac (II): antiparticelle, densit\`a e pressione}
+\vspace*{3mm}
+\small\raggedright
+In equilibrio di creazione e annichilazione di coppie,
+$\mu$ \`e associato al numero netto conservato
+$N_{\rm netto}=N_+-N_-$; le antiparticelle hanno
+$\mu_{\rm anti}=-\mu$. Pertanto
+\[
+ f_+(k)=\frac1{e^{[E(k)-\mu]/T}+1},
+ \qquad
+ f_-(k)=\frac1{e^{[E(k)+\mu]/T}+1}.
+\]
+Entrambe hanno energia positiva $E(k)$.
+Il numero di stati per volume nell'intervallo $dk$ \`e
+$d\Gamma=gk^2dk/(2\pi^2)$, con $g$ degenerazione
+di ciascuna specie.
+Moltiplicando per occupazione e contributo del singolo stato:
+\[
+ \begin{aligned}
+ n&=\frac{g}{2\pi^2}\int_0^\infty
+ k^2[f_+(k)-f_-(k)]\,dk,\\[2pt]
+ \varepsilon&=\frac{g}{2\pi^2}\int_0^\infty
+ k^2E(k)[f_+(k)+f_-(k)]\,dk,\\[2pt]
+ P&=\frac{g}{6\pi^2}\int_0^\infty
+ \frac{k^4}{E(k)}[f_+(k)+f_-(k)]\,dk.
+ \end{aligned}
+\]
+\begin{itemize}
+ \item \textbf{Differenza in $n$:} una coppia aggiunge $+1-1=0$
+ al numero netto, ma porta energia; in $\varepsilon$ e $P$
+ i contributi si sommano.
+ \item \textbf{Pressione:} si usano ancora isotropia ($1/3$) e
+ $v=dE/dk=k/E$, poi si integrano gli angoli ($4\pi$).
+ \item \textbf{Procedura:} assegnati $T$ e $n$, il primo integrale
+ determina $\mu(T,n)$; gli altri forniscono $\varepsilon$ e $P$.
+\end{itemize}
+Per $\mu_0>m$ e $T\to0$, $f_-\to0$ e
+$f_+\to\Theta(k_F-k)$: gli integrali tornano da $0$ a $k_F$.
+Se le antiparticelle sono trascurabili, basta porre $f_-\simeq0$.
+
+\smallskip
+{\scriptsize Rif.: Sevilla e Pi\~na,
+\href{https://arxiv.org/abs/1407.7187}{arXiv:1407.7187}.}
+\end{frame}
