@@ -1,0 +1,110 @@
+% Due frame Beamer da includere nel progetto con \input{...}.
+% Nessun preambolo; nessuna macro personalizzata richiesta.
+% F e' l'energia libera totale, f=F/V la corrispondente densita'.
+% Qui il pedice int indica il contributo delle interazioni.
+% Riferimenti:
+% D. Tong, Statistical Physics, sezioni 1.3.4 e 2.5.1,
+% https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S2.html
+% O. Benhar, A. Lovato, L. Tonetto, Properties of Hot Nuclear Matter,
+% https://arxiv.org/abs/2306.01351
+
+\begin{frame}[t]{Caso classico: l'integrale configurazionale}
+\vspace*{3mm}
+\small\raggedright
+Consideriamo $N$ particelle classiche identiche, con
+$H=K(\{\mathbf p_i\})+U(\{\mathbf r_i\})$ e
+$K=\sum_i\mathbf p_i^2/(2m)$.
+Nell'ensemble canonico, $\beta=1/(k_BT)$:
+\[
+ Z_N(T,V)=\frac{1}{N!h^{3N}}
+ \int d^{3N}p\,d^{3N}r\,
+ e^{-\beta(K+U)}.
+\]
+Se $U$ dipende soltanto dalle posizioni, gli integrali sui momenti
+si separano e danno
+\[
+ Z_N=Z_{\rm id}Z_{\rm int},
+ \qquad
+ Z_{\rm id}=\frac{V^N}{N!\lambda_T^{3N}},
+ \qquad
+ \lambda_T=\frac{h}{\sqrt{2\pi mk_BT}},
+\]
+\[
+ \boxed{Z_{\rm int}
+ =\frac1{V^N}\int_V d^3r_1\cdots d^3r_N\,
+ e^{-\beta U(\mathbf r_1,\ldots,\mathbf r_N)}}.
+\]
+Questo \textbf{integrale configurazionale normalizzato} pesa ogni
+configurazione con la sua energia di interazione.
+Per $U=0$, $Z_{\rm int}=1$.
+Da $F=-k_BT\ln Z_N$ segue
+\[
+ F=F_{\rm id}-k_BT\ln Z_{\rm int},
+ \qquad
+ \boxed{f_{\rm int}=-\frac{k_BT}{V}\ln Z_{\rm int}}.
+\]
+Si ritrovano le correzioni termodinamiche della slide:
+\[
+ P_{\rm int}=k_BT
+ \left.\frac{\partial\ln Z_{\rm int}}{\partial V}\right|_{T,N},
+ \qquad
+ \mu_{\rm int}=-k_BT
+ \left.\frac{\partial\ln Z_{\rm int}}{\partial N}\right|_{T,V}.
+\]
+{\scriptsize Rif.: D. Tong,
+\href{https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S2.html}
+{Statistical Physics, sezione 2.5.1}.}
+\end{frame}
+
+\begin{frame}[t]{Caso quantistico: traccia e contributo delle interazioni}
+\vspace*{3mm}
+\small\raggedright
+\textbf{Significato di $\operatorname{Tr}_{N,\mathrm F}$.}
+$N$ indica un numero di particelle fissato; $\mathrm F$ seleziona
+gli stati fermionici antisimmetrici, che rispettano il principio di Pauli.
+La traccia \'e la somma degli elementi diagonali in una base
+ortonormale completa di questo spazio.
+Con $\hat H=\hat H_0+\hat H_{\rm int}$, scegliamo autostati
+$\hat H|a\rangle=E_a|a\rangle$:
+\[
+ \begin{aligned}
+ Z_N&=\operatorname{Tr}_{N,\mathrm F}e^{-\beta\hat H}
+ =\sum_a\langle a|e^{-\beta\hat H}|a\rangle
+ =\sum_a e^{-\beta E_a},\\
+ F&=-k_BT\ln Z_N.
+ \end{aligned}
+\]
+Gli $E_a$ sono energie dell'intero sistema di $N$ particelle.
+Gli operatori cinetico e di interazione in generale non commutano:
+il semplice integrale classico sulle posizioni non \'e sufficiente.
+Possiamo comunque \emph{definire}, agli stessi $T,V,N$,
+\[
+ Z_{\rm int}\equiv\frac{Z_N}{Z_{{\rm id},N}},
+ \qquad
+ \boxed{f_{\rm int}=-\frac{k_BT}{V}\ln Z_{\rm int}}.
+\]
+In generale $Z_{\rm int}\ne
+\operatorname{Tr}_{N,\mathrm F}e^{-\beta\hat H_{\rm int}}$:
+il rapporto misura l'effetto delle interazioni sul sistema completo.
+
+\smallskip
+\textbf{Esempio di campo medio.}
+Se il modello sposta tutti i livelli di
+$\Delta E=AN^2/(2V)$, con $A$ costante, allora
+\[
+ Z_N=Z_{{\rm id},N}e^{-\beta\Delta E}
+ \quad\Longrightarrow\quad
+ f_{\rm int}=\frac{\Delta E}{V}
+ =\boxed{\frac12An^2},\qquad n=\frac NV.
+\]
+\begin{itemize}
+ \item In un calcolo realistico si impiegano campi medi, espansioni
+ a molti corpi o metodi Monte Carlo quantistici per determinare $F$.
+ Da $f=F/V$ si ricavano poi $P,\mu_i,s,\varepsilon$.
+ \item A $T\to0$, $F\to E_0$:
+ $f_{\rm int}\to(E_0-E_{0,\rm id})/V$, che pu\'o restare finito.
+\end{itemize}
+{\scriptsize Rif.: Benhar, Lovato e Tonetto,
+\href{https://arxiv.org/abs/2306.01351}
+{Properties of Hot Nuclear Matter, arXiv:2306.01351}.}
+\end{frame}
