@@ -1,0 +1,47 @@
+% Un frame da inserire prima della derivazione del gas NR caldo.
+% Unita' naturali: hbar=c=k_B=1; mu include l'energia a riposo.
+% Riferimento per la convenzione del parametro di degenerazione:
+% https://awsteiner.org/code/o2scl/html/class/fermion_rel_tl.html
+
+\begin{frame}[t]{Parametro di degenerazione e temperatura di Fermi}
+\vspace*{3mm}
+\small\raggedright
+Per un gas libero NR, con $\hbar=c=k_B=1$ e $\mu$ comprensivo
+della massa a riposo, definiamo
+\[
+\boxed{\eta=\frac{\mu-m}{T}=\frac{\widetilde\mu}{T}},
+\qquad z=e^\eta,\qquad
+f_{\rm FD}(\epsilon)=\frac{1}{e^{\epsilon/T-\eta}+1}.
+\]
+\begin{itemize}
+\item \textbf{Classificazione:}
+$\eta\gg1$ indica forte degenerazione;
+$\eta=O(1)$ il regime intermedio;
+$\eta\ll-1$ il limite classico con occupazioni piccole.
+
+\item \textbf{Collegamento con la temperatura di Fermi.}
+Ponendo $t=T/T_F$ e $T_F=k_F^2/(2m)$, a densit\`a fissata:
+\[
+\eta=\frac1t-\frac{\pi^2}{12}t+O(t^3),
+\qquad t\ll1.
+\]
+Nel limite degenere, quindi, $\eta\simeq T_F/T\gg1$.
+
+\item \textbf{Limite classico.}
+Con $\lambda_T=\sqrt{2\pi/(mT)}$:
+\[
+e^\eta=z\simeq\frac{n\lambda_T^3}{g}\ll1.
+\]
+L'uguaglianza approssimata con $n\lambda_T^3/g$ vale nel
+limite classico; $z=e^\eta$ vale per definizione.
+
+\item \textbf{Perch\'e usare anche $t$?}
+$T_F$ si ricava direttamente da $n$ tramite
+$k_F=(6\pi^2n/g)^{1/3}$; $\eta$ richiede invece $\mu(T,n)$.
+$t$ organizza l'espansione di Sommerfeld,
+$\eta$ descrive direttamente le occupazioni.
+\end{itemize}
+Poich\'e $\mu/T=m/T+\eta$, nel regime NR il rapporto $\mu/T$
+pu\`o essere grande anche per un gas classico:
+il contributo a riposo va sottratto nel definire $\eta$.
+\end{frame}
