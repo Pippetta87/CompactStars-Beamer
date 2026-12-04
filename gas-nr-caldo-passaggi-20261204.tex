@@ -1,0 +1,183 @@
+% Sostituisce il frame "Gas non relativistico caldo: degenere o classico?".
+% Quattro frame Beamer senza preambolo, da includere con \input{...}.
+% Unita' naturali: hbar=c=k_B=1. mu include la massa a riposo.
+% Gas libero, isotropo, non relativistico; antiparticelle trascurabili.
+% Le espansioni a bassa T sono effettuate a densita' n fissata.
+% Riferimento: D. Tong, Statistical Physics, sezioni 3.6.1--3.6.4,
+% https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S3.html
+
+\begin{frame}[t]{Gas NR caldo (I): scale e relazione energia--pressione}
+\vspace*{3mm}
+\small\raggedright
+Gas libero isotropo, antiparticelle trascurabili;
+$\hbar=c=k_B=1$. Nel limite non relativistico,
+\[
+ E(k)\simeq m+\epsilon_k,\qquad
+ \epsilon_k=\frac{k^2}{2m},\qquad
+ \widetilde\mu\equiv\mu-m,\qquad
+ f_{\rm FD}(k)=\frac1{e^{(\epsilon_k-\widetilde\mu)/T}+1}.
+\]
+La parte cinetica, non la massa a riposo, controlla la degenerazione:
+\[
+ k_F=\left(\frac{6\pi^2n}{g}\right)^{1/3},
+ \qquad
+ \boxed{T_F=E_F^{\rm kin}=\frac{k_F^2}{2m}},
+ \qquad t=\frac{T}{T_F}.
+\]
+Assumiamo $k_F\ll m$ e $T\ll m$ per mantenere il regime NR.
+Con $d\Gamma=gk^2dk/(2\pi^2)$, definiamo
+$u\equiv\varepsilon-mn$ e usiamo $v=k/m$:
+\[
+ u=\int_0^\infty\frac{k^2}{2m}f_{\rm FD}\,d\Gamma,
+ \qquad
+ P=\frac13\int_0^\infty kv f_{\rm FD}\,d\Gamma
+ =\boxed{\frac23u}.
+\]
+Quindi $\varepsilon=mn+3P/2$ per qualsiasi occupazione isotropa
+del gas libero con dispersione quadratica.
+Per passare all'energia cinetica $\epsilon$:
+\[
+ d\Gamma=C\sqrt{\epsilon}\,d\epsilon,\qquad
+ C=\frac{g(2m)^{3/2}}{4\pi^2},
+ \qquad
+ \begin{cases}
+ n=C\int_0^\infty\sqrt{\epsilon}\,f_{\rm FD}(\epsilon)\,d\epsilon,\\[2pt]
+ u=C\int_0^\infty\epsilon^{3/2}f_{\rm FD}(\epsilon)\,d\epsilon.
+ \end{cases}
+\]
+I due regimi sono \textbf{degenere} ($T\ll T_F$) e
+\textbf{classico diluito} ($T_F\ll T\ll m$).
+\end{frame}
+
+\begin{frame}[t]{Gas NR caldo (II): da Sommerfeld a $\mu(T,n)$}
+\vspace*{3mm}
+\small\raggedright
+Per $T\ll T_F$, la distribuzione cambia soprattutto vicino al bordo.
+L'espansione di Sommerfeld, con $\widetilde\mu>0$, fornisce
+\[
+ \int_0^\infty\phi(\epsilon)f_{\rm FD}(\epsilon)\,d\epsilon
+ =\int_0^{\widetilde\mu}\phi(\epsilon)\,d\epsilon
+ +\frac{\pi^2}{6}T^2\phi'(\widetilde\mu)+O(T^4).
+\]
+Per il numero scegliamo $\phi(\epsilon)=\sqrt{\epsilon}$:
+\[
+ \frac{n}{C}
+ =\frac23\widetilde\mu^{3/2}
+ +\frac{\pi^2}{12}T^2\widetilde\mu^{-1/2}
+ +O(T^4).
+\]
+La densit\`a \`e fissata: a $T=0$,
+$n/C=\frac23T_F^{3/2}$. Poniamo
+$\widetilde\mu=T_F+\delta\mu$, con $\delta\mu=O(T^2)$:
+\[
+ \begin{aligned}
+ \widetilde\mu^{3/2}
+ &=T_F^{3/2}+\frac32T_F^{1/2}\delta\mu+O(T^4),\\
+ T^2\widetilde\mu^{-1/2}
+ &=T^2T_F^{-1/2}+O(T^4).
+ \end{aligned}
+\]
+Sottraendo il valore a $T=0$:
+\[
+ 0=T_F^{1/2}\delta\mu+\frac{\pi^2}{12}T^2T_F^{-1/2}
+ \quad\Longrightarrow\quad
+ \delta\mu=-\frac{\pi^2}{12}\frac{T^2}{T_F}+O(T^4).
+\]
+\[
+ \boxed{\mu(T,n)=m+T_F
+ \left[1-\frac{\pi^2}{12}t^2+O(t^4)\right]}.
+\]
+Il potenziale chimico si abbassa per mantenere lo stesso numero di
+particelle mentre l'occupazione al bordo si smussa.
+\end{frame}
+
+\begin{frame}[t]{Gas NR caldo (III): origine della correzione a $P$}
+\vspace*{3mm}
+\small\raggedright
+Per l'energia cinetica si usa
+$\phi(\epsilon)=\epsilon^{3/2}$, quindi
+$\phi'(\widetilde\mu)=\frac32\widetilde\mu^{1/2}$:
+\[
+ u=C\left[
+ \frac25\widetilde\mu^{5/2}
+ +\frac{\pi^2}{4}T^2\widetilde\mu^{1/2}
+ \right]+O(T^4).
+\]
+A densit\`a fissata,
+$\widetilde\mu=T_F+\delta\mu$ e
+$\delta\mu=-\pi^2T^2/(12T_F)+O(T^4)$.
+Espandendo anche il primo termine,
+\[
+ u=u_0+
+ CT_F^{3/2}\delta\mu+
+ \frac{\pi^2}{4}CT^2T_F^{1/2}+O(T^4),
+ \qquad
+ u_0=\frac25CT_F^{5/2}.
+\]
+La correzione dovuta a $\delta\mu$ va inclusa:
+\[
+ \begin{aligned}
+ u-u_0
+ &=CT^2T_F^{1/2}
+ \left(-\frac{\pi^2}{12}+\frac{\pi^2}{4}\right)+O(T^4)\\
+ &=\frac{\pi^2}{6}CT^2T_F^{1/2}+O(T^4).
+ \end{aligned}
+\]
+Dividendo per $u_0=\frac25CT_F^{5/2}=\frac35nT_F$ e usando
+$P=\frac23u$:
+\[
+ \boxed{\frac{P}{P_0}=\frac{u}{u_0}
+ =1+\frac{5\pi^2}{12}t^2+O(t^4)},
+ \qquad
+ \boxed{P_0=\frac25nT_F}.
+\]
+Una temperatura non nulla aggiunge pressione termica; per $T\ll T_F$
+il contributo dominante rimane la pressione di degenerazione $P_0$.
+\end{frame}
+
+\begin{frame}[t]{Gas NR caldo (IV): il limite classico diluito}
+\vspace*{3mm}
+\small\raggedright
+Definiamo la fugacit\`a cinetica e la lunghezza d'onda termica:
+\[
+ z=e^{\widetilde\mu/T},\qquad
+ \lambda_T=\sqrt{\frac{2\pi}{mT}}.
+\]
+Se $z\ll1$, tutte le occupazioni sono piccole e Fermi--Dirac diventa
+Maxwell--Boltzmann:
+\[
+ f_{\rm FD}(\epsilon)=
+ \frac{z e^{-\epsilon/T}}{1+z e^{-\epsilon/T}}
+ \simeq z e^{-\epsilon/T}.
+\]
+Gli integrali diventano gaussiani, o integrali Gamma:
+\[
+ \begin{aligned}
+ n&=Cz\int_0^\infty\epsilon^{1/2}e^{-\epsilon/T}\,d\epsilon
+ =Cz\frac{\sqrt\pi}{2}T^{3/2}
+ =\frac{g z}{\lambda_T^3},\\
+ u&=Cz\int_0^\infty\epsilon^{3/2}e^{-\epsilon/T}\,d\epsilon
+ =Cz\frac{3\sqrt\pi}{4}T^{5/2}
+ =\frac32nT.
+ \end{aligned}
+\]
+Usando $P=2u/3$ e $\mu=m+T\ln z$, al primo ordine classico:
+\[
+ \boxed{P=nT,\qquad\varepsilon=mn+\frac32nT},
+ \qquad
+ \boxed{\mu=m+T\ln\!\left(\frac{n\lambda_T^3}{g}\right)}.
+\]
+Il criterio classico coincide con il confronto con $T_F$:
+\[
+ z\simeq\frac{n\lambda_T^3}{g}
+ =\frac{4}{3\sqrt\pi}\left(\frac{T_F}{T}\right)^{3/2}\ll1
+ \quad\Longleftrightarrow\quad T\gg T_F.
+\]
+Per mantenere il gas NR occorre anche $T\ll m$.
+Il solo confronto $T\ll\mu$ \`e insufficiente, perch\'e $\mu$ contiene $m$.
+
+\smallskip
+{\scriptsize Rif.: D. Tong,
+\href{https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S3.html}
+{Statistical Physics, sezioni 3.6.1--3.6.4}.}
+\end{frame}
