@@ -1,0 +1,179 @@
+% Sostituisce il solo frame introduttivo
+% ``Perche i neutroni possono essere superfluidi?'' con quattro frame.
+% Inserire prima di ``Canali di pairing nel sistema nn''.
+% Frammento senza preambolo, compatibile con il main Beamer a 8 pt.
+% Convenzione: U(alpha)=exp(i alpha N_B), |Psi_alpha>=U(alpha)|Psi>.
+% Di conseguenza Phi_alpha=exp(2 i alpha) Phi.
+
+\begin{frame}[t]{Perch\'e i neutroni possono essere superfluidi?}
+\vspace*{3mm}
+\small\raggedright
+I neutroni sono fermioni neutri di spin $1/2$. L'attrazione proviene
+dall'\textbf{interazione nucleare forte residua}. Un suo contributo
+a lungo raggio \`e lo scambio di un pione: per $r>0$, fuori dal termine
+di contatto, la parte centrale ha la struttura
+\[
+V_{\pi,C}(r)=A_\pi
+(\boldsymbol\tau_1\!\cdot\!\boldsymbol\tau_2)
+(\boldsymbol\sigma_1\!\cdot\!\boldsymbol\sigma_2)Y_\pi(r),
+\qquad A_\pi>0.
+\]
+Qui $Y_\pi(r)=e^{-r/\ell_\pi}/(r/\ell_\pi)>0$,
+$\ell_\pi=\hbar/(m_\pi c)$; $\boldsymbol\sigma_i$ e
+$\boldsymbol\tau_i$ sono matrici di Pauli di spin e isospin.
+Per $nn$ si ha $I=1$; nel canale ${}^1S_0$ si ha $S=L=J=0$:
+\begin{align*}
+\langle\boldsymbol\tau_1\!\cdot\!\boldsymbol\tau_2\rangle
+&=2I(I+1)-3=+1,\\
+\langle\boldsymbol\sigma_1\!\cdot\!\boldsymbol\sigma_2\rangle
+&=2S(S+1)-3=-3.
+\end{align*}
+Il termine tensoriale si annulla per $S=0$, mentre
+\[
+\boxed{V_{\pi,C}^{({}^1S_0)}(r)=-3A_\pi Y_\pi(r)<0.}
+\]
+\textbf{Questo mostra un contributo attrattivo}, non l'interazione
+completa: a corto raggio contano altri termini. Lo scattering $nn$
+ha $a_{nn}\simeq-18.9\,\mathrm{fm}$, ma nel vuoto il dineutrone
+non \`e legato.
+
+\smallskip
+Nel mare di Fermi un'attrazione nel canale di Cooper pu\`o rendere
+instabile lo stato normale: sotto $T_c$ emerge un condensato coerente,
+senza richiedere molecole $nn$ gi\`a legate nel vuoto.
+
+\par\smallskip
+{\scriptsize Riferimenti: PHYS560, \emph{One Pion Exchange Potential}, eq. (21);
+Front. Phys. 9, 660622 (2021); A. J. Leggett, Lecture 5, sez. 2.}
+\end{frame}
+
+\begin{frame}[t]{Ampiezza di coppia: il conto esplicito della fase}
+\vspace*{3mm}
+\small\raggedright
+Consideriamo soltanto i due stati $(\mathbf k,\uparrow)$ e
+$(-\mathbf k,\downarrow)$. Definiamo
+\[
+\hat b_{\mathbf k}=\hat a_{-\mathbf k\downarrow}
+\hat a_{\mathbf k\uparrow},\qquad
+|2\rangle_{\mathbf k}=\hat a_{\mathbf k\uparrow}^{\dagger}
+\hat a_{-\mathbf k\downarrow}^{\dagger}|0\rangle_{\mathbf k}.
+\]
+Qui $|0\rangle_{\mathbf k}$ indica i due stati vuoti, non l'intero
+sistema privo di neutroni. Il fattore BCS relativo a questi stati \`e
+\[
+|\psi_{\mathbf k}\rangle=u_k|0\rangle_{\mathbf k}
++v_k|2\rangle_{\mathbf k},\qquad |u_k|^2+|v_k|^2=1.
+\]
+Poich\'e $\hat b_{\mathbf k}|0\rangle_{\mathbf k}=0$ e
+$\hat b_{\mathbf k}|2\rangle_{\mathbf k}=|0\rangle_{\mathbf k}$,
+\begin{align*}
+\Phi_{\mathbf k}
+&=\langle\psi_{\mathbf k}|\hat b_{\mathbf k}|\psi_{\mathbf k}\rangle\\
+&=(u_k^*\langle0|+v_k^*\langle2|)v_k|0\rangle
+=\boxed{u_k^*v_k}.
+\end{align*}
+Scrivendo $u_k=|u_k|e^{i\alpha_k}$ e $v_k=|v_k|e^{i\beta_k}$,
+\[
+\boxed{\Phi_{\mathbf k}=|u_k||v_k|e^{i\theta_k}},\qquad
+\boxed{\theta_k=\beta_k-\alpha_k\pmod{2\pi}}.
+\]
+\textbf{La fase misura la coerenza relativa fra occupazione vuota e doppia.}
+Una fase comune moltiplicata all'intero $|\psi_{\mathbf k}\rangle$
+si cancella in $u_k^*v_k$. La media di annichilazione non conta lacune:
+$\langle\hat b_{\mathbf k}^{\dagger}\rangle=\Phi_{\mathbf k}^*$
+descrive lo stesso ordine di coppia.
+
+\par\smallskip
+{\scriptsize Riferimento: A. J. Leggett, PHYS598, Lecture 5, sez. 4--5.}
+\end{frame}
+
+\begin{frame}[t]{Fase BCS e simmetria barionica: perch\'e compare il fattore 2?}
+\vspace*{3mm}
+\small\raggedright
+Nel modello di soli neutroni, il numero barionico coincide con il numero
+di neutroni. Fissiamo la convenzione
+\[
+\hat N_B=\sum_{\mathbf k\sigma}\hat a_{\mathbf k\sigma}^{\dagger}
+\hat a_{\mathbf k\sigma},\qquad
+\hat U(\alpha)=e^{i\alpha\hat N_B},\qquad
+|\Psi_\alpha\rangle=\hat U(\alpha)|\Psi\rangle.
+\]
+Dal commutatore $[\hat N_B,\hat a_{\mathbf k\sigma}]
+=-\hat a_{\mathbf k\sigma}$ segue
+\[
+\hat U^{\dagger}(\alpha)\hat a_{\mathbf k\sigma}\hat U(\alpha)
+=e^{i\alpha}\hat a_{\mathbf k\sigma}.
+\]
+Nella media di coppia compaiono \textbf{due} operatori:
+\begin{align*}
+\Phi_{\mathbf k,\alpha}
+&=\langle\Psi|\hat U^{\dagger}\hat a_{-\mathbf k\downarrow}
+\hat a_{\mathbf k\uparrow}\hat U|\Psi\rangle\\
+&=e^{i\alpha}e^{i\alpha}\Phi_{\mathbf k}
+=\boxed{e^{2i\alpha}\Phi_{\mathbf k}}.
+\end{align*}
+Quindi, se $\Phi_{\mathbf k}=|\Phi_{\mathbf k}|e^{i\theta_k}$,
+\[
+\boxed{\theta_k\longmapsto\theta_k+2\alpha\pmod{2\pi}}.
+\]
+Il fattore $2$ esprime il numero barionico della coppia $nn$.
+Se $[\hat H,\hat N_B]=0$, gli stati con fasi globali diverse hanno
+la stessa energia: un condensato macroscopico a fase definita realizza
+la \textbf{rottura spontanea di $U(1)_B$}.
+
+\par\smallskip
+{\footnotesize A numero esattamente fissato, $\langle\hat a\hat a\rangle=0$;
+il pairing resta descrivibile con correlazioni che conservano il numero.
+La fase definita \`e la descrizione BCS di campo medio.}
+\par\smallskip
+{\scriptsize Riferimenti: P. Coleman, \emph{Superconductivity and BCS theory},
+sez. 14.4; A. J. Leggett, Lecture 5, sez. 4.}
+\end{frame}
+
+\begin{frame}[t]{Che cosa rappresenta fisicamente la fase del condensato?}
+\vspace*{3mm}
+\small\raggedright
+Nel semplice condensato ${}^1S_0$, le ampiezze di coppia hanno una
+fase collettiva. Indicando con $\mathbf R$ la posizione del centro
+di massa della coppia, possiamo scrivere
+\[
+\Phi_{\mathbf k}(\mathbf R)
+=F_{\mathbf k}(\mathbf R)e^{i\theta(\mathbf R)},
+\qquad F_{\mathbf k}\ \text{reale}.
+\]
+La dipendenza da $\mathbf k$ descrive la struttura interna della coppia;
+$\theta(\mathbf R)$ descrive la \textbf{coerenza macroscopica} del condensato.
+Anche il gap $\Delta$, introdotto nei frame successivi, trasforma
+con la stessa fase globale.
+
+\begin{itemize}
+\item Una fase globale uniforme \`e arbitraria: acquistano significato
+fisico le differenze di fase e le variazioni spaziali.
+\item Nel limite non relativistico, per una componente senza entrainment,
+il gradiente di fase determina il moto del condensato:
+\[
+\mathbf p_{\rm pair}=\hbar\boldsymbol\nabla\theta,
+\qquad
+\boxed{\mathbf v_s=\frac{\hbar}{2m_n}\boldsymbol\nabla\theta}.
+\]
+Il denominatore $2m_n$ \`e la massa della coppia.
+Per esempio, $\theta(\mathbf R)=\mathbf q\cdot\mathbf R$ descrive
+un flusso uniforme con $\mathbf v_s=\hbar\mathbf q/(2m_n)$.
+\item La fase \`e quella dell'ampiezza quantistica, non un angolo
+di rotazione spaziale dei due neutroni. Il trasporto coerente
+\`e superfluido; la coppia $nn$ \`e elettricamente neutra e il suo
+condensato non produce l'effetto Meissner elettromagnetico.
+Il pairing protonico carico \`e un caso distinto.
+\end{itemize}
+
+\par\smallskip
+{\scriptsize Riferimento: D. N. Kobyakov e C. J. Pethick,
+Astrophys. J. 836, 203 (2017), sez. 2.}
+\end{frame}
+
+% Fonti per i contenuti e le convenzioni:
+% https://archive.int.washington.edu/users/mjs5/Class_560/lec560_3/node2.html
+% https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2021.660622/full
+% https://courses.physics.illinois.edu/phys598sc1/fa2015/Lectures/Lecture5.pdf
+% https://www.physics.rutgers.edu/~coleman/621/lectures/L19_SC.pdf
+% https://arxiv.org/abs/1504.00570
