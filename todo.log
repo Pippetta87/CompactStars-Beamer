@@ -76,3 +76,281 @@ fissando un valore di riferimento per la normalizzazione.
 La funzione $n_B(r)$ serve poi per calcolare
 $M_B=m_b\int n_B\,dV_{\rm prop}$.
 Stella a densitá di energia costante: aggiungere frame dopo
+
+Aggiungere al limite buchadal:
+Definendo il raggio di Schwarzschild associato alla massa gravitazionale totale M,
+R_s\equiv\frac{2GM}{c^2},
+il limite di Buchdahl diventa
+\frac{2GM}{R_*c^2}<\frac89
+\quad\Longleftrightarrow\quad
+\boxed{R_*>\frac98R_s=1.125\,R_s}.
+
+Quindi il valore limite del raggio stellare è il 112.5\% di R_s. Qui R_* è il raggio areale, definito dall’area della superficie 4\pi R_*^2.
+Caso canonico nel bulk: verifica - chiarire dp/dn
+Nel frame consideriamo una sola specie a T=0:
+P(n)=n\frac{d\varepsilon}{dn}-\varepsilon(n),
+\qquad
+\mu(n)=\frac{d\varepsilon}{dn}.
+
+Derivando rispetto a n, applichiamo la regola del prodotto:
+\begin{aligned}
+\frac{dP}{dn}
+&=\frac{d}{dn}\left(n\frac{d\varepsilon}{dn}\right)
+-\frac{d\varepsilon}{dn}\\
+&=\underbrace{\frac{d\varepsilon}{dn}}_{\text{derivata di }n}
++n\frac{d^2\varepsilon}{dn^2}
+-\frac{d\varepsilon}{dn}\\
+&=\boxed{n\frac{d^2\varepsilon}{dn^2}
+=n\frac{d\mu}{dn}}.
+\end{aligned}
+
+Puoi anche partire da P=n\mu-\varepsilon, usando d\varepsilon=\mu\,dn:
+dP=\mu\,dn+n\,d\mu-d\varepsilon
+=\mu\,dn+n\,d\mu-\mu\,dn
+=\boxed{n\,d\mu}.
+
+Il risultato vale anche con interazioni, purché \varepsilon(n) sia differenziabile e termodinamicamente coerente.
+Primo principio e variabili naturali: aggiungere a aura inseme a  Ensemble canonico: trasformazione di Legendre e  Ensemble gran canonico: pressione come potenziale.
+Aura:  Limite termodinamico: identita fondamentali +  Energia per particella e pressione
+aggiungere frame dopo " Limite termodinamico: identita fondamentali" sulla fine di pdv
+Aura:  Ricostruire l’EOS: da P(n) a P(ε) - EOS richiesta dalla TOV
+ A temperatura finita: partire dall’energia libera: aggiungere come spiegazione formule:
+\item \textbf{Definizione della pressione tramite $F$.}
+Dal differenziale
+$dF=-S\,dT-P\,dV+\mu\,dN$, variando il volume a $T,N$ fissi,
+si ottiene $dF=-P\,dV$, quindi
+\[
+\boxed{P=-\left(\frac{\partial F}{\partial V}\right)_{T,N}}.
+\]
+
+\item \textbf{Passaggio alla densit\`a di energia libera.}
+Nel bulk omogeneo, $F=Vf(T,n)$ con $n=N/V$.
+A $N$ fisso, $(\partial n/\partial V)_N=-n/V$.
+Applicando prodotto e regola della catena:
+$begin:math:display$
+\\begin\{aligned\}
+\\left\(\\frac\{\\partial F\}\{\\partial V\}\\right\)\_\{T\,N\}
+\&\=f\+V\\left\(\\frac\{\\partial f\}\{\\partial n\}\\right\)\_T
+\\left\(\-\\frac nV\\right\)\\\\
+\&\=f\-n\\left\(\\frac\{\\partial f\}\{\\partial n\}\\right\)\_T\.
+\\end\{aligned\}
+$end:math:display$
+Pertanto
+$\boxed{P=n(\partial f/\partial n)_T-f}$.
+
+\item \textbf{Passaggio all'energia libera per particella.}
+Definiamo $a=F/N=f/n$, dunque $f=na$.
+A temperatura fissata:
+$begin:math:display$
+\\left\(\\frac\{\\partial f\}\{\\partial n\}\\right\)\_T
+\=a\+n\\left\(\\frac\{\\partial a\}\{\\partial n\}\\right\)\_T\.
+$end:math:display$
+Sostituendo nella pressione:
+$begin:math:display$
+P\=n\\left\[a\+n\\left\(\\frac\{\\partial a\}\{\\partial n\}\\right\)\_T\\right\]\-na
+\=\\boxed\{n\^2\\left\(\\frac\{\\partial a\}\{\\partial n\}\\right\)\_T\}\.
+$end:math:display$
+
+ Energia per particella: quale variabile si mantiene fissa? - spoegazion frame - 
+ \item \textbf{Energia ed energia libera per particella.}
+Definiamo $e=E/N=\varepsilon/n$, $\sigma=S/N=s/n$
+e $a=F/N=e-T\sigma$.
+I differenziali sono
+\[
+de=T\,d\sigma+\frac{P}{n^2}\,dn,
+\qquad
+da=-\sigma\,dT+\frac{P}{n^2}\,dn.
+\]
+Per ricavare la pressione derivando rispetto a $n$,
+occorre specificare quale variabile termica resta costante.
+
+\item \textbf{Quale variabile mantenere fissa?}
+Derivando l'energia $e$ si mantiene fissa $\sigma$;
+derivando l'energia libera $a$ si mantiene fissa $T$:
+\[
+\boxed{P=n^2\left(\frac{\partial e}{\partial n}\right)_\sigma},
+\qquad
+\boxed{P=n^2\left(\frac{\partial a}{\partial n}\right)_T}.
+\]
+A $N$ fissato, $\sigma$ costante significa entropia totale
+costante: una compressione adiabatica reversibile,
+durante la quale $T$ pu\`o cambiare.
+A $T$ costante la compressione \`e invece isoterma
+e l'entropia pu\`o cambiare tramite scambio di calore.
+
+\item \textbf{Esempio: gas ideale classico monoatomico.}
+Nel regime non relativistico, includendo l'energia di riposo,
+$e=mc^2+\frac32 k_BT$. Quindi
+$begin:math:display$
+\\left\(\\frac\{\\partial e\}\{\\partial n\}\\right\)\_T\=0\,
+\\qquad P\=nk\_BT\\neq0\.
+$end:math:display$
+La derivata dell'energia a temperatura fissata non restituisce
+la pressione: nella formula con $e$ serve $\sigma$ fissata;
+a temperatura fissata si deve usare invece $a$.
+
+ Potenziali chimici delle cariche conservate - ipotesi della conservazione numeri quantici indipendenti:
+\item \textbf{Descrizione termodinamica e cariche conservate.}
+Assumiamo equilibrio termodinamico locale, con
+$F=F(T,V,\{N_i\})$ e
+\[
+\mu_i=\left(\frac{\partial F}{\partial N_i}\right)_{T,V,N_{j\ne i}}.
+\]
+Le cariche additive
+\[
+B=\sum_i B_iN_i,\qquad
+Q=\sum_i Q_iN_i,\qquad
+L=\sum_i L_iN_i
+\]
+devono costituire l'insieme completo dei vincoli indipendenti
+sulla composizione, sulla scala temporale considerata.
+$Q_i$ indica la carica elettrica in unit\`a di $e$.
+
+\item \textbf{Equilibrio chimico della composizione.}
+Le reazioni attive possono cambiare i singoli $N_i$,
+conservando $B,Q,L$, e devono aver raggiunto l'equilibrio chimico:
+$begin:math:display$
+\\sum\_i \\nu\_i\\mu\_i\=0
+$end:math:display$
+per ogni reazione, con $\nu_i$ coefficienti stechiometrici con segno.
+La sola conservazione di $B,Q,L$ non basta:
+eventuali composizioni congelate introducono ulteriori vincoli.
+
+\item \textbf{Derivazione mediante moltiplicatori di Lagrange.}
+Minimizziamo $F$ a $T,V,B,Q,L$ fissati.
+Introducendo i moltiplicatori $\mu_B,\mu_Q,\mu_L$:
+$begin:math:display$
+\\frac\{\\partial\}\{\\partial N\_i\}
+\\left\(F\-\\mu\_BB\-\\mu\_QQ\-\\mu\_LL\\right\)\=0\.
+$end:math:display$
+Poich\'e $\partial B/\partial N_i=B_i$, e analogamente per $Q,L$:
+$begin:math:display$
+\\mu\_i\-B\_i\\mu\_B\-Q\_i\\mu\_Q\-L\_i\\mu\_L\=0\,
+$end:math:display$
+da cui
+$begin:math:display$
+\\boxed\{\\mu\_i\=B\_i\\mu\_B\+Q\_i\\mu\_Q\+L\_i\\mu\_L\}\.
+$end:math:display$
+La derivazione vale anche a temperatura finita e con interazioni.
+
+\item \textbf{La scelta dei vincoli dipende dal modello.}
+Se $L_e,L_\mu$ sono conservati separatamente, servono distinti
+potenziali leptonici; se la stranezza \`e conservata,
+si aggiunge $S_i\mu_S$.
+Nel modello $n,p,e^-,\nu_e$, invece, $L=L_e$ e
+$\mu_{\nu_e}=\mu_L$.
+Con neutrini intrappolati, il contenuto leptonico vincolato
+determina $\mu_L$.
+Nella consueta approssimazione di stella fredda trasparente
+ai neutrini in equilibrio beta si pone
+$\mu_{\nu_e}=\mu_L=0$, mentre
+$\mu_e=-\mu_Q$ pu\`o restare diverso da zero.
+
+ricordare formula potenziale chimico: \mu=\frac{d\varepsilon}{dn}
+=\frac{d\varepsilon/dk_F}{dn/dk_F}
+=\sqrt{k_F^2+m^2}.
+
+% Fine del frame "Neutralita elettrica e composizione"
+\end{frame}
+\input{potenziale-chimico-energia-fermi}
+\begin{frame}[t]{Esempio di vincoli: npe in equilibrio}
+
+Derivazione: P dalla energia per barione - regola mnemonica 
+Per ricordare
+\boxed{P=n_B^2\frac{de}{dn_B}},\qquad e=\frac{\varepsilon}{n_B},
+parti da «pressione = meno derivata dell’energia per barione rispetto al volume per barione»:
+P=-\frac{de}{dv_B},
+\qquad v_B=\frac{V}{N_B}=\frac1{n_B}.
+Poiché
+\frac{dv_B}{dn_B}=-\frac1{n_B^2},
+segue
+P=-\frac{de/dn_B}{dv_B/dn_B}
+=n_B^2\frac{de}{dn_B}.
+
+Il meno si cancella; il quadrato viene dall’inverso della densità. Qui stiamo considerando T=0.
+
+Aggiungere "interazioni-coulombiane-nucleari-20261204" nella ss "-Interazioni: energia libera e consistenza"
+Aggiungere "partizione-interazioni-classico-quantistico-20261204.tex": approfondimento fisica statistica interazione
+
+Gas libero a temperatura finita: Fermi–Dirac: sostituire con "\input{fermi-dirac-due-frame-20261204}"
+
+Gas non relativistico caldo: degenere o classico? - sostituire con:
+\input{gas-nr-caldo-passaggi-20261204}
+\input{parametro-degenerazione-20261204}
+
+La derivata é presa lungo lo barotropa scelta - aggiungere:
+\item \textbf{Derivata lungo la barotropa.}
+La barotropa \'e una curva $P=P(\varepsilon)$, qui parametrizzata
+dalla densit\'a $n$. Si varia $n$ mantenendo fissi $K,\Gamma,e_0$:
+$P$ ed $\varepsilon$ cambiano insieme secondo la stessa EOS.
+Per questo $dP/d\varepsilon=(dP/dn)/(d\varepsilon/dn)$.
+
+\item \textbf{La composizione definisce la curva.}
+In equilibrio beta, le frazioni delle specie cambiano con $n$,
+per esempio $x_p=x_{p,\beta}(n)$; a composizione congelata,
+invece, restano fissate. Le due curve possono attraversare
+lo stesso stato iniziale ma avere pendenze diverse.
+
+\item \textbf{Interpretazione come velocit\'a del suono.}
+In unit\'a $c=1$, $c_s^2=dP/d\varepsilon$ va calcolata lungo
+la curva seguita dalla perturbazione: composizione congelata
+se le reazioni sono lente rispetto all'oscillazione,
+composizione in equilibrio se sono abbastanza rapide.
+Una stella inizialmente in equilibrio beta non resta
+necessariamente in equilibrio beta durante un'oscillazione,
+anche a $T=0$.
+
+Raccordo parametrico o transizione del primo ordine? - Integrare: 
+ \begin{itemize}
+\item \textbf{Il raccordo costruito finora \'e parametrico.}
+I segmenti si incontrano alla stessa densit\'a $n_*$, con
+$P$, $\varepsilon$ e $\mu$ continui. Cambiando $\Gamma$ possono
+saltare $dP/dn$ e $c_s^2$: questo, da solo, non dimostra
+una transizione di fase.
+
+\item \textbf{Primo ordine nella costruzione di Maxwell.}
+Alla stessa pressione $P_*$ e allo stesso potenziale chimico
+$\mu_*$ coesistono due stati con densit\'a diverse
+$n_1\ne n_2$ e quindi energie diverse.
+Il salto di densit\'a deve essere previsto esplicitamente
+nell'EOS.
+
+\item \textbf{Distinzione nel grafico $P(\varepsilon)$.}
+Il raccordo continuo pu\`o presentare uno spigolo;
+la coesistenza di Maxwell corrisponde invece a un tratto
+orizzontale fra $\varepsilon_1$ ed $\varepsilon_2$.
+
+\item \textbf{Identificazione fisica.}
+Una parametrizzazione politropica non identifica da sola
+le fasi della materia. Per stabilire una transizione fisica
+occorre confrontare la stabilit\'a termodinamica delle fasi
+concorrenti, rispettando i vincoli di equilibrio.
+\end{itemize}
+
+EOS fredda piu contributo termico: il modello ibrido - Aggiunta a itemize:
+\item \textbf{Motivazione pratica.}
+Disponiamo spesso di una EOS fredda, ma vogliamo descrivere
+anche materia riscaldata. A stessi $n,Y$, la pressione dipende
+anche dall'energia termica: la sola relazione
+$P_{\rm cold}(n,Y)$ non descrive questa libert\'a aggiuntiva.
+
+\item \textbf{Che cosa conserviamo della EOS fredda?}
+La parte fredda comprende gi\'a energia e pressione di
+degenerazione e interazioni a $T=0$. Il contributo termico
+descrive la variazione rispetto a questo riferimento,
+confrontando stati alla stessa densit\'a e composizione.
+
+\item \textbf{Esempio: riscaldamento negli urti.}
+Durante una fusione di stelle di neutroni, gli urti producono
+energia termica. Il modello la traduce in pressione aggiuntiva:
+con $\Gamma_{\rm th}=5/3$, ogni incremento
+$\Delta\varepsilon_{\rm th}$ a $n,Y$ fissati produce
+$\Delta P_{\rm th}=\frac23\Delta\varepsilon_{\rm th}$.
+Questa pressione contribuisce al sostegno del residuo caldo.
+
+\item \textbf{Dove entra l'approssimazione?}
+La separazione fra parte fredda e termica \'e una definizione;
+la scelta di $\Gamma_{\rm th}$ \'e invece un'ipotesi fisica.
+Essa permette di ottenere $P$ conoscendo $n,Y,\varepsilon$,
+ma non determina da sola la temperatura: serve anche una
+relazione fra $\varepsilon_{\rm th}$ e $T$.
