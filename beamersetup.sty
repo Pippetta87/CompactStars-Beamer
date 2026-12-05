@@ -526,6 +526,14 @@
 \frameinlbffalse
 \frame{\subsectionpage}}
 
+%modifichiamo 1 vs I
+\DeclareSymbolFont{bsuno}{OT1}{cmss}{m}{n}
+\SetSymbolFont{bsuno}{bold}{OT1}{cmss}{bx}{n}
+
+\AtBeginDocument{%
+  \DeclareMathSymbol{1}{\mathord}{bsuno}{"31}%
+}
+
 \makeatletter
 \setbeamertemplate{navigation symbols}{}
 \setbeamertemplate{headline}
