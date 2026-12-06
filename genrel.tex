@@ -2476,7 +2476,7 @@ Se $w^\mu=u^\mu$ (comovente), $u\cdot w=1$ e $\varepsilon_{(u)}=\varepsilon$.
 La densit\'a di energia e la pressione termodinamiche sono scalari \emph{propri} del fluido; in un altro riferimento la combinazione degli elementi del tensore rappresenta energia, impulsi e flussi misurati.
 \end{frame}
 
-\begin{frame}[t]{Densit\`a di energia misurata dall'osservatore}
+\begin{frame}[t]{Densit\'a di energia misurata dall'osservatore}
 \small\raggedright
 $u^\mu$: fluido; $w^\mu$: osservatore; $\varepsilon,P$: grandezze proprie del fluido.
 $\sigma=+1$ per $(+---)$, $\sigma=-1$ per $(-+++)$;
@@ -2490,12 +2490,12 @@ Nel laboratorio ortonormale locale di $w$:
 dE_{(w)}=T^{\hat0\hat0}\,dV_{(w)},\qquad
 \varepsilon_{(w)}\equiv\frac{dE_{(w)}}{dV_{(w)}}=T^{\hat0\hat0}.
 \]
-In questa base l'osservatore \`e a riposo:
+In questa base l'osservatore \'e a riposo:
 \[
 w^{\hat\mu}=(c,0,0,0),\qquad
 w_{\hat\mu}=(\sigma c,0,0,0).
 \]
-Il fluido pu\`o invece essere in moto.
+Il fluido pu\'o invece essere in moto.
 \textbf{2. Riscrittura valida in ogni base.}
 Contraendo entrambi gli indici di $T$,
 \[
@@ -2533,7 +2533,7 @@ Moltiplichiamo \textbf{entrambi i membri} per $w_\mu w_\nu/c^2$:
 \]
 Il primo termine contiene due prodotti scalari uguali; nel secondo,
 $-\sigma P\,\sigma c^2/c^2=-P$.
-Il fattore di Lorentz relativo \`e
+Il fattore di Lorentz relativo \'e
 \[
 \gamma_{\rm rel}\equiv\frac{\sigma\,u\cdot w}{c^2}.
 \]
@@ -2667,31 +2667,31 @@ ds^2=e^{2\nu(r)}dt^2-e^{2\lambda(r)}dr^2-r^2d\Omega^2.
 \]
 Definiamo la funzione di massa gravitazionale $m(r)$ mediante
 \[
-\boxed{e^{-2\lambda(r)}=1-\frac{2Gm(r)}{r}}
+e^{-2\lambda(r)}=1-\frac{2Gm(r)}{r}
 \quad(c=1).
 \]
+cos\'i $m'(r)=4\pi r^2\epsilon(r)$.
 La condizione di regolarit\'a al centro \'e $m(0)=0$; all'esterno, $m(r)=M$.
-\medskip
 Il limite $r=R_*$ della materia \'e definito da $P(R_*)=0$ (trascurando atmosfera). Il raggio $R_*$ \'e areale: la superficie ha area $4\pi R_*^2$.
 
 \end{frame}
 
 \begin{frame}[t]{TOV (I): equazione per la massa}\small\raggedright
-
-    La componente temporale delle equazioni di Einstein $G\indices{_{tt}}=8\pi GT\indices{_{tt}}$ e dato che $G\indices{^{\mu}_{\nu}}=g\indices{^{\mu\alpha}}G\indices{_{\alpha t}}$ per $\mu=\nu=t$ $G\indices{^t_t}=g\indices{^{t\alpha}}G\indices{_{\alpha t}}=g\indices{^{tt}}G\indices{_{tt}}$, con $g\indices{_{tt}}=\exp{2\nu}$, $g\indices{^{tt}}=\frac{1}{g\indices{_{tt}}}=\exp{-2\nu}$. L'equazione di Einstein diventa $G\indices{^t_t}=8\pi G T\indices{^t_t}=8\pi G\epsilon$ ($T\indices{^t_t}=\epsilon$, $T\indices{_{tt}}=\epsilon\exp{2\nu}$).
+    La componente temporale delle equazioni di Einstein $G\indices{_{tt}}=8\pi GT\indices{_{tt}}$ e dato che $G\indices{^{\mu}_{\nu}}=g\indices{^{\mu\alpha}}G\indices{_{\alpha t}}$ per $\mu=\nu=t$ $G\indices{^t_t}=g\indices{^{t\alpha}}G\indices{_{\alpha t}}=g\indices{^{tt}}G\indices{_{tt}}$, con $g\indices{_{tt}}=\exp{2\nu}$, $g\indices{^{tt}}=\frac{1}{g\indices{_{tt}}}=\exp{-2\nu}$: $G\indices{^t_t}=8\pi G T\indices{^t_t}=8\pi G\epsilon$ ($T\indices{^t_t}=\epsilon$, $T\indices{_{tt}}=\epsilon\exp{2\nu}$).
     \begin{columns}[T]
-        \begin{column}{0.5\textwidth}
+        \begin{column}{0.6\textwidth}
             \begin{align*}
-        &\frac{d}{dr}\big[r(1-e^{-2\lambda})\big]=8\pi G r^2\varepsilon\\
+                &\frac{d}{dr}\big[r(1-e^{-2\lambda})\big]=8\pi G r^2\varepsilon\tag{inserisco $\exp{-2\lambda}$ dal frame prec:}\\
         &\frac{dm}{dr}=4\pi r^2\varepsilon(r)\tag{$G=c=1$}\\
         &m(r)=4\pi\int_0^r\varepsilon(r')r'^2dr',\ M=m(R_*)\\
+        &G\indices{_{\mu\nu}}=R\indices{_{\mu\nu}}-\frac12g\indices{_{\mu\nu}}R,\ \Rightarrow G\indices{^{\mu}_{\mu}}=g\indices{^{\mu\alpha}}R\indices{_{\alpha\nu}}-\frac12\delta^\mu{}_\nu R\\
         &g\indices{_{\mu\nu}}\to \Gamma\indices{^{\rho}_{\mu\nu}}\to R\indices{_{\mu\nu}}\to G\indices{^t_t}\\
         &G\indices{^t_t}=g\indices{^{tt}}R\indices{_{tt}}-\frac12 R,\ R=g\indices{^{\mu\nu}}R\indices{_{\mu\nu}}\\
-        &\Rightarrow R=\exp{-2\nu}R\indices{_{tt}}-\exp{-2\lambda}R\indices{_{rr}}+\frac{2}{r^2}R\indices{_{\theta\theta}}\\
+        &\Rightarrow R=\exp{-2\nu}R\indices{_{tt}}-\exp{-2\lambda}R\indices{_{rr}}-\frac{2}{r^2}R\indices{_{\theta\theta}}\tag{per simmetria: $R\indices{^{\phi}_{\phi}}=R\indices{^{\theta}_{\theta}}$}\\
         &\Rightarrow G\indices{^t_t}=\frac{1-\exp{-2\lambda}}{r^2}+\frac{2\lambda'\exp{-2\lambda}}{r}
             \end{align*}
         \end{column}
-        \begin{column}{0.5\textwidth}
+        \begin{column}{0.4\textwidth}
             \begin{align*}
                 &G\indices{^t_t}=\frac{1-\exp{-2\lambda}}{r^2}+\frac{2\lambda'\exp{-\lambda}}{r}\\
                 &=\frac{1}{r^2}\TDof{r}[r(1-\exp{-2\lambda})]\tag{lato geometrico}\\
@@ -2705,6 +2705,21 @@ Il limite $r=R_*$ della materia \'e definito da $P(R_*)=0$ (trascurando atmosfer
         \end{column}
     \end{columns}
 \textit{Nota:} non \'e l'integrale dell'energia sul volume \emph{proprio}, ma la massa gravitazionale definita dalla geometria sferica.
+    \textbf{Componenti angolari di Ricci.} Simmetria rende equivalenti direzioni tangenziali. Rotazione attorno asse radiale passante per un punto scambia due direzioni tangenti alla sfera senza modificare geometria. Anche Ricci rispetta questa simmetria: in base ortonormale, $R_{\hat\theta\hat\theta}=R_{\hat\phi\hat\phi}\equiv Q(r)$. I vettori della base coordinata soddisfano invece $\partial_\theta=r\,e_{\hat\theta}$, $\partial_\phi=r\sin\theta\,e_{\hat\phi}$. 
+\begin{columns}[T]
+    \begin{column}{0.5\textwidth}
+        \begin{align*}
+            &R_{\theta\theta}=r^2Q(r)\tag{Bilinerit\'a Ricci}\\
+    &R_{\phi\phi}=r^2\sin^2\theta\,Q(r)
+\end{align*}
+    \end{column}
+    \begin{column}{0.5\textwidth}
+\begin{align*}
+    &R^\theta{}_\theta=-\frac{R_{\theta\theta}}{r^2}=-Q(r)\tag{Alzo indice $(+---)$}\\
+    &=-\frac{R_{\phi\phi}}{r^2\sin^2\theta}=R^\phi{}_\phi
+\end{align*}
+    \end{column}
+\end{columns}
 \end{frame}
 
 \begin{frame}[t]{TOV (II): relazione per la funzione temporale}\small\raggedright
@@ -2712,27 +2727,24 @@ Il limite $r=R_*$ della materia \'e definito da $P(R_*)=0$ (trascurando atmosfer
     \begin{columns}[T]
         \begin{column}{0.6\textwidth}
             \begin{align*}
-                &G\indices{^r_r}=g\indices{^{rr}}R\indices{_{rr}}-\frac12 R=-fR\indices{_{rr}}-\frac12 R\\
-                &=\frac{1-f}{r^2}-\frac{2f}{r}\nu'\tag{geometria}\\
-                &\Rightarrow \frac{1-f}{r^2}-\frac{2f}{r}\nu'=-8\pi GP\\
-                &\nu'=\frac{\frac{Gm}{r^2}+4\pi GrP}{1-2\frac{Gm}{r}}=\frac{G[m(r)+4\pi r^3P(r)]}{r[r-2Gm(r)]}
+                &G\indices{^r_r}=g\indices{^{rr}}R\indices{_{rr}}-\frac12 R=-fR\indices{_{rr}}-\frac12 R=\frac{1-f}{r^2}-\frac{2f}{r}\nu'\tag{geometria}\\
+                &R=\exp{-2\nu}R\indices{_{tt}}-fR\indices{_{rr}}-\frac{2}{r^2}R\indices{_{\theta\theta}}
             \end{align*}
         \end{column}
         \begin{column}{0.4\textwidth}
             \begin{align*}
-                &R=\exp{-2\nu}R\indices{_{tt}}-fR\indices{_{rr}}-\frac{2}{r^2}R\indices{_{\theta\theta}}\\
                 &T\indices{^r_r}=-P\tag{Materia}\\
-                &1-\exp{-2\lambda}=\frac{2Gm(r)}{r}\\
-                &\Rightarrow8\pi GP=\frac{2Gm}{r^3}+\frac{2}{r}(1-\frac{2Gm}{r})\nu'\\
+                &1-\exp{-2\lambda}=\frac{2Gm(r)}{r}
             \end{align*}
         \end{column}
     \end{columns}
+    E da equazione di Einstein abbiamo  $\frac{1-f}{r^2}-\frac{2f}{r}\nu'=-8\pi GP$ ed usando definizione di $f(r)$ si ha in termini di $m(r)$ massa gravitazionale $8\pi GP=\frac{2Gm}{r^3}+\frac{2}{r}(1-\frac{2Gm}{r})\nu'$, e invertendo si ha $\nu'=\frac{\frac{Gm}{r^2}+4\pi GrP}{1-2\frac{Gm}{r}}=\frac{G[m(r)+4\pi r^3P(r)]}{r[r-2Gm(r)]}$.
 Il termine $4\pi r^3P$ \'e una correzione gravitazionale relativistica; non compare nella forza newtoniana.
 \end{frame}
 
 \begin{frame}[t]{TOV (III): conservazione e pressione}\small\raggedright
     \begin{columns}[T]
-        \begin{column}{0.49\textwidth}
+        \begin{column}{0.35\textwidth}
 La conservazione covariante del fluido perfetto fornisce
 \[
 \frac{dP}{dr}=-(\varepsilon+P)\nu'.
@@ -2750,7 +2762,7 @@ P=P(\varepsilon)
 \]
 completano il sistema per $P(r)$, $\varepsilon(r)$ e $m(r)$.
         \end{column}
-        \begin{column}{0.49\textwidth}
+        \begin{column}{0.65\textwidth}
 \textbf{Deduzione della prima equazione.}
 Per il fluido statico $u^\mu=e^{-\nu}\delta^\mu_t$,
 la quadriaccelerazione radiale è
@@ -2765,8 +2777,8 @@ la componente radiale di Eulero dà
 \]
 Cancellando il fattore geometrico si ottiene
 $P'=-(\varepsilon+P)\nu'$.
-Con $(-+++)$, $h^{rr}$ cambia segno e la proiezione
-di Eulero contiene $-h^{rr}P'$, dando lo stesso risultato.    
+Con $(-+++)$, $\Delta^{rr}$ cambia segno e la proiezione
+di Eulero contiene $-\Delta^{rr}P'$, dando lo stesso risultato.    
         \end{column}
     \end{columns}
 \end{frame}
