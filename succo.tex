@@ -18,6 +18,90 @@
 Nel limite $P\ll\varepsilon$ e $2Gm/r\ll1$: $\frac{dP}{dr}\simeq-\frac{Gm\varepsilon}{r^2}$, che, con $\varepsilon\simeq\rho c^2$ e $c$ ripristinato, diventa $dP/dr=-Gm\rho/r^2$.
 \end{frame}
 
+\begin{frame}[t]{EOS richiesta dalla TOV: da $P(n)$ a $P(\varepsilon)$}
+\small\raggedright
+\setlength{\abovedisplayskip}{4pt}
+\setlength{\belowdisplayskip}{4pt}
+Materia bulk a $T=0$, in equilibrio, descritta dalla sola densit\'a
+$n\equiv n_B>0$; $\varepsilon$ include l'energia di riposo. Poniamo $c=1$.
+\begin{enumerate}
+\item \textbf{La relazione richiesta dalle TOV.}
+Le equazioni evolvono $m(r)$ e $P(r)$, ma contengono anche
+$\varepsilon(r)$. A ogni passo serve quindi $\varepsilon(P)$,
+ossia l'EOS espressa come relazione fra pressione e densit\'a di energia.
+
+\item \textbf{Da $P(n)$ bisogna ricostruire $\varepsilon(n)$.}
+Dal primo principio e dall'identit\'a di Eulero,
+\[
+d\varepsilon=\mu_B\,dn,\qquad
+\varepsilon+P=\mu_B n
+\quad\Longrightarrow\quad
+\frac{d}{dn}\!\left(\frac{\varepsilon}{n}\right)=\frac{P(n)}{n^2}.
+\]
+Integrando da una densit\'a di riferimento $n_*>0$:
+\[
+\boxed{\varepsilon(n)=n\left[e_*+
+\int_{n_*}^{n}\frac{P(\tilde n)}{\tilde n^2}\,d\tilde n\right]},
+\qquad e_*\equiv\frac{\varepsilon(n_*)}{n_*}.
+\]
+\textbf{Serve il dato energetico $e_*$:} aggiungere $Cn$ a
+$\varepsilon(n)$ lascia invariata $P(n)$, ma cambia l'energia che gravita.
+
+\item \textbf{Eliminare il parametro $n$.}
+Ogni $n$ determina una coppia $(\varepsilon(n),P(n))$.
+Invertendo $\varepsilon(n)$ sul tratto considerato:
+\[
+\boxed{P(\varepsilon)=P\!\left[n(\varepsilon)\right].}
+\]
+La stessa curva si pu\'o tabulare; nei tratti invertibili
+si ottiene $\varepsilon(P)$ da inserire nelle TOV.
+\end{enumerate}
+La composizione microscopica entra attraverso l'EOS scelta;
+non compare come ulteriore variabile nelle TOV del fluido perfetto.
+\end{frame}
+
+\begin{frame}[t]{Dall'EOS alla massa barionica}
+\small\raggedright
+\setlength{\abovedisplayskip}{4pt}
+\setlength{\belowdisplayskip}{4pt}
+La relazione $P(\varepsilon)$ chiude le TOV per la struttura stellare.
+Per calcolare anche $M_B$ occorre conoscere $n_B$ lungo il profilo della stella.
+\begin{itemize}
+\item \textbf{Se parti da $P(n_B)$,} $n_B$ \'e gi\'a il parametro
+della coppia $(\varepsilon(n_B),P(n_B))$ ricostruita nel frame precedente:
+questa informazione va conservata.
+
+\item \textbf{Se disponi soltanto di $P(\varepsilon)$,}
+nelle stesse ipotesi di materia fredda con un solo numero conservato,
+\[
+d\varepsilon=\mu_B\,dn_B,\qquad
+\varepsilon+P=\mu_B n_B
+\quad\Longrightarrow\quad
+\frac{dn_B}{n_B}=\frac{d\varepsilon}{\varepsilon+P(\varepsilon)}.
+\]
+Fissato un dato $n_{B,*}=n_B(\varepsilon_*)$, si ottiene
+\[
+\boxed{n_B(\varepsilon)=n_{B,*}\,
+e^{\displaystyle\int_{\varepsilon_*}^{\varepsilon}
+\frac{d\tilde\varepsilon}{\tilde\varepsilon+P(\tilde\varepsilon)}}.}
+\]
+L'EOS fissa la variazione di $n_B$; il dato $n_{B,*}$ ne fissa la normalizzazione.
+
+\item \textbf{Dal profilo alla massa barionica.}
+Ricostruito $n_B(r)=n_B(\varepsilon(r))$,
+\[
+M_B=m_b\int_0^{R_*}n_B(r)\,dV_{\rm prop},\qquad
+dV_{\rm prop}=\frac{4\pi r^2\,dr}{\sqrt{1-2Gm(r)/r}}\quad(c=1).
+\]
+$m_b$ \'e una massa di riferimento fissa per barione.
+\end{itemize}
+\end{frame}
+
+\subsection{Buchdahl's limit}
+\begin{frame}{TODO}
+    <++>
+\end{frame}
+
 \subsection{$\beta$-equilibrio}
 
 \begin{frame}[t]{Reazione chimica: condizione generale}
@@ -59,6 +143,8 @@ nello spessore proprio $d\ell_r=e^\lambda dr$.
 \item Massa barionica: conteggio dei barioni. La densit\'a $n_B(r)$ conta i barioni per unit\'a di volume proprio nel riferimento comovente. Pertanto $N_B=\int n_B\,dV_{\rm prop}$, $M_B=m_bN_B=4\pi m_b\int_0^{R_*}\frac{n_B(r)\,r^2}{\sqrt{1-2Gm(r)/(rc^2)}}\,dr$.
 \end{itemize}
 \end{frame}
+
+\subsection{}<++>
 
 \subsection{Stelle compatte: NS and WD}
 

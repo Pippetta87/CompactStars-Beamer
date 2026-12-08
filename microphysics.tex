@@ -1,7 +1,3 @@
-% Revisione 2026-11-14: indice coerente, politropiche fredde/isentropiche,
-% temperatura finita e interazioni ricavate da un potenziale consistente.
-% Il margine iniziale dei frame compensa gli spazi negativi del frametitle
-% nel setup corrente e tiene il contenuto separato dal titolo.
 \section{Potenziali termodinamici}\linkdest{mpthermodynamicspotentials}
 
 \begin{frame}[t]{Ambito e convenzioni}
@@ -10,7 +6,7 @@
 
 Il percorso parte dai potenziali termodinamici e dal $\beta$-equilibrio,
 passa ai gas fermionici e alle politropiche e si estende a temperatura
-finita, interazioni e \emph{superfluidit\`a neutronica}.
+finita, interazioni e \emph{superfluidit\'a neutronica}.
 \begin{itemize}
 \item Unita naturali $\hbar=c=k_B=1$ salvo indicazione contraria; $\varepsilon=U/V$.
 \item $N_i$ numero di particelle della specie $i$; $n_i=N_i/V$, $s=S/V$.
@@ -26,7 +22,6 @@ Distinguere sistematicamente: $P(n)$, $P(\varepsilon)$ e $P(\mu)$ non contengono
 \subsection{Primo principio e relazione di Eulero}
 
 \begin{frame}[t]{Primo principio e variabili naturali}
-\vspace*{3mm}
 \small
 \[
 dU=T\,dS-P\,dV+\sum_i\mu_i\,dN_i,
@@ -38,11 +33,11 @@ P=-\left.\frac{\partial U}{\partial V}\right|_{S,N_i},\quad
 \mu_i=\left.\frac{\partial U}{\partial N_i}\right|_{S,V,N_{j\ne i}}.
 \]
 \begin{itemize}
-\item Microcanonico: dati $U,V,N_i$; il principio di equilibrio \`e il massimo dell'entropia $S$ a vincoli fissati.
+\item Microcanonico: dati $U,V,N_i$; il principio di equilibrio \'e il massimo dell'entropia $S$ a vincoli fissati.
 \item Canonico: dati $T,V,N_i$; si usa l'energia libera di Helmholtz $F$.
 \item Gran canonico: dati $T,V,\mu_i$; si usa il grande potenziale $\Omega$.
 \end{itemize}
-La scelta di un potenziale \`e una trasformazione di Legendre, non un cambio di leggi fisiche.
+La scelta di un potenziale \'e una trasformazione di Legendre, non un cambio di leggi fisiche.
 \end{frame}
 
 \begin{frame}[t]{Derivazione dell'equazione di Eulero}
@@ -61,7 +56,7 @@ Usando il primo principio,
 \[
 \boxed{U=TS-PV+\sum_i\mu_iN_i.}
 \]
-Validita: equilibrio estensivo; superfici, gravitazione auto-consistente e campi a lungo raggio possono richiedere cautela.
+Validit\'a: equilibrio estensivo; superfici, gravitazione auto-consistente e campi a lungo raggio possono richiedere cautela.
 \end{frame}
 
 \subsection{Ensemble canonico e gran canonico}
@@ -133,8 +128,81 @@ d\varepsilon=\mu\,dn,\qquad
 Quest'ultima deriva differenziando l'identita di Eulero e confrontando con il primo principio.
 \end{frame}
 
+\begin{frame}[t]{Limite termodinamico: dove va $P\,dV$?}
+\footnotesize\raggedright
+Materia bulk omogenea ed estensiva. Il passaggio alle densit\'a
+ammette $dV\neq0$.
+
+\begin{columns}[T,onlytextwidth]
+\begin{column}{.49\textwidth}
+\textbf{1. Primo principio e definizioni.}
+\[
+dU=T\,dS-P\,dV+{\textstyle\sum_i}\mu_i\,dN_i,
+\]
+\[
+U=\varepsilon V,\qquad S=sV,\qquad N_i=n_iV.
+\]
+\textbf{2. Differenziare anche il volume.}
+\[
+\begin{aligned}
+dU&=V\,d\varepsilon+\varepsilon\,dV,\\
+dS&=V\,ds+s\,dV,\\
+dN_i&=V\,dn_i+n_i\,dV.
+\end{aligned}
+\]
+\textbf{3. Sostituire e raccogliere i termini.}
+\[
+\begin{aligned}
+V\,d\varepsilon={}&V\left(T\,ds+{\textstyle\sum_i}\mu_i\,dn_i\right)\\
+&+\underbrace{\left(Ts-P+{\textstyle\sum_i}\mu_i n_i-\varepsilon\right)}_{=\,0\text{ per Eulero}}dV.
+\end{aligned}
+\]
+L'estensivit\'a fornisce l'identit\'a di Eulero:
+\[
+\varepsilon=Ts-P+{\textstyle\sum_i}\mu_i n_i.
+\]
+Si annulla il \emph{coefficiente} di $dV$, senza imporre $dV=0$:
+\[
+\boxed{d\varepsilon=T\,ds+{\textstyle\sum_i}\mu_i\,dn_i}.
+\]
+\end{column}
+\begin{column}{.49\textwidth}
+\textbf{4. Verifica: comprimere il sistema.}
+
+Compressione adiabatica reversibile:
+$dS=dN_i=0$, mentre $dV\neq0$.
+Le densit\'a cambiano perch\'e $s=S/V$ e $n_i=N_i/V$:
+\[
+ds=-s\,\frac{dV}{V},
+\qquad dn_i=-n_i\,\frac{dV}{V}.
+\]
+Quindi l'identit\'a per le densit\'a restituisce
+\[
+\begin{aligned}
+d\varepsilon
+&=-\left(Ts+{\textstyle\sum_i}\mu_i n_i\right)\frac{dV}{V}\\
+&=-\frac{\varepsilon+P}{V}\,dV.
+\end{aligned}
+\]
+\textbf{5. Tornare all'energia totale.}
+\[
+\begin{aligned}
+dU&=d(\varepsilon V)=V\,d\varepsilon+\varepsilon\,dV\\
+&=-(\varepsilon+P)\,dV+\varepsilon\,dV\\
+&=\boxed{-P\,dV}.
+\end{aligned}
+\]
+Per $P>0$ e $dV<0$, si ottiene $dU>0$:
+il lavoro di compressione aumenta l'energia.
+\textbf{Il lavoro resta incluso in $ds$ e $dn_i$.}
+\end{column}
+\end{columns}
+\textbf{Distinzione:} fissare $V$ in una derivata seleziona una condizione
+di calcolo; l'incomprimibilit\'a \'e una propriet\'a dell'EOS
+(comprimibilit\'a nulla).
+\end{frame}
+
 \begin{frame}[t]{Energia per particella e pressione}
-\vspace*{3mm}
 \small
 Con $T=0$, un numero conservato $N$ e $e(n)=\varepsilon(n)/n$:
 \[
@@ -161,13 +229,13 @@ Un minimo di $e(n)$ a densita finita e a pressione nulla individua materia autol
 A $T=0$, con un solo numero conservato, poniamo
 $e(n)=\varepsilon(n)/n$ e consideriamo $n>0$.
 \smallskip
-\textbf{1. Dalla pressione alla densit\`a di energia.}
+\textbf{1. Dalla pressione alla densit\'a di energia.}
 \[
 P(n)=n^2\frac{de}{dn}
 \quad\Longrightarrow\quad
 \frac{de}{dn}=\frac{P(n)}{n^2}.
 \]
-Integrando a partire da una densit\`a di riferimento $n_*>0$:
+Integrando a partire da una densit\'a di riferimento $n_*>0$:
 \[
 \boxed{\varepsilon(n)=n\left[
 e_*+\int_{n_*}^{n}\frac{P(n')}{n'^2}\,dn'
@@ -179,7 +247,7 @@ $P(n)$ fissa la derivata di $e(n)$, ma non il suo valore a $n_*$.
 \textbf{2. La stessa EOS nella forma richiesta dalle TOV.}
 Ora ogni $n$ determina \textbf{sia} $\varepsilon(n)$ \textbf{sia} $P(n)$:
 i punti $(\varepsilon(n),P(n))$ tracciano la curva dell'EOS.
-Dove $\varepsilon(n)$ \`e invertibile, eliminiamo $n$:
+Dove $\varepsilon(n)$ \'e invertibile, eliminiamo $n$:
 \[
 \boxed{P(\varepsilon)
 =\left.P(n)\right|_{n=n(\varepsilon)}.}
@@ -191,7 +259,7 @@ Dove $\varepsilon(n)$ \`e invertibile, eliminiamo $n$:
 \small\raggedright
 \textbf{Ora conosciamo solo $P(\varepsilon)$}, sufficiente per le TOV,
 ma senza la corrispondenza fra $n$ ed $\varepsilon$.
-Cerchiamo anche la densit\`a di particelle, per esempio barionica.
+Cerchiamo anche la densit\'a di particelle, per esempio barionica.
 \medskip
 A $T=0$, con un solo numero conservato:
 \[
@@ -212,14 +280,14 @@ n(\varepsilon)=n_*\,\exp{
 }.
 }
 \]
-Serve il dato $n_*=n(\varepsilon_*)>0$ alla densit\`a di energia
+Serve il dato $n_*=n(\varepsilon_*)>0$ alla densit\'a di energia
 di riferimento $\varepsilon_*$.
 \smallskip
 $P(\varepsilon)$ determina il \textbf{rapporto} $n(\varepsilon)/n_*$,
 ma non la costante moltiplicativa $n_*$.
 \smallskip
 Se conosci la tabella $(n,\varepsilon,P)$ del primo frame,
-questo dato \`e gi\`a fissato.
+questo dato \'e gi\'a fissato.
 \end{frame}
 
 \begin{frame}[t]{Caso canonico nel bulk: verifica}
@@ -247,53 +315,54 @@ $dP/dn=n\,d\mu/dn$. Queste identita non richiedono un gas libero.
 \subsection{Temperatura finita: energia libera ed entropia}
 
 \begin{frame}[t]{A temperatura finita: partire dall'energia libera}
-\vspace*{3mm}
 \small
-Per una componente, o un modello ridotto a un solo numero conservato,
-poniamo $f(T,n)=F/V$ e $a(T,n)=F/N=f/n$.
-\[
-df=-s\,dT+\mu\,dn,\qquad
-\varepsilon=f+Ts.
-\]
-\[
-\boxed{P=n\left.\frac{\partial f}{\partial n}\right|_T-f
-=n^2\left.\frac{\partial a}{\partial n}\right|_T,\qquad
-s=-\left.\frac{\partial f}{\partial T}\right|_n.}
-\]
-\[
-\boxed{\mu=\left.\frac{\partial f}{\partial n}\right|_T,
-\qquad \varepsilon=f-T\left.\frac{\partial f}{\partial T}\right|_n.}
-\]
+Per una componente, o un modello ridotto a un solo numero conservato, poniamo $f(T,n)=F/V$ e $a(T,n)=F/N=f/n$.
+\begin{align*}
+    &df=-s\,dT+\mu\,dn,\ \varepsilon=f+Ts,\ P=n\left.\frac{\partial f}{\partial n}\right|_T-f=n^2\left.\frac{\partial a}{\partial n}\right|_T,\ s=-\left.\frac{\partial f}{\partial T}\right|_n,\ \mu=\left.\frac{\partial f}{\partial n}\right|_T,\ \varepsilon=f-T\left.\frac{\partial f}{\partial T}\right|_n
+        \end{align*}
 A $T>0$ una curva $P(n)$, senza specificare il percorso termico,
 non determina tutta l'EOS. Una funzione $f(T,n)$ consistente determina
 invece pressione, entropia, energia e potenziale chimico.
-\par\smallskip
 {\footnotesize Riferimento: CompOSE, sezioni 3.5 e 4.1.2.}
+\begin{itemize}
+\item \textbf{Definizione della pressione tramite $F$.}
+Dal differenziale $dF=-S\,dT-P\,dV+\mu\,dN$, variando il volume a $T,N$ fissi, si ottiene $dF=-P\,dV$, quindi $P=-\left(\frac{\partial F}{\partial V}\right)_{T,N}$.
+
+\item \textbf{Passaggio alla densit\'a di energia libera.}
+Nel bulk omogeneo, $F=Vf(T,n)$ con $n=N/V$.
+A $N$ fisso,
+$\left(\partial n/\partial V\right)_N=-n/V$.
+Applicando prodotto e regola della catena:
+\[
+\begin{aligned}
+\left(\frac{\partial F}{\partial V}\right)_{T,N}=f+V\left(\frac{\partial f}{\partial n}\right)_T\left(-\frac{n}{V}\right)=f-n\left(\frac{\partial f}{\partial n}\right)_T
+\end{aligned}
+\]
+Pertanto $P=n\left(\frac{\partial f}{\partial n}\right)_T-f$.
+\item \textbf{Passaggio all'energia libera per particella.}
+Definiamo $a=F/N=f/n$, dunque $f=na$. A temperatura fissata: $\left(\frac{\partial f}{\partial n}\right)_T=a+n\left(\frac{\partial a}{\partial n}\right)_T$. Sostituendo nella pressione:
+\[
+\begin{aligned}
+P=n\left[a+n\left(\frac{\partial a}{\partial n}\right)_T\right]-na=\boxed{n^2\left(\frac{\partial a}{\partial n}\right)_T}
+\end{aligned}
+\]
+\end{itemize}
 \end{frame}
 
 \begin{frame}[t]{Energia per particella: quale variabile si mantiene fissa?}
-\vspace*{3mm}
 \small
 Per una componente definiamo $e=\varepsilon/n$ e $\sigma=s/n=S/N$.
-Da $d\varepsilon=T\,ds+\mu\,dn$ ed Eulero:
-\[
-\boxed{de=T\,d\sigma+\frac{P}{n^2}\,dn.}
-\]
-Quindi
-\[
-\boxed{P=n^2\left.\frac{\partial e}{\partial n}\right|_\sigma,
-\qquad T=\left.\frac{\partial e}{\partial\sigma}\right|_n.}
-\]
-\[
-\mu=e+\frac Pn-T\sigma,\qquad
-\left.\frac{\partial\varepsilon}{\partial n}\right|_\sigma
-=\frac{\varepsilon+P}{n}=\mu+T\sigma.
-\]
+Da $d\varepsilon=T\,ds+\mu\,dn$ ed Eulero: $de=T\,d\sigma+\frac{P}{n^2}\,dn$. Quindi $P=n^2\left.\frac{\partial e}{\partial n}\right|_\sigma$, $T=\left.\frac{\partial e}{\partial\sigma}\right|_n$, $\mu=e+\frac Pn-T\sigma$, $\left.\frac{\partial\varepsilon}{\partial n}\right|_\sigma=\frac{\varepsilon+P}{n}=\mu+T\sigma$.
 \begin{itemize}
 \item A $T>0$ la derivata dell'energia a $\sigma$ fissata e la derivata
 dell'energia libera a $T$ fissata svolgono ruoli diversi.
 \item In una miscela $Y_i=n_i/n_B$ aggiunge termini $\sum_i\mu_i\,dY_i$
 al differenziale di $e=\varepsilon/n_B$; a composizione fissata si annullano.
+\item \textbf{Energia ed energia libera per particella.}
+Definiamo $e=E/N=\varepsilon/n$, $\sigma=S/N=s/n$
+e $a=F/N=e-T\sigma$. I differenziali sono $de=T\,d\sigma+\frac{P}{n^2}\,dn$, $da=-\sigma\,dT+\frac{P}{n^2}\,dn$. Per ricavare la pressione derivando rispetto a $n$, occorre specificare quale variabile termica resta costante.
+\item \textbf{Quale variabile mantenere fissa?}Derivando l'energia $e$ si mantiene fissa $\sigma$; derivando l'energia libera $a$ si mantiene fissa $T$: $P=n^2\left(\frac{\partial e}{\partial n}\right)_\sigma$, $P=n^2\left(\frac{\partial a}{\partial n}\right)_T$. A $N$ fissato, $\sigma$ costante significa entropia totale costante: una compressione adiabatica reversibile, durante la quale $T$ pu\'o cambiare. A $T$ costante la compressione \'e invece isoterma e l'entropia pu\'o cambiare tramite scambio di calore.
+\item \textbf{Esempio: gas ideale classico monoatomico.} Nel regime non relativistico, includendo l'energia di riposo, $e=mc^2+\frac32 k_BT$. Quindi $\left(\frac{\partial e}{\partial n}\right)_T=0$, $P=nk_BT\neq0$. La derivata dell'energia a temperatura fissata non restituisce la pressione: nella formula con $e$ serve $\sigma$ fissata; a temperatura fissata si deve usare invece $a$.
 \end{itemize}
 \end{frame}
 
@@ -360,14 +429,16 @@ non dalla massa nulla del fotone.
 \subsection{Potenziali chimici e quantit\'a conservate}
 
 \begin{frame}[t]{Potenziali chimici delle cariche conservate}
-\vspace*{3mm}
 \small
-Quando le reazioni rapide conservano $B,Q,L$:
-\[
-\boxed{\mu_i=B_i\mu_B+Q_i\mu_Q+L_i\mu_L.}
-\]
-Esempi:
-\[
+\begin{columns}[T]
+    \begin{column}{0.6\textwidth}
+Quando le reazioni rapide conservano $B,Q,L$: $\mu_i=B_i\mu_B+Q_i\mu_Q+L_i\mu_L$.
+In stella fredda trasparente ai neutrini: $\mu_L=0$ (in questo modello); ne segue $\mu_e=-\mu_Q$, \emph{non} $\mu_e=0$.
+In proto-stelle con neutrini intrappolati si deve invece tenere conto delle frazioni leptoniche conservate sui tempi dinamici.
+\end{column}
+    \begin{column}{0.4\textwidth}
+        Esempi:
+        \[
 \begin{array}{c|ccc|c}
  i&B_i&Q_i&L_i&\mu_i\\\hline
  n&1&0&0&\mu_B\\
@@ -376,32 +447,53 @@ Esempi:
  \nu_e&0&0&1&\mu_L
 \end{array}
 \]
-In stella fredda trasparente ai neutrini: $\mu_L=0$ (in questo modello); ne segue $\mu_e=-\mu_Q$, \emph{non} $\mu_e=0$.
-In proto-stelle con neutrini intrappolati si deve invece tenere conto delle frazioni leptoniche conservate sui tempi dinamici.
+    \end{column}
+\end{columns}
+Ipotesi della conservazione numeri quantici indipendenti:
+\begin{itemize}
+\item \textbf{Descrizione termodinamica e cariche conservate.}
+Assumiamo equilibrio termodinamico locale, con
+$F=F(T,V,\{N_i\})$ e $\mu_i=\left(\frac{\partial F}{\partial N_i}\right)_{T,V,N_{j\ne i}}$.
+Le cariche additive $B=\sum_i B_iN_i$, $Q=\sum_i Q_iN_i$, $L=\sum_i L_iN_i$ devono costituire l'insieme completo dei vincoli indipendenti sulla composizione, sulla scala temporale considerata. $Q_i$ indica la carica elettrica in unit\'a di $e$.
+\item \textbf{Equilibrio chimico della composizione.}
+Le reazioni attive possono cambiare i singoli $N_i$,
+conservando $B,Q,L$, e devono aver raggiunto l'equilibrio chimico: $\sum_i \nu_i\mu_i=0$ per ogni reazione, con $\nu_i$ coefficienti stechiometrici con segno.
+La sola conservazione di $B,Q,L$ non basta:
+eventuali composizioni congelate introducono ulteriori vincoli.
+
+\item \textbf{Derivazione mediante moltiplicatori di Lagrange.}
+Minimizziamo $F$ a $T,V,B,Q,L$ fissati.
+Introducendo i moltiplicatori $\mu_B,\mu_Q,\mu_L$:
+\[
+\frac{\partial}{\partial N_i}
+\left(F-\mu_B B-\mu_Q Q-\mu_L L\right)=0.
+\]
+Poich\'e $\partial B/\partial N_i=B_i$,
+e analogamente per $Q,L$: $\mu_i-B_i\mu_B-Q_i\mu_Q-L_i\mu_L=0$, da cui $\mu_i=B_i\mu_B+Q_i\mu_Q+L_i\mu_L$. La derivazione vale anche a temperatura finita e con interazioni. La derivazione vale anche a temperatura finita e con interazioni.
+\item \textbf{La scelta dei vincoli dipende dal modello.}
+Se $L_e,L_\mu$ sono conservati separatamente, servono distinti
+potenziali leptonici; se la stranezza \'e conservata,
+si aggiunge $S_i\mu_S$.
+Nel modello $n,p,e^-,\nu_e$, invece, $L=L_e$ e
+$\mu_{\nu_e}=\mu_L$.
+Con neutrini intrappolati, il contenuto leptonico vincolato
+determina $\mu_L$.
+Nella consueta approssimazione di stella fredda trasparente
+ai neutrini in equilibrio beta si pone
+$\mu_{\nu_e}=\mu_L=0$, mentre
+$\mu_e=-\mu_Q$ pu\'o restare diverso da zero.
+Per ricordare formula potenziale chimico: $\mu=\frac{d\varepsilon}{dn}=\frac{d\varepsilon/dk_F}{dn/dk_F}=\sqrt{k_F^2+m^2}$.
+\end{itemize}
 \end{frame}
 
 \begin{frame}[t]{Neutralit\'a elettrica e composizione}
-\vspace*{3mm}
 \small
-
-Per $P=P(T,\mu_B,\mu_Q,\mu_L)$:
-\[
-n_Q=\left.\frac{\partial P}{\partial\mu_Q}\right|_{T,\mu_B,\mu_L}
-=\sum_iQ_i n_i.
-\]
-Neutralita bulk:
-\[
-\boxed{n_Q=0.}
-\]
-Nella miscela $n,p,e^-$:
-\[
-n_Q=n_p-n_e=0.
-\]
+Per $P=P(T,\mu_B,\mu_Q,\mu_L)$: $n_Q=\left.\frac{\partial P}{\partial\mu_Q}\right|_{T,\mu_B,\mu_L}=\sum_iQ_i n_i$.
+Neutralita bulk: $n_Q=0$. Nella miscela $n,p,e^-$: $n_Q=n_p-n_e=0$.
 La soluzione per $\mu_Q$ dipende dall'EOS: in presenza di interazioni, $n_i$ e campi medi sono interdipendenti. Si impongono simultaneamente neutralit\'a, equilibri chimici ed equazioni del modello microscopico.
 \end{frame}
 
 \begin{frame}[t]{Esempio di vincoli: npe in equilibrio}
-\vspace*{3mm}
 \small
 Assumiamo $T=0$, neutrini liberi e gas ideale per ciascuna specie:
 \[
@@ -462,7 +554,7 @@ k_{F,n}\simeq2k_{F,p},\qquad
 \[
 \boxed{\frac{n_n}{n_B}\simeq\frac89,\qquad\frac{n_p}{n_B}\simeq\frac19.}
 \]
-Questo \`e un limite matematico del gas libero, non una previsione affidabile della frazione protonica nel core reale: le interazioni nucleari e i muoni modificano la composizione.
+Questo \'e un limite matematico del gas libero, non una previsione affidabile della frazione protonica nel core reale: le interazioni nucleari e i muoni modificano la composizione.
 \end{frame}
 
 \subsection{Formazione di nuclei n-arricchiti}

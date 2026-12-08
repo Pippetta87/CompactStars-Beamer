@@ -498,6 +498,105 @@ Il fluido accelera verso pressioni minori.
     \end{block}
 \end{frame}
 
+\section{Potenziali Termodinamici}
+
+\begin{frame}[t]{Primo principio e variabili naturali - Equazione Eulero}
+\small
+\begin{columns}[T]
+    \begin{column}{0.5\textwidth}
+        \begin{align*}
+            &dU=T\,dS-P\,dV+\sum_i\mu_i\,dN_i,\ U=U(S,V,\{N_i\})\\
+            &T=\left.\frac{\partial U}{\partial S}\right|_{V,N_i},\ P=-\left.\frac{\partial U}{\partial V}\right|_{S,N_i},\ \mu_i=\left.\frac{\partial U}{\partial N_i}\right|_{S,V,N_{j\ne i}}
+        \end{align*}
+    \end{column}
+    \begin{column}{0.5\textwidth}
+        \begin{align*}
+            &U(\lambda S,\lambda V,\{\lambda N_i\})=\lambda U(S,V,\{N_i\})\tag{Estens.}\\
+            &U=S\frac{\partial U}{\partial S}+V\frac{\partial U}{\partial V}+\sum_iN_i\frac{\partial U}{\partial N_i}\tag{$\TDof{\lambda}|_{\lambda=1}$}\\
+            &U=TS-PV+\sum_i\mu_iN_i\tag{I-princ}
+        \end{align*}
+    \end{column}
+\end{columns}
+Validit\'a di Eulero: equilibrio estensivo; superfici, gravitazione auto-consistente e campi a lungo raggio possono richiedere cautela.
+\begin{itemize}
+\item Microcanonico: dati $U,V,N_i$; il principio di equilibrio \'e il massimo dell'entropia $S$ a vincoli fissati.
+\item Canonico: dati $T,V,N_i$; si usa l'energia libera di Helmholtz $F$.
+\item Gran canonico: dati $T,V,\mu_i$; si usa il grande potenziale $\Omega$.
+\end{itemize}
+La scelta di un potenziale \'e una trasformazione di Legendre, non un cambio di leggi fisiche.
+\end{frame}
+
+\begin{frame}[t]{Trasformazione di Legendre: Ensemble Canonico e Gran-Canonico}
+\small
+\begin{columns}[T]
+    \begin{column}{0.5\textwidth}
+\begin{align*}
+&F(T,V,N_i)=U-TS\\
+&dF=dU-T\,dS-S\,dT=-P\,dV-S\,dT+\sum_i\mu_i\,dN_i\\
+&P=-\left.\frac{\partial F}{\partial V}\right|_{T,N_i},\ S=-\left.\frac{\partial F}{\partial T}\right|_{V,N_i},\ \mu_i=\left.\frac{\partial F}{\partial N_i}\right|_{T,V,N_{j\ne i}}
+\end{align*}
+Per uno stato uniforme $F/V=f(T,n_i)$ e $P=-f+\sum_i\mu_i n_i$.
+    \end{column}
+    \begin{column}{0.5\textwidth}
+Ensemble gran canonico: pressione come potenziale
+\begin{align*}
+    &\Omega(T,V,\mu_i)=F-\sum_i\mu_iN_i=U-TS-\sum_i\mu_iN_i\\
+    &d\Omega=-P\,dV-S\,dT-\sum_iN_i\,d\mu_i,\\
+    &\Omega=-PV\tag{bulk, via Eulero}\\
+    &\Rightarrow P(T,\mu_i)=-\frac{\Omega}{V},\ s=\left.\frac{\partial P}{\partial T}\right|_{\mu_i},\ n_i=\left.\frac{\partial P}{\partial\mu_i}\right|_{T,\mu_{j\ne i}}
+\end{align*}
+In particolare $P(\mu,T)$, se termodinamicamente consistente, permette di ricostruire anche densit\'a ed energia.
+    \end{column}
+\end{columns}
+\end{frame}
+
+\section{Limite Termodinamico}
+
+\begin{frame}[t]{Limite termodinamico - Energia per particella}
+\small
+
+\begin{columns}[T]
+    \begin{column}{0.5\textwidth}
+Per materia bulk omogenea:
+\[
+\varepsilon=\frac UV,\qquad s=\frac SV,\qquad n_i=\frac{N_i}{V}.
+\]
+Il primo principio diventa
+\[
+d\varepsilon=T\,ds+\sum_i\mu_i\,dn_i,
+\]
+mentre l'equazione di Eulero diventa
+\[
+\boxed{\varepsilon+P=Ts+\sum_i\mu_i n_i.}
+\]
+Con $T=0$ e un solo numero conservato indipendente:
+\[
+d\varepsilon=\mu\,dn,\qquad
+\varepsilon+P=\mu n,\qquad dP=n\,d\mu.
+\]
+Quest'ultima deriva differenziando l'identita di Eulero e confrontando con il primo principio.
+    \end{column}
+    \begin{column}{0.5\textwidth}
+Energia per particella e pressione
+Con $T=0$, un numero conservato $N$ e $e(n)=\varepsilon(n)/n$:
+\[
+\frac{de}{dn}=
+\frac{n\,d\varepsilon/dn-\varepsilon}{n^2}.
+\]
+Poiche $d\varepsilon/dn=\mu$ e $P=\mu n-\varepsilon$,
+\[
+\boxed{P=n^2\frac{d}{dn}\!\left(\frac{\varepsilon}{n}\right).}
+\]
+Ne segue
+\[
+\mu=e+\frac{P}{n},\qquad
+P=0\ \Longleftrightarrow\ \frac{de}{dn}=0\quad(n>0).
+\]
+Un minimo di $e(n)$ a densita finita e a pressione nulla individua materia autolegata; la stabilita richiede inoltre opportuna curvatura positiva.
+    \end{column}
+\end{columns}
+\end{frame}
+
 \section{NS}
 
 \begin{frame}{Constituents of NS: degenerate leptons, baryons and quarks.}
