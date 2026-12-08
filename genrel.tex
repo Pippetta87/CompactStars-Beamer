@@ -2738,7 +2738,7 @@ Il limite $r=R_*$ della materia \'e definito da $P(R_*)=0$ (trascurando atmosfer
             \end{align*}
         \end{column}
     \end{columns}
-    E da equazione di Einstein abbiamo  $\frac{1-f}{r^2}-\frac{2f}{r}\nu'=-8\pi GP$ ed usando definizione di $f(r)$ si ha in termini di $m(r)$ massa gravitazionale $8\pi GP=\frac{2Gm}{r^3}+\frac{2}{r}(1-\frac{2Gm}{r})\nu'$, e invertendo si ha $\nu'=\frac{\frac{Gm}{r^2}+4\pi GrP}{1-2\frac{Gm}{r}}=\frac{G[m(r)+4\pi r^3P(r)]}{r[r-2Gm(r)]}$.
+    E da equazione di Einstein abbiamo  $\frac{1-f}{r^2}-\frac{2f}{r}\nu'=-8\pi GP$ ed usando definizione di $f(r)$ si ha in termini di $m(r)$ massa gravitazionale $8\pi GP=-\frac{2Gm}{r^3}+\frac{2}{r}(1-\frac{2Gm}{r})\nu'$, e invertendo si ha $\nu'=\frac{\frac{Gm}{r^2}+4\pi GrP}{1-2\frac{Gm}{r}}=\frac{G[m(r)+4\pi r^3P(r)]}{r[r-2Gm(r)]}$.
 Il termine $4\pi r^3P$ \'e una correzione gravitazionale relativistica; non compare nella forza newtoniana.
 \end{frame}
 
@@ -2757,28 +2757,27 @@ Sostituendo l'espressione ottenuta dalle equazioni di Einstein:
 \]
 Questa \'e l'equazione \emph{Tolman--Oppenheimer--Volkoff} in unit\'a $c=1$.
 \[
-\frac{dm}{dr}=4\pi r^2\varepsilon,\qquad
-P=P(\varepsilon)
+\frac{dm}{dr}=4\pi r^2\varepsilon,\qquad P=P(\varepsilon)
 \]
 completano il sistema per $P(r)$, $\varepsilon(r)$ e $m(r)$.
         \end{column}
         \begin{column}{0.65\textwidth}
 \textbf{Deduzione della prima equazione.}
-Per il fluido statico $u^\mu=e^{-\nu}\delta^\mu_t$,
-la quadriaccelerazione radiale è
-$a^r=\Gamma^r{}_{tt}(u^t)^2=e^{-2\lambda}\nu'$.
-Con segnatura $(+---)$, $\Delta^{rr}=-e^{-2\lambda}$:
-la componente radiale di Eulero dà
-\[
-(\varepsilon+P)a^r=\Delta^{rr}P'
-\quad\Longrightarrow\quad
-(\varepsilon+P)e^{-2\lambda}\nu'
-=-e^{-2\lambda}P'.
-\]
-Cancellando il fattore geometrico si ottiene
-$P'=-(\varepsilon+P)\nu'$.
-Con $(-+++)$, $h^{rr}$ cambia segno e la proiezione
-di Eulero contiene $-h^{rr}P'$, dando lo stesso risultato.    
+\begin{align*}
+    &T\indices{^{\mu\nu}}=(\epsilon+P)u\indices{^{\mu}}u\indices{^{\nu}}-Pg\indices{^{\mu\nu}},\ T\indices{^{\mu}_{\nu}}=\diag{(\epsilon,-P-P,-P)}\\
+    &(\epsilon+P)a\indices{^{\alpha}}=\Delta\indices{^{\alpha\nu}}\nabla\indices{_{\nu}}P\tag{Euler $(+---)$}\\
+    &(\epsilon+P)a\indices{^{\alpha}}=-h\indices{^{\alpha\nu}}\nabla\indices{_{\nu}}P\tag{Euler $(-+++)$}\\
+    &\Delta\indices{^{\mu\nu}}=g\indices{^{\mu\nu}}u\indices{^{\mu}}u\indices{^{\nu}}\tag{proiettore ortogonale $(+---)$}\\
+    &h\indices{^{\mu\nu}}=g\indices{^{\mu\nu}}-u\indices{^{\mu}}u\indices{^{\nu}}\tag{proiettore ortogonale $(-+++)$}\\
+    &u^\mu=e^{-\nu}\delta^\mu_t\tag{fluido statico}\\
+    &a^r=\Gamma^r{}_{tt}(u^t)^2=e^{-2\lambda}\nu'\tag{4-accel radiale}\\
+    &\Delta^{rr}=-e^{-2\lambda}\tag{$(+---)$}\\
+    &h^{rr}=e^{-2\lambda}\tag{$(-+++)$}\\
+    &(\varepsilon+P)a^r=\Delta^{rr}P'\ \Rightarrow\ (\varepsilon+P)e^{-2\lambda}\nu'=-e^{-2\lambda}P'
+\end{align*}
+Cancellando il fattore geometrico si ottiene $P'=-(\varepsilon+P)\nu'$.
+
+Con $(-+++)$, $h^{rr}$ cambia segno e la proiezione di Eulero contiene $-h^{rr}P'$, dando lo stesso risultato.    
         \end{column}
     \end{columns}
 \end{frame}
@@ -2839,10 +2838,108 @@ $e^{2\nu(R_*)}=1-2GM/(R_*c^2)$ se $t$ \'e normalizzato all'infinito.
 
 \end{frame}
 
+\begin{frame}[t]{Eulero: inerzia relativistica e primo fattore TOV}
+\small\raggedright
+Confronto in una base \textbf{locale ortonormale istantaneamente comovente}:
+$\mathbf a$ e $\boldsymbol\nabla P$ sono misure locali.
+Il risultato fisico vale per entrambe le segnature.
+\[
+\begin{array}{c@{\qquad}c}
+  \text{\textbf{Eulero classica}} & \text{\textbf{Eulero relativistica}}\\[4pt]
+  \boxed{\rho_0\,\mathbf a=-\boldsymbol\nabla P}
+  &\boxed{\dfrac{\varepsilon+P}{c^2}\,\mathbf a=-\boldsymbol\nabla P}
+\end{array}
+\]
+$\rho_0$: densit\'a di massa a riposo; $\varepsilon$: densit\'a di energia
+totale nel riferimento del fluido. Nel limite classico $\mathbf a=D\mathbf v/Dt$.
+
+\begin{itemize}
+    \item Entalpia: $\delta W=F\delta x=PA\delta x=PdV_{tr}$, flusso $(\epsilon+P)dV_{tr}$, $H=E+PV$, $dH=dE+PdV+VdP=\delta Q+VdP$ ($dE=\delta Q-PdV$) quindi a pressione costante, $dP=0$, $dH=\delta Q=dE+PdV$.
+  \item \textbf{Densit\'a inerziale ed entalpia.}
+    Con $\varepsilon=\rho_0c^2+\varepsilon_{\rm int}$ e
+    $w\equiv\varepsilon+P$ densit\'a di entalpia,
+    \[
+      \rho_{\rm in}\equiv\frac{w}{c^2}
+      =\rho_0+\frac{\varepsilon_{\rm int}+P}{c^2}.
+    \]
+  \item \textbf{Primo fattore correttivo della TOV.}
+    \[
+      \frac{\varepsilon+P}{c^2}
+      =\frac{\varepsilon}{c^2}
+       \left(1+\frac{P}{\varepsilon}\right).
+    \]
+    La pressione compare nell'inerzia, oltre a contribuire al campo gravitazionale.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[t]{Da $T^{0i}$ alla densit\'a di quantit\'a di moto}
+\small\raggedright
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+Un osservatore usa una \textbf{base locale ortonormale}, indicata dai cappelli,
+con $x^{\hat 0}=ct$. Il fluido ha velocit\'a $\mathbf v$ rispetto a lui:
+\[
+  u^{\hat\mu}=\gamma(c,\mathbf v),\qquad
+  \gamma=(1-v^2/c^2)^{-1/2}.
+\]
+Le quantit\'a $\varepsilon$ e $P$ sono misurate nel riferimento comovente del fluido.
+Per un fluido perfetto,
+\[
+  T^{\hat\mu\hat\nu}
+  =\frac{\varepsilon+P}{c^2}u^{\hat\mu}u^{\hat\nu}
+   -\sigma P\eta^{\hat\mu\hat\nu},
+  \qquad
+  \sigma=\begin{cases}+1 &(+---),\\-1 &(-+++).\end{cases}
+\]
+Poich\'e $\eta^{\hat0\hat i}=0$, per entrambe le segnature:
+\[
+\begin{gathered}
+  T^{\hat0\hat i}
+    =\frac{\varepsilon+P}{c^2}(\gamma c)(\gamma v^{\hat i})
+      =\frac{\varepsilon+P}{c}\gamma^2v^{\hat i},\\[2pt]
+  \boxed{p_{\rm dens}^{\hat i}=\frac{T^{\hat0\hat i}}{c}
+      =\frac{\varepsilon+P}{c^2}\gamma^2v^{\hat i}.}
+\end{gathered}
+\]
+\begin{itemize}
+  \item $\mathbf p_{\rm dens}$ \`e la quantit\'a di moto per volume dell'osservatore.
+    Il flusso di energia \`e
+    $F_E^{\hat i}=cT^{\hat0\hat i}=c^2p_{\rm dens}^{\hat i}$.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[t]{Moto lento, limite classico e riferimento comovente}
+\small\raggedright
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\begin{itemize}
+  \item \textbf{Moto macroscopico lento.}
+    Se $v\ll c$, allora $\gamma^2\simeq1$ e
+    \[
+      \boxed{\mathbf p_{\rm dens}\simeq
+        \frac{\varepsilon+P}{c^2}\,\mathbf v.}
+    \]
+    Questa ipotesi riguarda il moto del fluido rispetto all'osservatore;
+    il gas pu\`o ancora essere molto caldo e avere $P$ non trascurabile rispetto a $\varepsilon$.
+  \item \textbf{Limite non relativistico completo.}
+    Occorre inoltre $\varepsilon_{\rm int},P\ll\rho_0c^2$:
+    \[
+      \varepsilon\simeq\rho_0c^2,\qquad
+      \frac{\varepsilon+P}{c^2}\simeq\rho_0,\qquad
+      \boxed{\mathbf p_{\rm dens}\simeq\rho_0\mathbf v.}
+    \]
+    Eulero torna alla forma classica e $1+P/\varepsilon\simeq1$.
+    Il gradiente $\boldsymbol\nabla P$ pu\`o comunque essere essenziale per il sostegno della stella.
+  \item \textbf{Riferimento comovente.}
+    Per $\mathbf v=0$ si ha $T^{\hat0\hat i}=0$ e $\mathbf p_{\rm dens}=0$,
+    mentre $\rho_{\rm in}=(\varepsilon+P)/c^2$ resta non nulla.
+    L'inerzia misura la risposta a un'accelerazione; la quantit\'a di moto dipende dal moto rispetto all'osservatore.
+\end{itemize}
+\end{frame}
+
 \subsection{Baryon number, massa propria e massa gravitazionale}\linkdest{baryonpropergrav}
 
 \begin{frame}[t]{Volume proprio dentro una stella TOV}\small\raggedright
-
 Su una ipersuperficie $t=\mathrm{cost}$:
 \[
 dl^2=e^{2\lambda}dr^2+r^2d\Omega^2.
@@ -2853,13 +2950,61 @@ dV_{\rm prop}=e^\lambda r^2\sin\theta\,dr\,d\theta\,d\phi
 =\frac{4\pi r^2dr}{\sqrt{1-2Gm(r)/(rc^2)}}.
 \]
 Il volume proprio \emph{non} coincide con il volume euclideo coordinato $4\pi r^2dr$.
-\medskip
 Questa differenza \'e centrale per distinguere massa gravitazionale, propria e barionica.
+\end{frame}
 
+\begin{frame}[t]{Volume proprio TOV: dalla metrica al volume}
+\small\raggedright
+\setlength{\abovedisplayskip}{.6ex}
+\setlength{\belowdisplayskip}{.6ex}
+\setlength{\abovedisplayshortskip}{.4ex}
+\setlength{\belowdisplayshortskip}{.4ex}
+Su $t=\mathrm{cost}$, la metrica spaziale positiva si scrive
+\[
+dl^2=e^{2\lambda}dr^2+r^2d\Omega^2,
+\qquad d\Omega^2=d\theta^2+\sin^2\theta\,d\phi^2.
+\]
+
+\textbf{1. Una coordinata alla volta; poi la radice positiva.}
+\[
+\begin{array}{c@{\qquad}c@{\qquad}c}
+d\theta=d\phi=0 & dr=d\phi=0 & dr=d\theta=0\\[2pt]
+d\ell_r^2=e^{2\lambda}dr^2 &
+d\ell_\theta^2=r^2d\theta^2 &
+d\ell_\phi^2=r^2\sin^2\theta\,d\phi^2\\[2pt]
+d\ell_r=e^\lambda dr &
+d\ell_\theta=r\,d\theta &
+d\ell_\phi=r\sin\theta\,d\phi
+\end{array}
+\]
+\textbf{2. Volume: prodotto dei tre lati ortogonali.}
+\[
+\boxed{dV_{\rm prop}
+=d\ell_r\,d\ell_\theta\,d\ell_\phi
+=e^\lambda r^2\sin\theta\,dr\,d\theta\,d\phi.}
+\]
+\textbf{3. Passare dal volumetto al guscio completo.}
+Usiamo la misura di angolo solido $d\Omega=\sin\theta\,d\theta\,d\phi$:
+\[
+dV_{\rm prop}=e^\lambda r^2\,dr\,d\Omega,
+\qquad
+\int_{\mathbb S^2}d\Omega
+=\int_0^{2\pi}d\phi\int_0^\pi\sin\theta\,d\theta=4\pi.
+\]
+Usando $e^{-2\lambda}=1-2Gm(r)/(rc^2)$ si ottiene
+\[
+\boxed{dV_{\rm guscio}
+=\underbrace{4\pi r^2}_{\text{area della sfera}}\,
+\underbrace{e^\lambda dr}_{\text{spessore proprio}}
+=\frac{4\pi r^2\,dr}{\sqrt{1-2Gm(r)/(rc^2)}}.}
+\]
+\textbf{Analogia euclidea:} per $\lambda=0$ si ritrovano
+$dV_{\rm guscio}=4\pi r^2dr$ e $V(R)=4\pi R^3/3$.
 \end{frame}
 
 \begin{frame}[t]{Tre masse per una stella statica}\small\raggedright
-
+\begin{columns}[T]
+    \begin{column}{0.4\textwidth}
 \[
 \begin{aligned}
 M_G&=\frac{4\pi}{c^2}\int_0^{R_*}\varepsilon(r)r^2dr,\\
@@ -2869,39 +3014,99 @@ M_B&=4\pi m_b\int_0^{R_*}
 \frac{n_B(r)r^2}{\sqrt{1-2Gm(r)/(rc^2)}}\,dr.
 \end{aligned}
 \]
+    \end{column}
+    \begin{column}{0.6\textwidth}
 \begin{itemize}
-\item $M_G$: massa che determina la geometria Schwarzschild esterna.
-\item $M_P$: integrale dell'energia \emph{locale} sul volume proprio.
-\item $M_B=m_bN_B$: numero totale di barioni per massa di riferimento.
+\item \textbf{Massa propria: origine del denominatore.}
+Si integra l'energia locale sul volume proprio e si divide per $c^2$:
+$M_P=c^{-2}\int\varepsilon\,dV_{\rm prop}$.
+Per un guscio sferico, $dV_{\rm guscio}=4\pi r^2e^\lambda dr$,
+con $e^\lambda=[1-2Gm(r)/(rc^2)]^{-1/2}$. Pertanto $M_P=\frac{4\pi}{c^2}\int_0^{R_*}\frac{\varepsilon(r)\,r^2}{\sqrt{1-\dfrac{2Gm(r)}{rc^2}}}\,dr$.
+Il denominatore converte lo spessore coordinato $dr$
+nello spessore proprio $d\ell_r=e^\lambda dr$.
 \end{itemize}
+    \end{column}
+\end{columns}
+\begin{itemize}
+\item \textbf{Massa gravitazionale: equazione di Einstein.}
+La componente temporale delle equazioni di Einstein fornisce
+$m'(r)=4\pi r^2\varepsilon(r)/c^2$. Con $m(0)=0$: $M_G=m(R_*)=\frac{4\pi}{c^2}\int_0^{R_*}\varepsilon(r)\,r^2\,dr$.
+$M_G$ determina la geometria di Schwarzschild esterna;
+$M_P$ somma invece le energie locali sul volume proprio.
+Queste due definizioni conducono a integrali diversi.
+\item \textbf{Massa barionica: conteggio dei barioni.}
+La densit\'a $n_B(r)$ conta i barioni per unit\'a di volume
+proprio nel riferimento comovente. Pertanto
+\[
+N_B=\int n_B\,dV_{\rm prop},
+\qquad
+\boxed{
+M_B=m_bN_B
+=4\pi m_b\int_0^{R_*}
+\frac{n_B(r)\,r^2}{\sqrt{1-2Gm(r)/(rc^2)}}\,dr.
+}
+\]
+Il denominatore proviene dal volume proprio, come per $M_P$.
+Qui si integra un numero di particelle e lo si moltiplica
+per una massa di riferimento fissa $m_b$ per barione:
+non occorre dividere per $c^2$.
+$M_B$ misura quindi il contenuto barionico della stella;
+$M_G$ tiene conto anche dei contributi energetici e del
+legame gravitazionale.\end{itemize}
 Per energia positiva, $M_P\geq M_G$; $M_B$ \'e convenzione-dipendente attraverso $m_b$.
-
 \end{frame}
 
-\begin{frame}[t]{Perch\'e l'EOS chiude le TOV?}\small\raggedright
-
+\begin{frame}[t]{Perch\'e l'EOS chiude le TOV?}
+\small\raggedright
 Il sistema
 \[
 \frac{dm}{dr}=4\pi r^2\varepsilon,\qquad
 \frac{dP}{dr}=-\frac{G(\varepsilon+P)(m+4\pi r^3P)}{r(r-2Gm)}
 \]
 (dove $c=1$) \'e chiuso da $P=P(\varepsilon)$.
-\medskip
 La struttura $M(R)$ non richiede esplicitamente la composizione microscopica, ma composizioni diverse possono determinare EOS differenti.
-\medskip
 Se vogliamo calcolare \emph{anche} la massa barionica, serve $n_B(P)$ oppure la termodinamica coerente:
 \[
 d\varepsilon=\mu_Bdn_B,\qquad \varepsilon+P=\mu_Bn_B
 \ \Longrightarrow\ \frac{dn_B}{n_B}=\frac{d\varepsilon}{\varepsilon+P}.
 \]
 Serve inoltre una condizione di normalizzazione per $n_B$.
+\begin{itemize}
+\item \textbf{Origine delle TOV e ruolo dell'EOS ($c=1$).}
+La componente temporale di Einstein fornisce $m'=4\pi r^2\varepsilon$.
+L'equilibrio di Eulero, ricavato da $\nabla_\mu T^{\mu\nu}=0$,
+fornisce $P'=-(\varepsilon+P)\nu'$; la componente radiale
+di Einstein determina
+\[
+\nu'=\frac{G[m+4\pi r^3P]}{r(r-2Gm)}.
+\]
+Sostituendo si ottiene l'equazione TOV per $P'$.
+Le due equazioni differenziali contengono tre funzioni incognite:
+$m(r)$, $P(r)$ e $\varepsilon(r)$.
+L'EOS $P=P(\varepsilon)$ fornisce la relazione aggiuntiva
+che chiude il sistema.
 
+\item \textbf{Relazioni termodinamiche e massa barionica.}
+Per materia a $T=0$, in equilibrio e descritta dalla sola
+densit\`a barionica $n_B$, il primo principio fornisce
+$d\varepsilon=\mu_B\,dn_B$.
+L'estensivit\`a dell'energia, tramite
+$E=TS-PV+\mu_BN_B$, fornisce
+$\varepsilon+P=\mu_Bn_B$.
+Eliminando il potenziale chimico:
+\[
+\frac{dn_B}{n_B}=\frac{d\varepsilon}{\varepsilon+P}.
+\]
+Questa relazione permette di ricostruire $n_B$ dall'EOS,
+fissando un valore di riferimento per la normalizzazione.
+La funzione $n_B(r)$ serve poi per calcolare
+$M_B=m_b\int n_B\,dV_{\rm prop}$.
+\end{itemize}
 \end{frame}
 
 \subsection{Soluzione incomprimibile e limite di Buchdahl}\linkdest{Buchdahllimit}
 
 \begin{frame}[t]{Stella a densit\'a di energia costante}\small\raggedright
-
 Come esercizio analitico, scegliamo $\varepsilon(r)=\varepsilon_*$ per $0\leq r\leq R_*$ (con $G=c=1$).
 \[
 m(r)=\frac{4\pi}{3}\varepsilon_*r^3,
@@ -2919,11 +3124,90 @@ La soluzione interna di Schwarzschild per la pressione \'e
 \frac{A(r)-A_*}{3A_*-A(r)}.}
 \]
 \'e un modello matematico utile per derivare un limite di compattezza; una EOS rigorosamente incomprimibile ha velocit\'a del suono formalmente infinita e non \'e fisicamente causale.
+\end{frame}
 
+\begin{frame}[t]{Stella a densit\`a costante: derivazione}
+\footnotesize\raggedright
+$\varepsilon(r)=\varepsilon_*=\mathrm{cost}$ per $0\leq r\leq R_*$;
+$m(0)=0$, $P(R_*)=0$; $G,c$ espliciti.
+\begin{columns}[T,onlytextwidth]
+\begin{column}{.49\textwidth}
+\textbf{1. Integrare la massa ($M=m(R_*)$).}
+\[
+\begin{aligned}
+m'&=4\pi r^2\varepsilon_* /c^2,\\
+m(r)&=4\pi\varepsilon_*r^3/(3c^2),\\
+M&=4\pi\varepsilon_*R_*^3/(3c^2),
+\quad m=M(r/R_*)^3.
+\end{aligned}
+\]
+\textbf{2. Esprimere la geometria con $A(r)$.}
+\[
+\begin{aligned}
+e^{-2\lambda}&=1-2Gm(r)/(rc^2)=1-\alpha r^2,\\
+\alpha&\equiv 2GM/(R_*^3c^2)
+=8\pi G\varepsilon_* /(3c^4),\\
+A(r)&\equiv e^{-\lambda(r)}=\sqrt{1-\alpha r^2},\\
+A_*&\equiv A(R_*)=\sqrt{1-2GM/(R_*c^2)}.
+\end{aligned}
+\]
+\textbf{3. Sostituire $m(r)$ nella TOV.}
+\[
+m+\frac{4\pi r^3P}{c^2}
+=\frac{4\pi r^3}{3c^2}(\varepsilon_*+3P),
+\]
+quindi
+\[
+\boxed{P'=-\frac{4\pi G}{3c^4}
+\frac{r(\varepsilon_*+P)(\varepsilon_*+3P)}
+{1-\alpha r^2}.}
+\]
+\end{column}
+\begin{column}{.49\textwidth}
+\textbf{4. Separare le variabili e integrare.}
+\[
+\frac{A'}{A}=-\frac{\alpha r}{1-\alpha r^2},
+\qquad \frac{\alpha}{2\varepsilon_*}
+=\frac{4\pi G}{3c^4}.
+\]
+La TOV diventa
+\[
+\frac{dP}{(\varepsilon_*+P)(\varepsilon_*+3P)}
+=\frac{1}{2\varepsilon_*}\frac{dA}{A}.
+\]
+Le frazioni parziali danno
+\[
+\frac{2\varepsilon_*}{(\varepsilon_*+P)(\varepsilon_*+3P)}
+=\frac{3}{\varepsilon_*+3P}
+-\frac{1}{\varepsilon_*+P}.
+\]
+Integrando dalla superficie ($P=0$, $A=A_*$):
+\[
+\ln\frac{\varepsilon_*+3P}{\varepsilon_*+P}
+=\ln\frac{A(r)}{A_*}.
+\]
+\textbf{5. Esponenziare e isolare la pressione.}
+\[
+A_*(\varepsilon_*+3P)=A(r)(\varepsilon_*+P)
+\]
+\[
+\boxed{P(r)=\varepsilon_*
+\frac{A(r)-A_*}{3A_*-A(r)}}.
+\]
+\end{column}
+\end{columns}
+\[
+A(0)=1:\quad P_c=\varepsilon_*\frac{1-A_*}{3A_*-1},
+\qquad P_c\ \text{finita e positiva}
+\ \Rightarrow\ 3A_*>1
+\ \Rightarrow\ \frac{2GM}{R_*c^2}<\frac89.
+\]
+\textbf{EOS incomprimibile:}
+$d\varepsilon/dP=0\Rightarrow c_s^2=c^2\,dP/d\varepsilon\to\infty$.
+Il modello serve come riferimento analitico.
 \end{frame}
 
 \begin{frame}[t]{Pressione centrale e limite di Buchdahl}\small\raggedright
-
 Ponendo $r=0$, $A(0)=1$:
 \[
 P_c=\varepsilon_*\frac{1-A_*}{3A_*-1},
@@ -2940,11 +3224,15 @@ Quindi
 \qquad \boxed{\frac{GM}{R_*c^2}<\frac49.}
 \]
 Sotto le ipotesi di Buchdahl (stella sferica statica, pressione isotropa, densit\'a non crescente verso l'esterno, e altre regolarita'), questo limite non dipende dall'EOS incomprimibile specifica.
+Definendo il raggio di Schwarzschild associato alla massa gravitazionale totale M, $R_s\equiv\frac{2GM}{c^2}$, il limite di Buchdahl diventa $\frac{2GM}{R_*c^2}<\frac89$ quindi $R_*>\frac98R_s=1.125\,R_s$.
+Quindi il valore limite del raggio stellare \'e il $112.5\%$ di $R_s$. Qui $R_*$ \'e il raggio areale, definito dall’area della superficie $4\pi R_*^2$. Caso canonico nel bulk: verifica - chiarire dp/dn
+Nel frame consideriamo una sola specie a $T=0$: $P(n)=n\frac{d\varepsilon}{dn}-\varepsilon(n)$, $\mu(n)=\frac{d\varepsilon}{dn}$. Derivando rispetto a n, applichiamo la regola del prodotto: $\frac{dP}{dn}=\frac{d}{dn}\left(n\frac{d\varepsilon}{dn}\right)-\frac{d\varepsilon}{dn}=\underbrace{\frac{d\varepsilon}{dn}}_{\text{derivata di }n}+n\frac{d^2\varepsilon}{dn^2}-\frac{d\varepsilon}{dn}=\boxed{n\frac{d^2\varepsilon}{dn^2}=n\frac{d\mu}{dn}}$.
+Puoi anche partire da $P=n\mu-\varepsilon$, usando $d\varepsilon=\mu\,dn$: $dP=\mu\,dn+n\,d\mu-d\varepsilon=\mu\,dn+n\,d\mu-\mu\,dn=\boxed{n\,d\mu}$.
 
+Il risultato vale anche con interazioni, purch\'e $\varepsilon(n)$ sia differenziabile e termodinamicamente coerente.
 \end{frame}
 
 \begin{frame}[t]{Pressione, causalit\'a e cautele sul modello incomprimibile}\small\raggedright
-
 \begin{itemize}
 \item \emph{Dominant energy condition} per il fluido isotropo: tipicamente $|P|\leq\varepsilon$; \'e diversa dal requisito di causalit\'a idrodinamica.
 \item Velocit\'a del suono: $c_s^2=dP/d\varepsilon$. Per una densit\'a uniforme indipendente dalla pressione, $d\varepsilon/dP=0$ e formalmente $c_s\to\infty$.
@@ -2953,13 +3241,11 @@ Sotto le ipotesi di Buchdahl (stella sferica statica, pressione isotropa, densit
 \end{itemize}
 \medskip
 \textbf{Correzione concettuale al testo:} $P\leq\varepsilon$ non \'e equivalente a $c_s\leq c$.
-
 \end{frame}
 
 \section{Controlli, errori corretti e collegamenti}\subsection{Verifiche analitiche}
 
 \begin{frame}[t]{Buchdahl e condizione addizionale sulla pressione}\small\raggedright
-
 La pressione centrale della soluzione incomprimibile \'e
 \[
 \frac{P_c}{\varepsilon_*}=\frac{1-s}{3s-1},
@@ -2978,11 +3264,9 @@ Pertanto
 \quad\Longrightarrow\quad \mathcal C\leq\frac38.
 \]
 Questo \'e un limite addizionale nell'esempio incomprimibile; $P\leq\varepsilon$ \'e una condizione energetica, non prova la causalit\'a $dP/d\varepsilon\leq1$.
-
 \end{frame}
 
 \begin{frame}[t]{Controlli di coerenza da ripetere nei calcoli}\small\raggedright
-
 \begin{enumerate}
 \item \textbf{Segnatura:} con $+---$, $u^\mu u_\mu=+1$, $T^{\mu\nu}=(\varepsilon+P)uu-Pg^{\mu\nu}$.
 \item \textbf{Ricci:} dichiarare il segno di $[\nabla_\mu,\nabla_\nu]$ prima di confrontare componenti fra libri.
@@ -2992,7 +3276,6 @@ Questo \'e un limite addizionale nell'esempio incomprimibile; $P\leq\varepsilon$
 \item \textbf{TOV:} $P'<0$ per $\varepsilon,P>0$ e $r>2Gm$.
 \item \textbf{Termodinamica:} $\varepsilon, P$ sono misure comoventi; non confondere $T^{tt}$ con $\varepsilon$.
 \end{enumerate}
-
 \end{frame}
 
 \begin{frame}[t]{Correzioni al file iniziale: errori formali}\small\raggedright

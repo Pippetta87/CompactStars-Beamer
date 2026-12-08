@@ -1,4 +1,64 @@
 %! TEX root = main.tex
+\subsection{TOV}
+
+\begin{frame}[t]{TOV: separazione delle correzioni relativistiche}\small\raggedright
+    Con $c=1$ e $(+---)$, metrica $ds^2=\exp{2\nu(r)}dt^2-\exp{2\lambda}dr^2-r^2d\Omega^2$, fluido statico $u\indices{^{\mu}}=(\exp{-\nu},0,0,0)$: componente radiale 4-accel. $a\indices{^{\mu}}=u\indices{^{\alpha}}\nabla\indices{_{\alpha}}u\indices{^{\mu}}=\TDy{\tau}{u\indices{^{\mu}}}+\Gamma\indices{^{\mu}_{\alpha\beta}}u\indices{^{\alpha}}u\indices{^{\beta}}$ \'e $a\indices{^r}=\Gamma\indices{^r_{tt}}(u\indices{^t})^2=\exp{-2\lambda}\nu'$. La componente radiale di Eulero, ricavata proiettando $\nabla_\mu T^{\mu\nu}=0$ ortogonalmente a $u^\mu$, è $(\varepsilon+P)a^r=\Delta^{rr}P'$, poich\'e $\Delta^{rr}=g^{rr}=-e^{-2\lambda}$: $(\varepsilon+P)e^{-2\lambda}\nu'=-e^{-2\lambda}P'$ cio\'e $P'=-(\varepsilon+P)\nu'$. L’equazione di Einstein radiale determina poi: $\nu'=\frac{Gm}{c^2r^2}\left(1+\frac{4\pi r^3P}{mc^2}\right)\left(1-\frac{2Gm}{rc^2}\right)^{-1}$. La TOV si pu\'o fattorizzare:
+\[
+\frac{dP}{dr}=-\frac{Gm\varepsilon}{r^2}
+\left(1+\frac{P}{\varepsilon}\right)
+\left(1+\frac{4\pi r^3P}{m}\right)
+\left(1-\frac{2Gm}{r}\right)^{-1}.
+\]
+\begin{enumerate}
+    \item \(\displaystyle-\frac{Gm}{r^2}\frac{\varepsilon}{c^2}\): Attrazione dovuta alla massa interna, applicata alla densità equivalente \(\varepsilon/c^2\). Il termine con \(m\) emerge dall’Einstein radiale; Einstein temporale determina \(m'=4\pi r^2\varepsilon/c^2\).
+    \item $1+P/\varepsilon$: inerzia relativistica e contributo della pressione all'entalpia. Da Eulero $\nabla\indices{_{\mu}}T\indices{^{\mu\nu}}=0$: la densit\'a inerziale \'e $\epsilon+P$. Eulero: \(P'=-(\varepsilon+P)\nu'\).
+    \item $1+4\pi r^3P/m$: la pressione contribuisce come sorgente gravitazionale. Einstein radiale: $G\indices{^r_r}=-8\pi GP$, poich\'e $T^r_r=-P$ con $(+---)$.
+    \item $(1-2Gm/r)^{-1}$: correzione della geometria spaziale. Divisione per $\exp{-2\lambda}$ dell'equazione radiale: correzione geometria radiale. Einstein temporale fissa \(e^{-2\lambda}=1-2Gm/(rc^2)\); risolvendo l’equazione radiale per \(\nu'\), si divide per questo fattore.
+\end{enumerate}
+Nel limite $P\ll\varepsilon$ e $2Gm/r\ll1$: $\frac{dP}{dr}\simeq-\frac{Gm\varepsilon}{r^2}$, che, con $\varepsilon\simeq\rho c^2$ e $c$ ripristinato, diventa $dP/dr=-Gm\rho/r^2$.
+\end{frame}
+
+\subsection{$\beta$-equilibrio}
+
+\begin{frame}[t]{Reazione chimica: condizione generale}
+    \small
+    \begin{columns}[T]
+        \begin{column}{0.5\textwidth}
+            \begin{align*}
+                &\sum_i\nu_i A_i=0\tag{$\nu_i>0$ prodotti}\\
+                &dN_i=\nu_i\,d\xi\tag{$\xi_i>0$ avanzamento}\\
+                &dF=\sum_i\mu_i dN_i=\left(\sum_i\nu_i\mu_i\right)d\xi\tag{$T,V$ fissati}\\
+                &\sum_i\nu_i\mu_i=0\tag{equilibrio chimico}
+            \end{align*}
+        \end{column}
+        \begin{column}{0.5\textwidth}
+            Equilibrio beta
+            \begin{align*}
+                &p+e^-\ \rightleftharpoons\ n+\nu_e\tag{\Pelectron-capture}\\
+                &\Rightarrow\mu_p+\mu_e=\mu_n+\mu_{\nu_e}\\
+                &n\rightleftharpoons p+e^-+\bar\nu_e\tag{decadimento \Pneutron}\\
+                &\Rightarrow\mu_n=\mu_p+\mu_e+\mu_{\bar\nu_e}\\
+                &\Rightarrow\mu_{\bar\nu_e}=-\mu_{\nu_e}
+      \end{align*}
+        \end{column}
+    \end{columns}
+Per neutrini liberi che sfuggono da una stella fredda,
+\[
+\boxed{\mu_{\nu_e}=0\quad\Longrightarrow\quad\mu_n=\mu_p+\mu_e.}
+\]
+Per particella/antiparticella $\mu_{\bar i}=-\mu_i$ quando il potenziale e associato alle corrispondenti cariche.
+\end{frame}
+
+\begin{frame}[t]{Tre masse per una stella statica}\small\raggedright
+\begin{itemize}
+\item Massa propria: origine del denominatore. Si integra l'energia locale sul volume proprio e si divide per $c^2$:
+$M_P=c^{-2}\int\varepsilon\,dV_{\rm prop}$. Per un guscio sferico, $dV_{\rm guscio}=4\pi r^2e^\lambda dr$, con $e^\lambda=[1-2Gm(r)/(rc^2)]^{-1/2}$. Pertanto $M_P=\frac{4\pi}{c^2}\int_0^{R_*}\frac{\varepsilon(r)\,r^2}{\sqrt{1-\dfrac{2Gm(r)}{rc^2}}}\,dr$.
+Il denominatore converte lo spessore coordinato $dr$
+nello spessore proprio $d\ell_r=e^\lambda dr$.
+\item Massa gravitazionale: equazione di Einstein. La componente temporale delle equazioni di Einstein fornisce $m'(r)=4\pi r^2\varepsilon(r)/c^2$. Con $m(0)=0$: $M_G=m(R_*)=\frac{4\pi}{c^2}\int_0^{R_*}\varepsilon(r)\,r^2\,dr$. $M_G$ determina la geometria di Schwarzschild esterna;
+\item Massa barionica: conteggio dei barioni. La densit\'a $n_B(r)$ conta i barioni per unit\'a di volume proprio nel riferimento comovente. Pertanto $N_B=\int n_B\,dV_{\rm prop}$, $M_B=m_bN_B=4\pi m_b\int_0^{R_*}\frac{n_B(r)\,r^2}{\sqrt{1-2Gm(r)/(rc^2)}}\,dr$.
+\end{itemize}
+\end{frame}
 
 \subsection{Stelle compatte: NS and WD}
 
