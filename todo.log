@@ -1,3 +1,13 @@
+ Estensione termica consistente: una famiglia di isentrope
+Ora ricaviamo T derivando questa espressione rispetto a \sigma:
+\begin{aligned}
+T(n,\sigma)
+&=\left(\frac{\partial e}{\partial\sigma}\right)_n\\
+&=C'(\sigma)+
+\frac{K'(\sigma)}{\Gamma-1}n^{\Gamma-1}.
+\end{aligned}
+Gli apici significano d/d\sigma. Poiché n è fissata e \Gamma è costante, il fattore n^{\Gamma-1}/(\Gamma-1) resta identico.
+
 Aggiungere "interazioni-coulombiane-nucleari-20261204" nella ss "-Interazioni: energia libera e consistenza"
 Aggiungere "partizione-interazioni-classico-quantistico-20261204.tex": approfondimento fisica statistica interazione
 
