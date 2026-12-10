@@ -102,7 +102,18 @@ $m_b$ \'e una massa di riferimento fissa per barione.
     <++>
 \end{frame}
 
-\subsection{$\beta$-equilibrio}
+\begin{frame}[t]{Tre masse per una stella statica}\small\raggedright
+\begin{itemize}
+\item Massa propria: origine del denominatore. Si integra l'energia locale sul volume proprio e si divide per $c^2$:
+$M_P=c^{-2}\int\varepsilon\,dV_{\rm prop}$. Per un guscio sferico, $dV_{\rm guscio}=4\pi r^2e^\lambda dr$, con $e^\lambda=[1-2Gm(r)/(rc^2)]^{-1/2}$. Pertanto $M_P=\frac{4\pi}{c^2}\int_0^{R_*}\frac{\varepsilon(r)\,r^2}{\sqrt{1-\dfrac{2Gm(r)}{rc^2}}}\,dr$.
+Il denominatore converte lo spessore coordinato $dr$
+nello spessore proprio $d\ell_r=e^\lambda dr$.
+\item Massa gravitazionale: equazione di Einstein. La componente temporale delle equazioni di Einstein fornisce $m'(r)=4\pi r^2\varepsilon(r)/c^2$. Con $m(0)=0$: $M_G=m(R_*)=\frac{4\pi}{c^2}\int_0^{R_*}\varepsilon(r)\,r^2\,dr$. $M_G$ determina la geometria di Schwarzschild esterna;
+\item Massa barionica: conteggio dei barioni. La densit\'a $n_B(r)$ conta i barioni per unit\'a di volume proprio nel riferimento comovente. Pertanto $N_B=\int n_B\,dV_{\rm prop}$, $M_B=m_bN_B=4\pi m_b\int_0^{R_*}\frac{n_B(r)\,r^2}{\sqrt{1-2Gm(r)/(rc^2)}}\,dr$.
+\end{itemize}
+\end{frame}
+
+\subsection{Reazioni in equilibrio}
 
 \begin{frame}[t]{Reazione chimica: condizione generale}
     \small
@@ -133,20 +144,87 @@ Per neutrini liberi che sfuggono da una stella fredda,
 Per particella/antiparticella $\mu_{\bar i}=-\mu_i$ quando il potenziale e associato alle corrispondenti cariche.
 \end{frame}
 
-\begin{frame}[t]{Tre masse per una stella statica}\small\raggedright
+
+\begin{frame}[t]{Potenziali chimici delle cariche conservate}
+\small
+\begin{columns}[T]
+    \begin{column}{0.65\textwidth}
+Quando reazioni rapide conservano $B,Q,L$: $\mu_i=B_i\mu_B+Q_i\mu_Q+L_i\mu_L$. In stella fredda trasparente ai neutrini: $\mu_L=0$ (in questo modello); ne segue $\mu_e=-\mu_Q$, \emph{non} $\mu_e=0$. In proto-stelle con neutrini intrappolati si tiene conto delle frazioni leptoniche conservate sui tempi dinamici. Per $P=P(T,\mu_B,\mu_Q,\mu_L)$: $n_Q=\left.\frac{\partial P}{\partial\mu_Q}\right|_{T,\mu_B,\mu_L}=\sum_iQ_i n_i$. Neutralit\'a bulk: $n_Q=0$.
+\end{column}
+    \begin{column}{0.35\textwidth}
+\[
+\begin{array}{c|ccc|c}
+ i&B_i&Q_i&L_i&\mu_i\\\hline
+ n&1&0&0&\mu_B\\
+ p&1&1&0&\mu_B+\mu_Q\\
+ e^-&0&-1&1&-\mu_Q+\mu_L\\
+ \nu_e&0&0&1&\mu_L
+\end{array}
+\]
+    \end{column}
+\end{columns}
+Miscela $n,p,e^-$: $n_Q=n_p-n_e=0$. La soluzione per $\mu_Q$ dipende dall'EOS: con  interazioni, $n_i$ e campi medi sono interdipendenti. Si impongono simultaneamente neutralit\'a, equilibri chimici ed equazioni del modello microscopico. Ipotesi conservazione numeri quantici indipendenti:
 \begin{itemize}
-\item Massa propria: origine del denominatore. Si integra l'energia locale sul volume proprio e si divide per $c^2$:
-$M_P=c^{-2}\int\varepsilon\,dV_{\rm prop}$. Per un guscio sferico, $dV_{\rm guscio}=4\pi r^2e^\lambda dr$, con $e^\lambda=[1-2Gm(r)/(rc^2)]^{-1/2}$. Pertanto $M_P=\frac{4\pi}{c^2}\int_0^{R_*}\frac{\varepsilon(r)\,r^2}{\sqrt{1-\dfrac{2Gm(r)}{rc^2}}}\,dr$.
-Il denominatore converte lo spessore coordinato $dr$
-nello spessore proprio $d\ell_r=e^\lambda dr$.
-\item Massa gravitazionale: equazione di Einstein. La componente temporale delle equazioni di Einstein fornisce $m'(r)=4\pi r^2\varepsilon(r)/c^2$. Con $m(0)=0$: $M_G=m(R_*)=\frac{4\pi}{c^2}\int_0^{R_*}\varepsilon(r)\,r^2\,dr$. $M_G$ determina la geometria di Schwarzschild esterna;
-\item Massa barionica: conteggio dei barioni. La densit\'a $n_B(r)$ conta i barioni per unit\'a di volume proprio nel riferimento comovente. Pertanto $N_B=\int n_B\,dV_{\rm prop}$, $M_B=m_bN_B=4\pi m_b\int_0^{R_*}\frac{n_B(r)\,r^2}{\sqrt{1-2Gm(r)/(rc^2)}}\,dr$.
+\item \textbf{Descrizione termodinamica e cariche conservate.}
+Assumiamo equilibrio termodinamico locale, con $F=F(T,V,\{N_i\})$ e $\mu_i=\left(\frac{\partial F}{\partial N_i}\right)_{T,V,N_{j\ne i}}$. Cariche additive $B=\sum_i B_iN_i$, $Q=\sum_i Q_iN_i$, $L=\sum_i L_iN_i$ sono l'insieme completo dei vincoli indipendenti sulla composizione, sulla scala temporale considerata. $Q_i$ carica elettrica in unit\'a di $e$.
+\item \textbf{Equilibrio chimico della composizione.} Le reazioni cambiano li $N_i$, conservando $B,Q,L$, e devono aver raggiunto l'equilibrio chimico: $\sum_i \nu_i\mu_i=0$ per ogni reazione, con $\nu_i$ coefficienti stechiometrici con segno. La sola conservazione di $B,Q,L$ non basta: eventuali composizioni congelate introducono ulteriori vincoli.
+\item \textbf{Derivazione mediante moltiplicatori di Lagrange.} Minimizziamo $F$ a $T,V,B,Q,L$ fissati. Introducendo i moltiplicatori $\mu_B,\mu_Q,\mu_L$: $\frac{\partial}{\partial N_i}\left(F-\mu_B B-\mu_Q Q-\mu_L L\right)=0$. $\partial B/\partial N_i=B_i$, e analogamente per $Q,L$: $\mu_i-B_i\mu_B-Q_i\mu_Q-L_i\mu_L=0$, da cui $\mu_i=B_i\mu_B+Q_i\mu_Q+L_i\mu_L$. La derivazione vale anche a temperatura finita e con interazioni.
+\item \textbf{La scelta dei vincoli dipende dal modello.} Se $L_e,L_\mu$ sono conservati separatamente, servono distinti potenziali leptonici; se la stranezza \'e conservata, si aggiunge $S_i\mu_S$. Nel modello $n,p,e^-,\nu_e$, invece, $L=L_e$ e $\mu_{\nu_e}=\mu_L$. Con neutrini intrappolati, il contenuto leptonico vincolato determina $\mu_L$. Nell'approssimazione di stella fredda trasparente ai neutrini in equilibrio beta si pone $\mu_{\nu_e}=\mu_L=0$, mentre $\mu_e=-\mu_Q$ pu\'o restare diverso da zero. Per ricordare formula potenziale chimico: $\mu=\frac{d\varepsilon}{dn}=\frac{d\varepsilon/dk_F}{dn/dk_F}=\sqrt{k_F^2+m^2}$.
 \end{itemize}
 \end{frame}
 
-\subsection{}<++>
+\subsection{npe}
 
-\subsection{Stelle compatte: NS and WD}
+\begin{frame}[t]{npe in equilibrio}
+\small
+\begin{block}{Modello npe}
+Assumiamo $T=0$, neutrini liberi e gas ideale per ciascuna specie: $\mu_n=\mu_p+\mu_e,\qquad n_p=n_e,\qquad n_B=n_n+n_p$. Per fermioni di spin $1/2$: $n_i=\frac{k_{F,i}^3}{3\pi^2}$, $\mu_i=\sqrt{k_{F,i}^2+m_i^2}$. La neutralit\'a implica $k_{F,p}=k_{F,e}$, ma i potenziali chimici restano diversi perch\'e $m_p\ne m_e$.
+\[
+\sqrt{k_{F,n}^2+m_n^2}=\sqrt{k_{F,p}^2+m_p^2} +\sqrt{k_{F,e}^2+m_e^2}.
+\]
+Il modello e didattico: non incorpora il legame nucleare ne le interazioni in materia densa.
+\end{block}
+\begin{block}{Soglia di neutronizzazione nel gas libero}
+Prima della comparsa dei neutroni, $k_{F,n}=0$ e $k_{F,e}=k_{F,p}\equiv k_F$:
+\[
+\sqrt{k_F^2+m_e^2}+\sqrt{k_F^2+m_p^2}=m_n.
+\]
+Dato che $k_F\ll m_p$ alla soglia,
+\[
+\sqrt{k_F^2+m_p^2}\simeq m_p,
+\qquad
+k_{F,c}\simeq\sqrt{(m_n-m_p)^2-m_e^2}.
+\]
+La densit\'a critica (per elettroni o protoni) e
+\[
+\boxed{n_c\simeq\frac{[(m_n-m_p)^2-m_e^2]^{3/2}}{3\pi^2(\hbar c)^3}.}
+\]
+$m_n-m_p\simeq1.293\,\mathrm{MeV}$; $m_p\simeq938.272\,\mathrm{MeV}$.
+\end{block}
+\end{frame}
+
+\begin{frame}{Sistema npe reale: Crosta NS}
+\small
+Perch\'e la materia reale forma nuclei?
+Nel gas libero si trascura il guadagno di energia dovuto al legame nucleare.
+\begin{itemize}
+\item In crosta esterna: nuclei ricchi di neutroni in reticolo coulombiano + elettroni degeneri.
+\item La composizione dipende dall'energia di massa nucleare, dall'energia elettronica e dall'energia del reticolo.
+\item Aumentando la densit\'a, il costo energetico del gas di elettroni favorisce catture elettroniche.
+\item Al \emph{neutron drip} iniziano a comparire neutroni non legati nei nuclei.
+\end{itemize}
+La minimizzazione al numero barionico e alla neutralita fissati richiede confrontare varie specie $(A,Z)$, non solo scegliere il nucleo con massimo $E_b/A$.
+
+Strati della crosta: scale orientative.
+\begin{itemize}
+    \item $\rho\lesssim10^4\,\mathrm{g\,cm^{-3}}$. Strati superficiali: atmosfera e regione sub-atmosferica; presenza di stati atomici legati dipende da composizione, T, $\rho$ e campo magnetico.
+\item $\rho\sim10^4\,\mathrm{g\,cm^{-3}}$: nuclei e elettroni; la cristallizzazione dipende anche dalla temperatura.
+\item $\rho\sim10^6\!-\!10^7\,\mathrm{g\,cm^{-3}}$: elettroni sempre piu relativistici; composizione nucleare cambia.
+\item $\rho_{\rm drip}\sim4\times10^{11}\,\mathrm{g\,cm^{-3}}$: neutroni liberi e crosta interna.
+\end{itemize}
+Nel testo il ruolo delle chiusure di shell ($N=50,82$) e rilevante; le soglie numeriche dipendono dai modelli nucleari e dalle condizioni termiche.
+\end{frame}
+\end{frame}
 
 \subsection{Pulsar as rotating NS}
 

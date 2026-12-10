@@ -455,33 +455,13 @@ Ipotesi della conservazione numeri quantici indipendenti:
 Assumiamo equilibrio termodinamico locale, con
 $F=F(T,V,\{N_i\})$ e $\mu_i=\left(\frac{\partial F}{\partial N_i}\right)_{T,V,N_{j\ne i}}$.
 Le cariche additive $B=\sum_i B_iN_i$, $Q=\sum_i Q_iN_i$, $L=\sum_i L_iN_i$ devono costituire l'insieme completo dei vincoli indipendenti sulla composizione, sulla scala temporale considerata. $Q_i$ indica la carica elettrica in unit\'a di $e$.
-\item \textbf{Equilibrio chimico della composizione.}
-Le reazioni attive possono cambiare i singoli $N_i$,
-conservando $B,Q,L$, e devono aver raggiunto l'equilibrio chimico: $\sum_i \nu_i\mu_i=0$ per ogni reazione, con $\nu_i$ coefficienti stechiometrici con segno.
-La sola conservazione di $B,Q,L$ non basta:
-eventuali composizioni congelate introducono ulteriori vincoli.
-
-\item \textbf{Derivazione mediante moltiplicatori di Lagrange.}
-Minimizziamo $F$ a $T,V,B,Q,L$ fissati.
-Introducendo i moltiplicatori $\mu_B,\mu_Q,\mu_L$:
-\[
-\frac{\partial}{\partial N_i}
-\left(F-\mu_B B-\mu_Q Q-\mu_L L\right)=0.
-\]
-Poich\'e $\partial B/\partial N_i=B_i$,
-e analogamente per $Q,L$: $\mu_i-B_i\mu_B-Q_i\mu_Q-L_i\mu_L=0$, da cui $\mu_i=B_i\mu_B+Q_i\mu_Q+L_i\mu_L$. La derivazione vale anche a temperatura finita e con interazioni. La derivazione vale anche a temperatura finita e con interazioni.
-\item \textbf{La scelta dei vincoli dipende dal modello.}
-Se $L_e,L_\mu$ sono conservati separatamente, servono distinti
-potenziali leptonici; se la stranezza \'e conservata,
-si aggiunge $S_i\mu_S$.
-Nel modello $n,p,e^-,\nu_e$, invece, $L=L_e$ e
-$\mu_{\nu_e}=\mu_L$.
-Con neutrini intrappolati, il contenuto leptonico vincolato
-determina $\mu_L$.
-Nella consueta approssimazione di stella fredda trasparente
-ai neutrini in equilibrio beta si pone
-$\mu_{\nu_e}=\mu_L=0$, mentre
-$\mu_e=-\mu_Q$ pu\'o restare diverso da zero.
+\item \textbf{Equilibrio chimico della composizione.} Le reazioni attive possono cambiare i singoli $N_i$, conservando $B,Q,L$, e devono aver raggiunto l'equilibrio chimico: $\sum_i \nu_i\mu_i=0$ per ogni reazione, con $\nu_i$ coefficienti stechiometrici con segno.
+La sola conservazione di $B,Q,L$ non basta: eventuali composizioni congelate introducono ulteriori vincoli.
+\item \textbf{Derivazione mediante moltiplicatori di Lagrange.} Minimizziamo $F$ a $T,V,B,Q,L$ fissati.
+Introducendo i moltiplicatori $\mu_B,\mu_Q,\mu_L$: $\frac{\partial}{\partial N_i}\left(F-\mu_B B-\mu_Q Q-\mu_L L\right)=0$.
+Poich\'e $\partial B/\partial N_i=B_i$, e analogamente per $Q,L$: $\mu_i-B_i\mu_B-Q_i\mu_Q-L_i\mu_L=0$, da cui $\mu_i=B_i\mu_B+Q_i\mu_Q+L_i\mu_L$. La derivazione vale anche a temperatura finita e con interazioni.
+\item \textbf{La scelta dei vincoli dipende dal modello.} Se $L_e,L_\mu$ sono conservati separatamente, servono distinti potenziali leptonici; se la stranezza \'e conservata, si aggiunge $S_i\mu_S$. Nel modello $n,p,e^-,\nu_e$, invece, $L=L_e$ e $\mu_{\nu_e}=\mu_L$. Con neutrini intrappolati, il contenuto leptonico vincolato determina $\mu_L$.
+Nella consueta approssimazione di stella fredda trasparente ai neutrini in equilibrio beta si pone $\mu_{\nu_e}=\mu_L=0$, mentre $\mu_e=-\mu_Q$ pu\'o restare diverso da zero.
 Per ricordare formula potenziale chimico: $\mu=\frac{d\varepsilon}{dn}=\frac{d\varepsilon/dk_F}{dn/dk_F}=\sqrt{k_F^2+m^2}$.
 \end{itemize}
 \end{frame}
@@ -493,21 +473,180 @@ Neutralita bulk: $n_Q=0$. Nella miscela $n,p,e^-$: $n_Q=n_p-n_e=0$.
 La soluzione per $\mu_Q$ dipende dall'EOS: in presenza di interazioni, $n_i$ e campi medi sono interdipendenti. Si impongono simultaneamente neutralit\'a, equilibri chimici ed equazioni del modello microscopico.
 \end{frame}
 
+\begin{frame}[t]{Potenziale chimico ed energia di Fermi: definizioni}
+\small\raggedright
+Usiamo $\hbar=c=k_B=1$ e consideriamo una sola specie.
+Il potenziale chimico \'e una \textbf{grandezza termodinamica}:
+\[
+\boxed{
+\mu=\left(\frac{\partial F}{\partial N}\right)_{T,V}
+=\left(\frac{\partial U}{\partial N}\right)_{S,V}.
+}
+\]
+Misura il costo di aggiungere particelle con i vincoli indicati
+e comprende gli effetti delle interazioni.
+A $T=0$, per materia uniforme con $\varepsilon=U/V$ e $n=N/V$:
+\[
+\mu=\frac{d\varepsilon}{dn}.
+\]
+Per una \textbf{particella libera}, invece, lo spettro relativistico \'e
+\[
+E(k)=\sqrt{k^2+m^2},\qquad E_F^{\rm tot}\equiv E(k_F).
+\]
+La radice \'e l'energia totale libera all'impulso $k_F$.
+Il potenziale chimico e questa energia hanno definizioni diverse.
+Nel gas fermionico libero a $T=0$, con lo stesso zero dell'energia,
+si ottiene $\mu=E(k_F)$.
+L'uguaglianza segue dal riempimento degli stati e si dimostra nel seguito.
+\note{Definizione termodinamica e gas di Fermi:
+D. Tong, Statistical Physics, sezioni 1.4 e 3.6.
+\url{https://www.damtp.cam.ac.uk/user/tong/statphys/sp.pdf}}
+\end{frame}
+
+\begin{frame}[t]{Gas libero a $T=0$: derivazione di $\mu=E_F$}
+\small\raggedright
+Fermioni liberi uniformi, $n>0$, degenerazione interna $g$,
+nel limite termodinamico:
+\[
+n=\frac{gk_F^3}{6\pi^2},\qquad
+\varepsilon=\frac{g}{2\pi^2}
+\int_0^{k_F}k^2E(k)\,dk,
+\qquad E(k)=\sqrt{k^2+m^2}.
+\]
+Derivando rispetto a $k_F$ e usando la regola della catena:
+\[
+\frac{dn}{dk_F}=\frac{gk_F^2}{2\pi^2},\qquad
+\frac{d\varepsilon}{dk_F}
+=\frac{gk_F^2}{2\pi^2}E(k_F).
+\]
+\[
+\begin{aligned}
+\mu=\frac{d\varepsilon}{dn}
+&=\frac{d\varepsilon/dk_F}{dn/dk_F}\\
+&=\frac{\frac{gk_F^2}{2\pi^2}E(k_F)}
+        {\frac{gk_F^2}{2\pi^2}}\\
+&=\boxed{E(k_F)=E_F^{\rm tot}=\sqrt{k_F^2+m^2}.}
+\end{aligned}
+\]
+\textbf{Significato fisico.}
+Il principio di Pauli impone il riempimento degli stati fino a $k_F$.
+Le particelle aggiunte agli stati successivi costano $E(k_F)$ ciascuna.
+\note{La derivazione usa le formule per n ed epsilon del gas libero
+gia' presenti nel capitolo.
+Per l'interpretazione tramite il riempimento degli stati:
+D. Tong, Statistical Physics, sezione 3.6.
+\url{https://www.damtp.cam.ac.uk/user/tong/statphys/sp.pdf}}
+\end{frame}
+
+\begin{frame}[t]{Gas libero a temperatura finita}
+\small\raggedright
+Per i fermioni liberi, a $T>0$ l'occupazione \'e
+\[
+f(k)=\frac{1}{\exp{[E(k)-\mu]/T}+1},
+\qquad E(k)=\sqrt{k^2+m^2}.
+\]
+La distribuzione non ha pi\'u il bordo netto del caso $T=0$:
+stati sopra il bordo possono essere occupati e stati sotto possono
+rimanere vuoti.
+Fissata la densit\'a $n$, il vincolo sul numero determina
+$\mu(T,n)$. L'energia
+\[
+E_F^{\rm tot}(n)=\sqrt{k_F(n)^2+m^2},
+\qquad
+k_F(n)=\left(\frac{6\pi^2n}{g}\right)^{1/3}
+\]
+resta il riferimento costruito a $T=0$ per la stessa densit\'a.
+In generale:
+\[
+\boxed{\mu(T,n)\ne E_F^{\rm tot}(n),\qquad
+\lim_{T\to0}\mu(T,n)=E_F^{\rm tot}(n).}
+\]
+Nel limite fortemente degenere si pu\'o usare
+$\mu(T,n)\simeq E_F^{\rm tot}(n)$.
+Nel regime non relativistico la scala termica della degenerazione
+\'e l'energia cinetica di Fermi $E_F^{\rm cin}=E_F^{\rm tot}-m$.
+\note{D. Tong, Statistical Physics, sezione 3.6:
+dipendenza di mu dalla temperatura a numero fissato,
+distribuzione di Fermi--Dirac ed espansione di Sommerfeld.
+\url{https://www.damtp.cam.ac.uk/user/tong/statphys/sp.pdf}}
+\end{frame}
+
+\begin{frame}[t]{Interazioni: quale energia al bordo di Fermi?}
+\small\raggedright
+Con interazioni, $\mu$ mantiene la sua definizione termodinamica.
+In una descrizione coerente a quasiparticelle in \textbf{fase normale}
+(senza pairing superfluido), a $T=0$:
+\[
+\boxed{\mu=E_{\rm qp}(k_F).}
+\]
+Qui $E_{\rm qp}(k)$ \'e lo spettro a particella singola del mezzo,
+espresso con lo stesso zero energetico di $\mu$.
+L'uguaglianza confronta il costo termodinamico e quello microscopico
+di aggiungere particelle al bordo di Fermi.
+\textbf{Esempio: un semplice modello relativistico di campo medio.}
+\[
+E_{\rm qp}(k)=\sqrt{k^2+m_*^2}+V_0
+\quad\Longrightarrow\quad
+\boxed{\mu=\sqrt{k_F^2+m_*^2}+V_0.}
+\]
+\begin{itemize}
+\setlength{\itemsep}{0pt}
+\setlength{\topsep}{2pt}
+\item $m_*$ \'e la massa efficace nel mezzo.
+\item $V_0$ \'e il contributo del campo vettoriale.
+\end{itemize}
+Per $m_*=m$ e $V_0=0$ si recupera la radice libera.
+Negli altri casi $\mu$ contiene i contributi del mezzo.
+\note{Per il modello relativistico di campo medio:
+Y. Yang, M. Hippert, E. Speranza e J. Noronha,
+Far-from-equilibrium bulk-viscous transport coefficients in neutron star mergers,
+Phys. Rev. C 109, 015805 (2024), appendice E.
+\url{https://doi.org/10.1103/PhysRevC.109.015805}
+Per la relazione di Hugenholtz--Van Hove e lo spettro al bordo di Fermi:
+Decomposition of nuclear symmetry energy based on Lorentz-covariant nucleon
+self-energies in relativistic Hartree-Fock approximation.
+\url{https://inspirehep.net/files/e5d5baa29d8c4501eec1d1b198f5cd84}}
+\end{frame}
+
+\begin{frame}[t]{Energia totale, energia cinetica e zero energetico}
+\small\raggedright
+Anche nel gas libero occorre specificare che cosa si chiama
+\textbf{energia di Fermi}:
+\[
+E_F^{\rm tot}=\sqrt{k_F^2+m^2},\qquad
+E_F^{\rm cin}=\sqrt{k_F^2+m^2}-m.
+\]
+La prima include l'energia a riposo. La seconda misura l'energia
+rispetto alla soglia $E=m$.
+Nel gas libero a $T=0$, se $\mu$ include l'energia a riposo:
+\[
+\boxed{\mu=E_F^{\rm tot},\qquad \mu-m=E_F^{\rm cin}.}
+\]
+Nel limite non relativistico $k_F\ll m$:
+\[
+\mu\simeq m+\frac{k_F^2}{2m},\qquad
+E_F^{\rm cin}\simeq\frac{k_F^2}{2m}.
+\]
+Un testo che sottrae l'energia a riposo usa il potenziale
+$\widetilde\mu=\mu-m$ in modo coerente con $E_F^{\rm cin}$.
+Per interpretare una formula scritta come $\mu=E_F$, controllare:
+\begin{itemize}
+\item la temperatura, in particolare l'ipotesi $T=0$;
+\item lo spettro adottato, libero oppure modificato dalle interazioni;
+\item lo zero dell'energia, con o senza il contributo a riposo.
+\end{itemize}
+\note{La distinzione totale/cinetica segue dalla scelta dello zero
+dell'energia. Nel capitolo dell'utente epsilon e mu includono l'energia
+a riposo; in molti testi non relativistici E_F indica invece k_F^2/(2m).
+D. Tong, Statistical Physics, sezione 3.6.
+\url{https://www.damtp.cam.ac.uk/user/tong/statphys/sp.pdf}}
+\end{frame}
+
 \begin{frame}[t]{Esempio di vincoli: npe in equilibrio}
 \small
-Assumiamo $T=0$, neutrini liberi e gas ideale per ciascuna specie:
+Assumiamo $T=0$, neutrini liberi e gas ideale per ciascuna specie: $\mu_n=\mu_p+\mu_e,\qquad n_p=n_e,\qquad n_B=n_n+n_p$. Per fermioni di spin $1/2$: $n_i=\frac{k_{F,i}^3}{3\pi^2}$, $\mu_i=\sqrt{k_{F,i}^2+m_i^2}$. La neutralit\'a implica $k_{F,p}=k_{F,e}$, ma i potenziali chimici restano diversi perche $m_p\ne m_e$.
 \[
-\mu_n=\mu_p+\mu_e,\qquad n_p=n_e,\qquad n_B=n_n+n_p.
-\]
-Per fermioni di spin $1/2$:
-\[
-n_i=\frac{k_{F,i}^3}{3\pi^2},\qquad
-\mu_i=\sqrt{k_{F,i}^2+m_i^2}.
-\]
-La neutralita implica $k_{F,p}=k_{F,e}$, ma i potenziali chimici restano diversi perche $m_p\ne m_e$.
-\[
-\sqrt{k_{F,n}^2+m_n^2}=\sqrt{k_{F,p}^2+m_p^2}
- +\sqrt{k_{F,e}^2+m_e^2}.
+\sqrt{k_{F,n}^2+m_n^2}=\sqrt{k_{F,p}^2+m_p^2} +\sqrt{k_{F,e}^2+m_e^2}.
 \]
 Il modello e didattico: non incorpora il legame nucleare ne le interazioni in materia densa.
 \end{frame}
@@ -518,7 +657,6 @@ Il modello e didattico: non incorpora il legame nucleare ne le interazioni in ma
 \subsection{Sistema npe}
 
 \begin{frame}[t]{Soglia di neutronizzazione nel gas libero}
-\vspace*{3mm}
 \small
 Prima della comparsa dei neutroni, $k_{F,n}=0$ e $k_{F,e}=k_{F,p}\equiv k_F$:
 \[
@@ -538,7 +676,6 @@ $m_n-m_p\simeq1.293\,\mathrm{MeV}$; $m_p\simeq938.272\,\mathrm{MeV}$.
 \end{frame}
 
 \begin{frame}[t]{Limite ad alta densita del gas libero npe}
-\vspace*{3mm}
 \small
 
 Nel limite formale $k_{F,i}\gg m_i$ per tutte le specie, non alla soglia,
@@ -559,8 +696,7 @@ Questo \'e un limite matematico del gas libero, non una previsione affidabile de
 
 \subsection{Formazione di nuclei n-arricchiti}
 
-\begin{frame}[t]{Perche la materia reale forma nuclei?}
-\vspace*{3mm}
+\begin{frame}[t]{Perch\'e la materia reale forma nuclei?}
 \small
 Nel gas libero si trascura il guadagno di energia dovuto al legame nucleare.
 \begin{itemize}
@@ -573,10 +709,9 @@ La minimizzazione al numero barionico e alla neutralita fissati richiede confron
 \end{frame}
 
 \begin{frame}[t]{Strati della crosta: scale orientative}
-\vspace*{3mm}
 \small
 \begin{itemize}
-\item $\rho\lesssim10^4\,\mathrm{g\,cm^{-3}}$: atmosfere / materia atomica.
+    \item $\rho\lesssim10^4\,\mathrm{g\,cm^{-3}}$. Strati superficiali: atmosfera e regione sub-atmosferica; presenza di stati atomici legati dipende da composizione, temperatua, densit\'a e campo magnetico.
 \item $\rho\sim10^4\,\mathrm{g\,cm^{-3}}$: nuclei e elettroni; la cristallizzazione dipende anche dalla temperatura.
 \item $\rho\sim10^6\!-\!10^7\,\mathrm{g\,cm^{-3}}$: elettroni sempre piu relativistici; composizione nucleare cambia.
 \item $\rho_{\rm drip}\sim4\times10^{11}\,\mathrm{g\,cm^{-3}}$: neutroni liberi e crosta interna.
@@ -590,18 +725,35 @@ Nel testo il ruolo delle chiusure di shell ($N=50,82$) e rilevante; le soglie nu
 \subsection{Tre forme di EOS}
 
 \begin{frame}[t]{Tre forme dell'equazione di stato}
-\vspace*{3mm}
 \small
 Per materia fredda, con composizione fissata o determinata dall'equilibrio:
 \[
 P=P(\varepsilon),\qquad P=P(n_B),\qquad
 \frac EA(n_B)=\frac{\varepsilon(n_B)}{n_B}.
 \]
-L'energia per barione rispetto alla massa di riferimento e
+L'energia per barione rispetto alla massa di riferimento \'e
 \[
 \frac{E_b}{A}=\frac{\varepsilon}{n_B}-m_N
 \]
-(qui $E_b/A<0$ per materia legata rispetto a $m_N$).
+(qui $E_b/A<0$ per materia legata rispetto a $m_N$). \textbf{Legame di un nucleo finito e legame del bulk.}
+Per un nucleo di $A$ nucleoni e $Z$ protoni, l'energia
+di legame convenzionalmente positiva \'e
+$B_{\rm nuc}=[Zm_p+(A-Z)m_n-M_{\rm nuc}]c^2$:
+misura l'energia necessaria a separarlo in nucleoni liberi
+e comprende gli effetti propri del sistema finito,
+come superficie e repulsione coulombiana.
+Nel bulk omogeneo si considera invece l'energia relativa
+per barione
+$E_b/A=\varepsilon/n_B-m_Nc^2$, funzione della densit\'a
+e della composizione dell'EOS; la superficie \'e trascurata
+e $A$ indica il numero di barioni del campione,
+non quello di un singolo nucleo.
+Con questa convenzione, $E_b/A<0$ indica un'energia
+inferiore al riferimento scelto.
+A parit\'a di riferimento, l'energia di legame positiva
+per barione \'e il negativo dell'energia relativa:
+la differenza di segno \'e convenzionale, non una
+distinzione fisica fra nucleo e bulk.
 \begin{itemize}
 \item TOV richiede $\varepsilon(P)$; $P(\varepsilon)$ e sufficiente per la massa e il raggio.
 \item Le grandezze barioniche e l'energia di legame richiedono anche $n_B$ e una normalizzazione dell'energia.
@@ -612,7 +764,6 @@ L'energia per barione rispetto alla massa di riferimento e
 \subsection{Relazione tra pressione ed energia per barione}
 
 \begin{frame}[t]{Derivazione: P dalla energia per barione}
-\vspace*{3mm}
 \small
 Consideriamo ancora $T=0$ e un solo numero conservato indipendente.
 Poniamo $e(n_B)=\varepsilon(n_B)/n_B$; allora
@@ -621,15 +772,15 @@ Poniamo $e(n_B)=\varepsilon(n_B)/n_B$; allora
 =\frac1{n_B}\frac{d\varepsilon}{dn_B}-\frac{\varepsilon}{n_B^2}
 =\frac{\mu_B n_B-\varepsilon}{n_B^2}.
 \]
-Da $P=\mu_B n_B-\varepsilon$:
+Da $P=\mu_B n_B-\varepsilon$ (Eulero: $U=TS-PV+\mu N$ dividendo per V $\epsilon=Ts-P+\mu N$ e per $T=0$, per materia elettricamente neutra in equilibrio beta e trasparente ai neutrini, la composizione \'e determinata dall'equilibrio e dalla neutralit\'a; dopo aver imposto questi vincoli, resta una sola densit\'a termodinamica indipendente, $n_B$: $d\varepsilon=\mu_B\,dn_B$, $P=\mu_Bn_B-\varepsilon$. Il numero barionico \'e quindi l'unica carica che contribuisce esplicitamente al termine chimico dell'identit\'a di Eulero nella descrizione ridotta):
 \[
 \boxed{P(n_B)=n_B^2\frac{de}{dn_B}.}
 \]
-Se $e=m_N+E_b/A$, la derivata di $m_N$ e nulla:
+Se $e=m_N+E_b/A$:
 \[
 P=n_B^2\frac{d}{dn_B}\left(\frac{E_b}{A}\right).
 \]
-A saturazione della materia nucleare simmetrica $de/dn_B=0\Rightarrow P=0$; non e una proprieta generica della materia neutronica in equilibrio beta.
+A saturazione della materia nucleare simmetrica $de/dn_B=0\Rightarrow P=0$; non e una proprieta generica della materia neutronica in equilibrio beta. La presisone si annulla al minimo dell'energia per barione: $n_0$ identifica questo minimo per materia nucleare simmetrica, non implica pressione nulla per la materia in beta-equilibrio alla stessa densit\'a.
 \end{frame}
 
 \subsection{Interazioni: energia libera e consistenza}
@@ -895,7 +1046,6 @@ La relazione $\varepsilon-mn=3P/2$ vale per il gas ideale NR in entrambi
 i regimi. Il confronto $T\ll\mu$ da solo non misura la degenerazione NR,
 perche $\mu$ include anche $m$.
 \end{frame}
-
 \section{Politropiche}\linkdest{mppolitropic}
 
 \subsection{Indici pol itropici e scelta della densita}
