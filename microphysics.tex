@@ -1187,18 +1187,28 @@ vincoli di coesistenza: serve il potenziale termodinamico appropriato.
 \subsection{Politropiche a temperatura finita: isentrope e suono}
 
 \begin{frame}[t]{Estensione termica consistente: una famiglia di isentrope}
-\vspace*{3mm}
 \small
 Per una componente, $\sigma=s/n$ e $de=T\,d\sigma+(P/n^2)\,dn$.
 Supponiamo, come modello, $\Gamma\ne1$ costante e
 \[
 P(n,\sigma)=K(\sigma)n^\Gamma.
 \]
+\begin{columns}[T]
+    \begin{column}{0.4\textwidth}
 Integrando a $\sigma$ fissata si ottiene
 \[
 \boxed{e(n,\sigma)=C(\sigma)+
 \frac{K(\sigma)}{\Gamma-1}n^{\Gamma-1}.}
 \]
+    \end{column}
+    \begin{column}{0.6\textwidth}
+Ora ricaviamo T derivando questa espressione rispetto a $\sigma$:
+\begin{align*}
+&T(n,\sigma)=\left(\frac{\partial e}{\partial\sigma}\right)_n=C'(\sigma)+\frac{K'(\sigma)}{\Gamma-1}n^{\Gamma-1}
+\end{align*}
+Gli apici significano $d/d\sigma$. Poiché n è fissata e $\Gamma$ è costante, il fattore $n^{\Gamma-1}/(\Gamma-1)$ resta identico.
+    \end{column}
+\end{columns}
 La temperatura non \'e un parametro aggiunto indipendentemente:
 \[
 \boxed{T(n,\sigma)=C'(\sigma)+
@@ -1210,7 +1220,6 @@ La scelta di queste funzioni deve rispettare anche stabilit\'a e $T\ge0$.
 \end{frame}
 
 \begin{frame}[t]{Gas ideali: isentropica e isoterma danno esponenti diversi}
-\vspace*{3mm}
 \small
 A entropia per particella fissata, nei limiti ideali omogenei:
 \[
@@ -1222,7 +1231,6 @@ A entropia per particella fissata, nei limiti ideali omogenei:
 \]
 Queste leggi isentropiche non richiedono necessariamente $T=0$;
 si assume un numero conservato e si rimane nel regime indicato.
-\smallskip
 Per confronto, lungo un'\emph{isoterma} del gas classico NR:
 \[
 P=nT,\qquad e=m+\frac32T,\qquad
@@ -1230,11 +1238,33 @@ P=nT,\qquad e=m+\frac32T,\qquad
 \]
 La pressione non si annulla: la formula con $e$ richiede $\sigma$ fissata,
 mentre a $T$ fissata bisogna derivare $a=f/n$.
-Il percorso termico e parte della definizione della relazione $P(n)$.
+Il percorso termico \'e parte della definizione della relazione $P(n)$.
+\begin{itemize}
+    \item \textbf{Il percorso termico seleziona una famiglia di stati.}
+A temperatura finita e composizione fissata, l'EOS dipende
+generalmente da due variabili: $P=P(n,T)$.
+Per ottenere una curva $P(n)$ occorre specificare un vincolo
+termico, che determina $T(n)$:
+\[
+P_{\rm percorso}(n)=P\bigl(n,T(n)\bigr).
+\]
+\item \textbf{La stessa EOS produce curve $P(n)$ diverse.}
+Per un gas ideale classico monoatomico non relativistico,
+$P=nk_BT$.
+Lungo un'isoterma $T=T_*$, quindi $P\propto n$.
+Lungo un'isentrope, con $\sigma=S/N$ costante,
+la compressione riscalda il gas:
+$T\propto n^{2/3}$ e quindi $P\propto n^{5/3}$.
+Anche la pendenza $dP/dn$ dipende dunque dal vincolo scelto.
+\item \textbf{Il vincolo determina quale derivata utilizzare.}
+Per l'energia per particella $e=\varepsilon/n$ si mantiene
+fissa l'entropia per particella; per l'energia libera
+$a=F/N$ si mantiene fissa la temperatura: $P=n^2\left(\frac{\partial e}{\partial n}\right)_\sigma$, $P=n^2\left(\frac{\partial a}{\partial n}\right)_T$.
+Le due derivate seguono famiglie di stati differenti.
+\end{itemize}
 \end{frame}
 
-\begin{frame}[t]{Indice adiabatico e velocita del suono a temperatura finita}
-\vspace*{3mm}
+\begin{frame}[t]{Indice adiabatico e velocit\'a del suono a temperatura finita}
 \small
 Per un fluido normale a composizione $Y$ fissata definiamo
 \[
@@ -1251,7 +1281,6 @@ Da $\left.\partial\varepsilon/\partial n\right|_{\sigma,Y}
 Per il gas classico NR: $\Gamma_T=1$, ma $\Gamma_1=5/3$.
 In generale nessuno dei due coincide con un esponente politropico
 scelto per interpolare una tabella.
-\smallskip
 Se le reazioni mantengono l'equilibrio durante la perturbazione,
 anche $Y$ varia: si deve usare la derivata lungo quel vincolo.
 Una fase superfluida richiede inoltre una descrizione idrodinamica adeguata.
@@ -1259,8 +1288,7 @@ Una fase superfluida richiede inoltre una descrizione idrodinamica adeguata.
 
 \subsection{Interazioni e contributo termico all'EOS}
 
-\begin{frame}[t]{EOS fredda piu contributo termico: il modello ibrido}
-\vspace*{3mm}
+\begin{frame}[t]{EOS fredda pi\'u contributo termico: il modello ibrido}
 \small
 A stessa densit\'a e composizione $Y$ definiamo
 \[
@@ -1269,7 +1297,7 @@ A stessa densit\'a e composizione $Y$ definiamo
 \[
 P_{\rm th}(n,T,Y)=P(n,T,Y)-P(n,0,Y).
 \]
-Un'approssimazione frequente e
+Un'approssimazione frequente \'e
 \[
 P=P_{\rm cold}(n,Y)+(\Gamma_{\rm th}-1)\varepsilon_{\rm th},
 \qquad
@@ -1279,7 +1307,7 @@ P=P_{\rm cold}(n,Y)+(\Gamma_{\rm th}-1)\varepsilon_{\rm th},
 \item Per un gas ideale NR, $\Gamma_{\rm th}=5/3$; per un gas ideale
 UR massless, $\Gamma_{\rm th}=4/3$.
 \item Con interazioni il rapporto dipende in generale da densit\'a,
-composizione e temperatura: un valore costante e una scelta di modello.
+composizione e temperatura: un valore costante \'e una scelta di modello.
 \item Questa chiusura, da sola, non fornisce $T$, entropia e potenziali
 chimici: per una EOS termica completa serve un potenziale consistente.
 \end{itemize}
@@ -1288,7 +1316,6 @@ composizioni diverse in $\beta$-equilibrio.
 \end{frame}
 
 \begin{frame}[t]{Come le interazioni modificano l'indice termico}
-\vspace*{3mm}
 \small
 Esempio: materia neutronica normale, omogenea, fortemente degenere,
 con quasiparticelle non relativistiche e massa efficace di Landau $m^*(n)$.
@@ -1301,7 +1328,7 @@ Al primo ordine termico non nullo della teoria di Fermi--liquido:
 \item Nel limite libero $m^*=m$ costante si recupera $5/3$.
 \item Il segno e l'ampiezza di $dm^*/dn$ cambiano il rapporto fra
 pressione termica ed energia termica.
-\item La formula non e universale: miscele, regimi relativistici,
+\item La formula non \'e universale: miscele, regimi relativistici,
 alte temperature e pairing richiedono il modello appropriato.
 \end{itemize}
 Il risultato mostra perch\'e una EOS fredda ben riprodotta non basta,
