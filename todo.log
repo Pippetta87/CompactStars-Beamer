@@ -1,12 +1,5 @@
-Densita, energia e pressione del gas degenere - Rendere più chiara la media: Nelle unità naturali della slide, \mathbf p=\mathbf k e \mathbf v=\mathbf k/E(k). Per isotropia:
-\langle k_x^2\rangle_\Omega=\frac{k^2}{3}.
-Quindi, a T=0,
-P=\frac{g}{3(2\pi)^3}
-\int_{|\mathbf k|<k_F}d^3k\,\frac{k^2}{E(k)}.
-Usando d^3k=k^2\,dk\,d\Omega e \int d\Omega=4\pi:
-P=\frac{g\,4\pi}{3(2\pi)^3}
-\int_0^{k_F}\frac{k^4}{E(k)}\,dk
-=\boxed{\frac{g}{6\pi^2}\int_0^{k_F}\frac{k^4}{E(k)}\,dk}.
+Gas relativistico completo - P(k_F)
+
 Aggiungere "interazioni-coulombiane-nucleari-20261204" nella ss "-Interazioni: energia libera e consistenza"
 Aggiungere "partizione-interazioni-classico-quantistico-20261204.tex": approfondimento fisica statistica interazione
 

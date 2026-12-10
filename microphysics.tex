@@ -786,7 +786,6 @@ A saturazione della materia nucleare simmetrica $de/dn_B=0\Rightarrow P=0$; non 
 \subsection{Interazioni: energia libera e consistenza}
 
 \begin{frame}[t]{Accendere le interazioni: cosa cambia nella termodinamica?}
-\vspace*{3mm}
 \small
 Per materia omogenea normale, scegliamo una densita di energia libera
 \[
@@ -815,7 +814,6 @@ Il pairing introduce un ulteriore stato d'ordine, trattato nella parte BCS.
 \end{frame}
 
 \begin{frame}[t]{Esempio: interazione di densita e termini di riarrangiamento}
-\vspace*{3mm}
 \small
 Per una componente, prendiamo $f_{\rm int}=\tfrac12 A n^2$,
 con $A>0$ costante e indipendente da $T$:
@@ -834,7 +832,6 @@ Se invece $A=A(n)$, derivare anche l'accoppiamento produce
 P_{\rm int}=\frac12 An^2+\frac12 n^3 A'(n).
 \]
 Questi termini di \emph{riarrangiamento} sono necessari per la consistenza.
-\smallskip
 L'esempio modifica l'EOS fredda, ma non direttamente le differenze termiche
 a $n$ fissato. Nei modelli realistici contano anche lo spettro nel mezzo
 e la dipendenza termica dell'energia libera.
@@ -845,8 +842,7 @@ e la dipendenza termica dell'energia libera.
 
 \subsection{Densit\'a, energia e pressione a $T=0$}
 
-\begin{frame}[t]{Densita, energia e pressione dal gas degenere}
-\vspace*{3mm}
+\begin{frame}[t]{Densit\'a, energia e pressione del gas degenere}
 \small
 Fermioni liberi isotropi, degenerazione $g$ e $T=0$:
 \[
@@ -859,7 +855,12 @@ Con $E(k)=\sqrt{k^2+m^2}$,
 \[
 \boxed{P=\frac{g}{6\pi^2}\int_0^{k_F}\frac{k^4}{E(k)}\,dk.}
 \]
-Interpretazione microscopica: $P=\frac13\langle\mathbf p\cdot\mathbf v\rangle$ per distribuzione isotropa, con $\mathbf v=\partial E/\partial\mathbf p=\mathbf p/E$.
+Interpretazione microscopica:
+\begin{itemize}
+    \item $P=\frac13\langle\mathbf p\cdot\mathbf v\rangle$ per distribuzione isotropa
+    \item $\mathbf v=\partial E/\partial\mathbf p=\mathbf p/E$ - in unit\'a naturali: $\mathbf p=\mathbf k$, $\mathbf v=\mathbf k/E(k)$. Velocit\'a di una particella libera - $E(k)=\sqrt{k^2+m^2}$, $v(k)=\frac{dE}{dk}=\frac{k}{E(k)}$; $E$ include l'energia di riposo, nei due limiti: $k\ll m:\ v\simeq\frac{k}{m}$, $k\gg m:\ v\simeq1$. Ripristinando $c$: $p=\gamma mv$, $E=\gamma mc^2$ quindi $v=\frac{pc^2}{E}$.
+        \item Se $k$ indica il numero d'onda, nelle unit\'a ordinarie $p=\hbar k$. Isotropia $\langle k_x^2\rangle_\Omega=\frac{k^2}{3}$, quindi, a T=0, $P=\frac{g}{3(2\pi)^3}$, $\int_{|\mathbf k|<k_F}d^3k\,\frac{k^2}{E(k)}$, usando $d^3k=k^2\,dk\,d\Omega$ e $\int d\Omega=4\pi$: $P=\frac{g\,4\pi}{3(2\pi)^3}\int_0^{k_F}\frac{k^4}{E(k)}\,dk=\boxed{\frac{g}{6\pi^2}\int_0^{k_F}\frac{k^4}{E(k)}\,dk}$).
+    \end{itemize}
 \end{frame}
 
 \subsection{Gas non-relativistico ($T=0$)}
@@ -920,8 +921,8 @@ Qui $\varepsilon$ totale della materia e ancora dominata dalla massa a riposo de
 \subsection{Neutroni liberi: limiti non relativistico e ultrarelativistico}
 
 \begin{frame}[t]{Gas di neutroni liberi: limite NR}
-\vspace*{3mm}
 \small
+\begin{block}{Gas di neutroni liberi: limite NR}
 Con $g_n=2$:
 \[
 n_n=\frac{k_{F,n}^3}{3\pi^2},\qquad
@@ -933,12 +934,9 @@ Quindi
 \varepsilon\simeq m_n n_n.}
 \]
 L'esponente $5/3$ si applica a una singola specie fermionica non relativistica.
-Per una stella di neutroni reale il potenziale nucleone--nucleone non e trascurabile e l'EOS puo essere molto diversa.
-\end{frame}
-
-\begin{frame}[t]{Gas di neutroni liberi: limite UR}
-\vspace*{3mm}
-\small
+Per una stella di neutroni reale il potenziale nucleone--nucleone non \'e trascurabile e l'EOS pu\'o essere molto diversa.
+\end{block}
+\begin{block}{Gas di neutroni liberi: limite UR}
 Nel limite \emph{formale} $k_{F,n}\gg m_n$:
 \[
 P_n^{\rm UR}=\frac{g_n}{6\pi^2}\int_0^{k_F}k^3\,dk
@@ -951,7 +949,8 @@ P_n^{\rm UR}=\frac{g_n}{6\pi^2}\int_0^{k_F}k^3\,dk
 \[
 \boxed{P_n^{\rm UR}=\frac13\varepsilon_n^{\rm UR}.}
 \]
-Dunque $P\propto n^{4/3}$ ma $P\propto\varepsilon^1$, perche $\varepsilon$ non e piu proporzionale a $m_n n$.
+Dunque $P\propto n^{4/3}$ ma $P\propto\varepsilon^1$, perch\'e $\varepsilon$ non \'e pi\'u proporzionale a $m_n n$.
+\end{block}
 \end{frame}
 
 \subsection{Gas degenere relativistico ($T=0$)}
