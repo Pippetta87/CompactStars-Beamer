@@ -1,9 +1,7 @@
 \section{Potenziali termodinamici}\linkdest{mpthermodynamicspotentials}
 
 \begin{frame}[t]{Ambito e convenzioni}
-\vspace*{3mm}
 \small
-
 Il percorso parte dai potenziali termodinamici e dal $\beta$-equilibrio,
 passa ai gas fermionici e alle politropiche e si estende a temperatura
 finita, interazioni e \emph{superfluidit\'a neutronica}.
@@ -804,23 +802,46 @@ s_{\rm int}=-\left.\frac{\partial f_{\rm int}}{\partial T}\right|_{n_i},
 -T\left.\frac{\partial f_{\rm int}}{\partial T}\right|_{n_i}.
 \]
 \begin{itemize}
-\item Le identita di Eulero e del primo principio restano valide.
-\item Neutralita e $\beta$-equilibrio usano i potenziali chimici completi,
+\item Le identit\'a di Eulero e del primo principio restano valide.
+\item Neutralit\'a e $\beta$-equilibrio usano i potenziali chimici completi,
 quindi anche la composizione cambia.
 \item Nei modelli a campi medi si risolvono inoltre le equazioni dei campi;
 una massa efficace inserita nella sola pressione non definisce tutta l'EOS.
+A temperatura e densit\'a fissate, si determinano i valori dei campi medi
+$\phi_a$ risolvendo le loro equazioni di autoconsistenza; per materia
+omogenea, $(\partial f/\partial\phi_a)_{T,\{n_i\}}=0$,
+con $f$ densit\'a di energia libera totale.
+I campi determinano lo spettro delle particelle e le masse efficaci;
+energia e pressione devono includere anche i contributi dei campi stessi.
 \end{itemize}
 Il pairing introduce un ulteriore stato d'ordine, trattato nella parte BCS.
 \end{frame}
 
 \begin{frame}[t]{Esempio: interazione di densit\'a e termini di riarrangiamento}
 \small
+\begin{columns}[T]
+    \begin{column}{0.3\textwidth}
 Per una componente, prendiamo $f_{\rm int}=\tfrac12 A n^2$,
 con $A>0$ costante e indipendente da $T$:
 \[
-\boxed{\mu_{\rm int}=An,\qquad
-P_{\rm int}=\varepsilon_{\rm int}=\frac12 An^2.}
+\mu_{\rm int}=An,\ P_{\rm int}=\varepsilon_{\rm int}=\frac12 An^2
 \]
+    \end{column}
+    \begin{column}{0.7\textwidth}
+ \textbf{Perch\'e $P_{\rm int}=\varepsilon_{\rm int}$.}
+Per $f_{\rm int}=\frac12An^2$, con $A$ indipendente da $n$ e $T$,
+si ha $s_{\rm int}=-(\partial f_{\rm int}/\partial T)_n=0$,
+quindi $\varepsilon_{\rm int}=f_{\rm int}$.
+Inoltre $\mu_{\rm int}=(\partial f_{\rm int}/\partial n)_T=An$:
+\[
+P_{\rm int}=n\mu_{\rm int}-f_{\rm int}
+=An^2-\frac12An^2
+=\frac12An^2=\varepsilon_{\rm int}.
+\]
+L'uguaglianza riguarda questo contributo ed \`e valida anche
+a $T>0$, nelle ipotesi indicate.       
+    \end{column}
+\end{columns}
 Per questo modello, a $T=0$:
 \[
 \mu=\sqrt{k_F^2+m^2}+An;
@@ -836,6 +857,338 @@ L'esempio modifica l'EOS fredda, ma non direttamente le differenze termiche
 a $n$ fissato. Nei modelli realistici contano anche lo spettro nel mezzo
 e la dipendenza termica dell'energia libera.
 \end{frame}
+
+\begin{frame}[t]{Dal termine $An^2/2$ al campo vettoriale della QHD}
+\small\raggedright
+La \textbf{QHD-I} (\emph{Quantum Hadrodynamics}) descrive nucleoni accoppiati
+a un campo scalare $\sigma$ e a uno vettoriale $\omega^\mu$.
+Isoliamo il \textbf{canale vettoriale lineare, repulsivo}, con $g_\omega,m_\omega$
+costanti e $\hbar=c=k_B=1$.
+
+\smallskip
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.51\textwidth}
+\textbf{1. Determinare il campo medio.}
+In materia uniforme, nel riferimento di quiete:
+\[
+j^\mu=(n,\mathbf 0),\qquad
+\omega^\mu=(\omega_0,\mathbf 0).
+\]
+Prima di eliminare il campo, il contributo
+\emph{accoppiamento pi\`u campo} \`e
+\[
+\widetilde f_\omega(n,\omega_0)
+=g_\omega n\omega_0-\frac12m_\omega^2\omega_0^2.
+\]
+La condizione di stazionariet\`a fornisce
+\[
+\frac{\partial\widetilde f_\omega}{\partial\omega_0}=0
+\quad\Longrightarrow\quad
+m_\omega^2\omega_0=g_\omega n.
+\]
+Quindi il campo sposta l'energia di ogni nucleone di
+\[
+\Sigma_0=g_\omega\omega_0
+=\frac{g_\omega^2}{m_\omega^2}n=An.
+\]
+\end{column}
+\begin{column}{0.46\textwidth}
+\textbf{2. Eliminare il campo e ricavare l'EOS.}
+Sostituendo $\omega_0=g_\omega n/m_\omega^2$:
+\[
+\begin{aligned}
+f_\omega(n)
+&=\frac12m_\omega^2\omega_0^2=\frac12An^2,\\
+A&=\frac{g_\omega^2}{m_\omega^2}>0.
+\end{aligned}
+\]
+Poich\'e $\partial_T f_\omega|_n=0$, $\varepsilon_\omega=f_\omega$.
+\[
+\begin{aligned}
+\mu_\omega&=\frac{df_\omega}{dn}=An=\Sigma_0,\\
+P_\omega&=n\mu_\omega-f_\omega\\
+&=An^2-\frac12An^2
+=\boxed{\varepsilon_\omega}.
+\end{aligned}
+\]
+Il termine $An^2/2$ \`e dunque il contributo
+vettoriale \emph{dopo} aver risolto l'equazione del campo.
+\end{column}
+\end{columns}
+
+\smallskip
+\textbf{Nella QHD completa} si determina anche il campo scalare:
+$m^*=m-g_\sigma\sigma$ e, a $T=0$, $\mu=\sqrt{k_F^2+m^{*2}}+An$.
+L'uguaglianza $P_\omega=\varepsilon_\omega$ riguarda il solo canale vettoriale.
+Se $A=A(n)$, compare inoltre $P_{\rm int}=\varepsilon_{\rm int}+\tfrac12n^3A'(n)$.
+
+\smallskip
+{\scriptsize\raggedright
+\textbf{Letture:}
+Serot--Walecka (1997), \href{https://arxiv.org/abs/nucl-th/9701058}{\emph{Recent Progress in QHD}},
+Sec.~2.A, eq.~(2.17)--(2.18): EOS e contributi scalare/vettoriale.\par
+Fuchs--Lenske--Wolter (1995), \href{https://arxiv.org/abs/nucl-th/9507044}{\emph{Density Dependent Hadron Field Theory}},
+eq.~(58)--(60), App.~B: riarrangiamento e consistenza termodinamica.\par
+Typel (2018), \href{https://doi.org/10.3390/particles1010002}{\emph{Particles} 1, 3--22},
+Sec.~2.2, eq.~(44)--(45): accoppiamenti dipendenti dalla densit\`a.\par}
+\end{frame}
+
+\begin{frame}[t]{Interazioni: una stessa energia libera per tutta l'EOS}
+\small\raggedright
+Il modello microscopico fornisce la densit\'a di energia libera
+$f=F/V$. Possiamo scrivere, schematicamente,
+\[
+ f(T,\{n_i\})=f_{\rm id}+f_{\rm C}+f_{\rm N},
+\]
+dove $\mathrm{C}$ e $\mathrm{N}$ indicano contributi coulombiani e nucleari.
+La separazione dipende dai gradi di libert\'a e dalle approssimazioni
+del modello; anche gli effetti di correlazione appartengono a $f$.
+Per ciascun contributo $X={\rm C,N}$ si applicano le stesse identit\'a:
+\[
+ \boxed{\mu_i^X=
+ \left.\frac{\partial f_X}{\partial n_i}\right|_{T,n_{j\ne i}}},
+ \qquad
+ \boxed{P_X=\sum_i n_i\mu_i^X-f_X}.
+\]
+\[
+ s_X=-\left.\frac{\partial f_X}{\partial T}\right|_{\{n_i\}},
+ \qquad
+ \varepsilon_X=f_X-
+ T\left.\frac{\partial f_X}{\partial T}\right|_{\{n_i\}}.
+\]
+\begin{itemize}
+ \item A $T=0$, $f=\varepsilon$: si parte dalla densit\'a di energia.
+ \item Neutralit\'a ed equilibrio $\beta$ usano i potenziali chimici
+ completi, $\mu_i=\mu_i^{\rm id}+\mu_i^{\rm C}+\mu_i^{\rm N}$.
+ \item La scelta di $f$ determina insieme pressione, composizione,
+ energia ed entropia: questo assicura la consistenza termodinamica.
+\item \textbf{Gradi di libert\'a: quali particelle descriviamo?} Un modello della crosta pu\'o trattare nuclei ed elettroni; un modello della materia nucleare uniforme tratta neutroni e protoni. Se si usano le masse fisiche dei nuclei, il loro legame interno \'e gi\'a incluso nelle masse: occorre evitare di conteggiarlo nuovamente.
+\item \textbf{Approssimazioni: quali effetti includiamo?} Il contributo coulombiano pu\'o comprendere il solo reticolo statico di Madelung oppure anche vibrazioni e schermaggio. Analogamente, le interazioni nucleari possono essere descritte mediante campi medi o trattamenti pi\'u dettagliati. La separazione dei contributi dipende dal modello adottato.
+\item \textbf{Correlazioni e consistenza termodinamica.} Le interazioni rendono dipendenti le distribuzioni delle particelle: per esempio, la repulsione rende meno probabile
+trovare due ioni molto vicini. Queste correlazioni modificano energia ed entropia, quindi devono contribuire a $f$. I loro effetti su pressione e potenziali chimici si ricavano
+derivando lo stesso $f$, contando ogni contributo una sola volta.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[t]{Coulomb nella crosta: dal reticolo alla pressione}
+\small\raggedright
+Consideriamo una sola specie di nuclei di carica $Ze$, densit\'a $n_I$,
+in un fondo elettronico uniforme e neutralizzante: $n_e=Zn_I$.
+Il raggio della sfera ionica e l'energia statica per nucleo sono
+\[
+ a_I=\left(\frac{3}{4\pi n_I}\right)^{1/3},
+ \qquad
+ E_{\rm C}^{\text{per nucleo}}
+ =-C_M\frac{Z^2\alpha\hbar c}{a_I},
+ \qquad C_M\simeq0.896,
+\]
+per un reticolo cubico a corpo centrato; $\alpha$ \'e la costante
+di struttura fine. A carica e struttura fissate,
+\[
+ f_{\rm C}=n_I E_{\rm C}^{\text{per nucleo}}
+ =-K_{\rm C}n_I^{4/3},
+ \quad
+ K_{\rm C}=C_M Z^2\alpha\hbar c
+ \left(\frac{4\pi}{3}\right)^{1/3}>0.
+\]
+\begin{columns}[T]
+    \begin{column}{0.4\textwidth}
+Per una compressione uniforme che conserva composizione e neutralit\'a:
+\[
+ \begin{aligned}
+ P_{\rm C}
+ &=n_I\frac{df_{\rm C}}{dn_I}-f_{\rm C}\\
+ &=-\frac43K_{\rm C}n_I^{4/3}+K_{\rm C}n_I^{4/3}
+ =\boxed{\frac13 f_{\rm C}<0}.
+ \end{aligned}
+\]
+    \end{column}
+    \begin{column}{0.6\textwidth}
+        \begin{align*}
+&n_I=\frac{N_I}{V},\ F_{\rm C}=Vf_{\rm C}(n_I),\ f_{\rm C}=-K_{\rm C}n_I^{4/3},\ K_{\rm C}>0,\\
+&\left(\frac{\partial n_I}{\partial V}\right)_{N_I}=-\frac{N_I}{V^2}=-\frac{n_I}{V},\\
+&P_{\rm C}=-\left(\frac{\partial F_{\rm C}}{\partial V}\right)_{T,N_I}=-\left[
+f_{\rm C}
++V\frac{df_{\rm C}}{dn_I}\left(-\frac{n_I}{V}\right)
+\right]
+=n_I\frac{df_{\rm C}}{dn_I}-f_{\rm C},\\
+&n_I\frac{df_{\rm C}}{dn_I}=-\frac43K_{\rm C}n_I^{4/3}=\frac43f_{\rm C},\\
+&P_{\rm C}=\frac43f_{\rm C}-f_{\rm C}=\boxed{\frac13f_{\rm C}<0}
+\end{align*}
+    \end{column}
+\end{columns}
+Il segno negativo riguarda il contributo elettrostatico del
+\emph{reticolo con il fondo neutralizzante}. La pressione totale
+comprende anche quella degli elettroni e gli altri contributi.
+Qui abbiamo considerato il solo termine statico di Madelung.
+{\scriptsize Rif.: Baiko, Potekhin e Yakovlev,
+\href{https://arxiv.org/abs/physics/0109018}{Phys. Rev. E 64, 057402 (2001)}.}
+\end{frame}
+
+\begin{frame}[t]{Interazioni nucleari: attrazione, repulsione e saturazione}
+\small\raggedright
+Un modello realistico fornisce $f_{\rm N}(T,n_n,n_p)$.
+Per illustrare il metodo a $T=0$, consideriamo un contributo che,
+in questo esempio, dipende soltanto da $n_B=n_n+n_p$:
+\[
+ \boxed{f_{\rm N}=-a n_B^2+b n_B^{\gamma+1}},
+ \qquad a,b>0,\quad\gamma>1.
+\]
+Il termine negativo rappresenta attrazione; quello positivo una
+repulsione che cresce pi\'u rapidamente con la densit\'a.
+Poich\'e $\partial n_B/\partial n_n=\partial n_B/\partial n_p=1$,
+\[
+ \mu_n^{\rm N}=\mu_p^{\rm N}
+ =\frac{df_{\rm N}}{dn_B}
+ =-2an_B+(\gamma+1)bn_B^\gamma.
+\]
+Quindi
+\[
+ \begin{aligned}
+ P_{\rm N}
+ &=n_n\mu_n^{\rm N}+n_p\mu_p^{\rm N}-f_{\rm N}\\
+ &=n_B\frac{df_{\rm N}}{dn_B}-f_{\rm N}
+ =\boxed{-a n_B^2+\gamma b n_B^{\gamma+1}}.
+ \end{aligned}
+\]
+\begin{itemize}
+ \item Con parametri opportuni, il bilancio con la pressione cinetica
+ produce un minimo di $e_{\rm sym}(n_B)$ e
+ $P_{\rm tot}(n_0)=0$ per la materia simmetrica.
+ \item Questo esempio trascura la dipendenza dall'asimmetria
+ neutroni--protoni: una EOS realistica deve descriverla per ricavare
+ la composizione e la pressione in equilibrio $\beta$.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[t]{Campi medi, riarrangiamento e temperatura finita}
+\small\raggedright
+L'esempio $f_{\rm int}=\frac12 A n^2$, con $A>0$ costante,
+descrive un contributo repulsivo: $\mu_{\rm int}=An$ e
+$P_{\rm int}=\frac12 An^2$.
+Se l'accoppiamento dipende dalla densit\'a, si deve derivare anche $A$:
+\[
+ f_{\rm int}=\frac12 A(n)n^2
+ \quad\Longrightarrow\quad
+ \begin{cases}
+ \displaystyle\mu_{\rm int}=A(n)n+\frac12n^2 A'(n),\\[2pt]
+ \displaystyle P_{\rm int}=\frac12A(n)n^2+\frac12n^3 A'(n).
+ \end{cases}
+\]
+I termini con $A'(n)$ sono contributi di \textbf{riarrangiamento}.
+Nei modelli nucleari con accoppiamenti dipendenti dalla densit\'a,
+contribuiscono alla consistenza tra energia, potenziali chimici e pressione.
+\begin{itemize}
+ \item \textbf{Campi medi.} Si risolvono anche le equazioni dei campi
+ ausiliari del modello. Masse efficaci, energie dei campi e potenziali
+ chimici devono provenire dallo stesso potenziale termodinamico.
+ \item \textbf{Temperatura finita.} Si usa $f(T,\{n_i\})$ e si ricavano
+ anche $s=-\partial_T f$ ed $\varepsilon=f-T\partial_T f$.
+ Un termine $f_X$ indipendente da $T$ ha $s_X=0$ a densit\'a fissate.
+ \item Nei modelli realistici le interazioni possono modificare lo
+ spettro delle particelle e quindi anche l'energia libera termica.
+\end{itemize}
+{\scriptsize Rif.: Finelli, Kaiser, Vretenar e Weise,
+\href{https://arxiv.org/abs/nucl-th/0307069}{arXiv:nucl-th/0307069}.}
+\end{frame}
+
+\begin{frame}[t]{Caso classico: l'integrale configurazionale.}
+\small\raggedright
+Consideriamo $N$ particelle classiche identiche, con
+$H=K(\{\mathbf p_i\})+U(\{\mathbf r_i\})$ e
+$K=\sum_i\mathbf p_i^2/(2m)$.
+Nell'ensemble canonico, $\beta=1/(k_BT)$:
+\[
+ Z_N(T,V)=\frac{1}{N!h^{3N}}
+ \int d^{3N}p\,d^{3N}r\,
+ e^{-\beta(K+U)}.
+\]
+Se $U$ dipende soltanto dalle posizioni, gli integrali sui momenti
+si separano e danno
+\[
+ Z_N=Z_{\rm id}Z_{\rm int},
+ \qquad
+ Z_{\rm id}=\frac{V^N}{N!\lambda_T^{3N}},
+ \qquad
+ \lambda_T=\frac{h}{\sqrt{2\pi mk_BT}},
+\]
+\[
+ \boxed{Z_{\rm int}
+ =\frac1{V^N}\int_V d^3r_1\cdots d^3r_N\,
+ e^{-\beta U(\mathbf r_1,\ldots,\mathbf r_N)}}.
+\]
+Questo \textbf{integrale configurazionale normalizzato} pesa ogni
+configurazione con la sua energia di interazione.
+Per $U=0$, $Z_{\rm int}=1$.
+Da $F=-k_BT\ln Z_N$ segue
+\[
+ F=F_{\rm id}-k_BT\ln Z_{\rm int},
+ \qquad
+ \boxed{f_{\rm int}=-\frac{k_BT}{V}\ln Z_{\rm int}}.
+\]
+Si ritrovano le correzioni termodinamiche della slide:
+\[
+ P_{\rm int}=k_BT
+ \left.\frac{\partial\ln Z_{\rm int}}{\partial V}\right|_{T,N},
+ \qquad
+ \mu_{\rm int}=-k_BT
+ \left.\frac{\partial\ln Z_{\rm int}}{\partial N}\right|_{T,V}.
+\]
+{\scriptsize Rif.: D. Tong,
+\href{https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S2.html}
+{Statistical Physics, sezione 2.5.1}.}
+\end{frame}
+
+\begin{frame}[t]{Caso quantistico: traccia e contributo delle interazioni}
+\small\raggedright
+\textbf{Significato di $\operatorname{Tr}_{N,\mathrm F}$.}
+$N$ indica un numero di particelle fissato; $\mathrm F$ seleziona
+gli stati fermionici antisimmetrici, che rispettano il principio di Pauli.
+La traccia \'e la somma degli elementi diagonali in una base
+ortonormale completa di questo spazio.
+Con $\hat H=\hat H_0+\hat H_{\rm int}$, scegliamo autostati
+$\hat H|a\rangle=E_a|a\rangle$:
+\[
+ \begin{aligned}
+ Z_N&=\operatorname{Tr}_{N,\mathrm F}e^{-\beta\hat H}
+ =\sum_a\langle a|e^{-\beta\hat H}|a\rangle
+ =\sum_a e^{-\beta E_a},\\
+ F&=-k_BT\ln Z_N.
+ \end{aligned}
+\]
+Gli $E_a$ sono energie dell'intero sistema di $N$ particelle.
+Gli operatori cinetico e di interazione in generale non commutano:
+il semplice integrale classico sulle posizioni non \'e sufficiente.
+Possiamo comunque \emph{definire}, agli stessi $T,V,N$,
+\[
+ Z_{\rm int}\equiv\frac{Z_N}{Z_{{\rm id},N}},
+ \qquad
+ \boxed{f_{\rm int}=-\frac{k_BT}{V}\ln Z_{\rm int}}.
+\]
+In generale $Z_{\rm int}\ne
+\operatorname{Tr}_{N,\mathrm F}e^{-\beta\hat H_{\rm int}}$:
+il rapporto misura l'effetto delle interazioni sul sistema completo.
+\textbf{Esempio di campo medio.}
+Se il modello sposta tutti i livelli di
+$\Delta E=AN^2/(2V)$, con $A$ costante, allora
+\[
+ Z_N=Z_{{\rm id},N}e^{-\beta\Delta E}
+ \quad\Longrightarrow\quad
+ f_{\rm int}=\frac{\Delta E}{V}
+ =\boxed{\frac12An^2},\qquad n=\frac NV.
+\]
+\begin{itemize}
+ \item In un calcolo realistico si impiegano campi medi, espansioni
+ a molti corpi o metodi Monte Carlo quantistici per determinare $F$.
+ Da $f=F/V$ si ricavano poi $P,\mu_i,s,\varepsilon$.
+ \item A $T\to0$, $F\to E_0$:
+ $f_{\rm int}\to(E_0-E_{0,\rm id})/V$, che pu\'o restare finito.
+\end{itemize}
+{\scriptsize Rif.: Benhar, Lovato e Tonetto,
+\href{https://arxiv.org/abs/2306.01351}
+{Properties of Hot Nuclear Matter, arXiv:2306.01351}.}
+\end{frame}
+
 
 \linkdest{mpgasfermi}
 \section{Gas di Fermi liberi}
@@ -976,7 +1329,7 @@ La stessa espressione interpola fra i limiti non relativistico e ultrarelativist
     \end{column}
     \begin{column}{0.5\textwidth}
         \begin{itemize}
-            \item $E(k)=\sqrt{k^2+m^2}$, $\mathbf v=\boldsymbol\nabla_{\mathbf k}E=\frac{\mathbf k}{E(k)}$. Quindi \mathbf k\cdot\mathbf v=k^2/E(k).
+            \item $E(k)=\sqrt{k^2+m^2}$, $\mathbf v=\boldsymbol\nabla_{\mathbf k}E=\frac{\mathbf k}{E(k)}$. Quindi $\mathbf k\cdot\mathbf v=k^2/E(k)$.
             \item L’isotropia rende equivalenti le tre direzioni spaziali, producendo il fattore $\frac13$: $P=\frac{g}{3(2\pi)^3}\int_{|\mathbf k|<k_F}d^3k\,\frac{k^2}{E(k)}$.
             \item Integrando gli angoli, $d^3k\to4\pi k^2\,dk$, ottieni $P=\frac{g}{6\pi^2}\int_0^{k_F}\frac{k^4}{\sqrt{k^2+m^2}}\,dk$.
         \end{itemize}
@@ -1339,7 +1692,6 @@ sezione VI.A, eq. (76).}
 \end{frame}
 
 \begin{frame}[t]{Riferimenti per EOS fredde e termiche}
-\vspace*{3mm}
 \small
 \begin{itemize}
 \item S. Typel et al., \emph{CompOSE Reference Manual}, sezioni 3.5--3.6
