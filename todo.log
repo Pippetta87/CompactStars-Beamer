@@ -80,3 +80,61 @@ la scelta di $\Gamma_{\rm th}$ \'e invece un'ipotesi fisica.
 Essa permette di ottenere $P$ conoscendo $n,Y,\varepsilon$,
 ma non determina da sola la temperatura: serve anche una
 relazione fra $\varepsilon_{\rm th}$ e $T$.
+
+Scambio dei nucleoni e principio di Pauli - aggiungere:
+\item \textbf{Origine dei fattori di scambio
+$(-1)^l$, $(-1)^{S+1}$ e $(-1)^{T+1}$.}
+
+Questi fattori descrivono lo \emph{scambio dei due nucleoni}.
+$S,T=0,1$ sono lo spin e l'isospin totali della coppia;
+ciascun nucleone ha invece $s=t=\tfrac12$.
+
+\textbf{Parte orbitale.}
+Lo scambio inverte la coordinata relativa:
+\[
+\boldsymbol r=\boldsymbol r_1-\boldsymbol r_2
+\longrightarrow-\boldsymbol r.
+\]
+Poich\'e
+\[
+Y_{lm}(-\widehat{\boldsymbol r})
+=(-1)^lY_{lm}(\widehat{\boldsymbol r}),
+\]
+l'autovalore dell'operatore di scambio spaziale \`e
+$P_r=(-1)^l$.
+
+\textbf{Parte di spin.}
+Si scambiano le due variabili di spin:
+$begin:math:display$
+\\begin\{aligned\}
+\|0\,0\\rangle
+\&\=\\frac\{\|\\uparrow\\downarrow\\rangle\-
+         \|\\downarrow\\uparrow\\rangle\}\{\\sqrt2\}\,
+\&\&P\_\\sigma\=\-1\,\\\\
+\|1\,0\\rangle
+\&\=\\frac\{\|\\uparrow\\downarrow\\rangle\+
+         \|\\downarrow\\uparrow\\rangle\}\{\\sqrt2\}\,
+\&\&P\_\\sigma\=\+1\.
+\\end\{aligned\}
+$end:math:display$
+Anche gli stati $|1,\pm1\rangle$ sono simmetrici.
+Il singoletto $S=0$ \`e dunque antisimmetrico,
+mentre il tripletto $S=1$ \`e simmetrico:
+$begin:math:display$
+\\boxed\{P\_\\sigma\=\(\-1\)\^\{S\+1\}\.\}
+$end:math:display$
+In generale, per due momenti identici $j$ accoppiati a $J$,
+il fattore di scambio \`e $(-1)^{2j-J}$.
+Per $j=\tfrac12$:
+\[
+(-1)^{1-S}=(-1)^{S+1},
+\qquad S=0,1.
+\]
+
+\textbf{Parte di isospin.}
+Due isospin $\tfrac12$ si accoppiano nello stesso modo:
+il singoletto $T=0$ \`e antisimmetrico e il tripletto
+$T=1$ \`e simmetrico. Pertanto
+\[
+\boxed{P_\tau=(-1)^{T+1}.}
+\]
