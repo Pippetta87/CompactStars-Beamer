@@ -138,3 +138,63 @@ $T=1$ \`e simmetrico. Pertanto
 \[
 \boxed{P_\tau=(-1)^{T+1}.}
 \]
+
+ Forma locale: centrale, spin-spin e tensoriale - Aggiungere:
+\item \textbf{Struttura tensoriale di $S_{12}$.}
+
+L'operatore $S_{12}$ accoppia due tensori di rango $2$,
+uno spaziale e uno di spin, formando uno scalare rispetto
+alle rotazioni totali.
+
+Dalla definizione:
+\[
+\begin{aligned}
+S_{12}
+&=3(\boldsymbol\sigma_1\cdot\hat{\boldsymbol r})
+    (\boldsymbol\sigma_2\cdot\hat{\boldsymbol r})
+  -\boldsymbol\sigma_1\cdot\boldsymbol\sigma_2\\
+&=\sum_{a,b}\sigma_{1a}\sigma_{2b}\,
+  \underbrace{(3\hat r_a\hat r_b-\delta_{ab})}_{Q_{ab}}.
+\end{aligned}
+\]
+La parte spaziale $Q_{ab}$ \`e un tensore simmetrico
+senza traccia:
+$begin:math:display$
+Q\_\{ab\}\=Q\_\{ba\}\,
+\\qquad
+\\sum\_aQ\_\{aa\}\=3\|\\hat\{\\boldsymbol r\}\|\^2\-3\=0\.
+$end:math:display$
+Essa corrisponde a un tensore sferico irriducibile
+di rango $2$. Infatti, nel prodotto di due vettori,
+$begin:math:display$
+1\\otimes1\=0\\oplus1\\oplus2\,
+$end:math:display$
+la simmetria elimina la parte antisimmetrica di rango $1$,
+mentre la sottrazione della traccia elimina la parte
+scalare di rango $0$. Rimane il rango $2$.
+
+Analogamente, dal prodotto dei due operatori di spin
+si seleziona la componente di rango $2$.
+In notazione di accoppiamento:
+$begin:math:display$
+S\_\{12\}
+\=\\sqrt\{24\\pi\}\\\,
+\\Bigl\[
+Y\_2\(\\hat\{\\boldsymbol r\}\)
+\\otimes
+\[\\boldsymbol\\sigma\_1\\otimes\\boldsymbol\\sigma\_2\]\_2
+\\Bigr\]\_\{00\}\.
+$end:math:display$
+Il pedice finale $00$ indica che i due tensori di rango $2$
+sono accoppiati a rango totale zero.
+
+Quindi $S_{12}$ \`e uno scalare rispetto alle rotazioni
+generate da $\boldsymbol J=\boldsymbol L+\boldsymbol S$,
+ma dipende dall'orientazione relativa fra spazio e spin:
+\[
+[J_a,S_{12}]=0,
+\qquad
+[L^2,S_{12}]\ne0.
+\]
+Conserva il momento angolare totale, ma pu\`o mescolare
+onde orbitali diverse, come ${}^3S_1$ e ${}^3D_1$ nel deutone.
