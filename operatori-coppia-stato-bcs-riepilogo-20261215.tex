@@ -1,0 +1,78 @@
+% Un frame riepilogativo da inserire dopo "Stato variazionale BCS".
+% Non richiede macro del progetto; non ridefinisce exp o altri comandi.
+% I due fattori k e -k qui raggruppati sono distinti (k non nullo).
+
+\begin{frame}[t]{Operatori di coppia e stato BCS: il collegamento}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Il primo frame definisce \textbf{operatori e interazione}; il secondo costruisce
+uno \textbf{stato coerente di molti neutroni} sul quale valutarli.
+
+\smallskip
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.48\textwidth}
+\textbf{Operatori: due convenzioni da distinguere.}
+Il singolo fattore BCS contiene
+\[
+P_{\mathbf k}^\dagger
+=a_{\mathbf k\uparrow}^\dagger a_{-\mathbf k\downarrow}^\dagger.
+\]
+Il singoletto del primo frame combina invece
+le due configurazioni:
+\[
+\boxed{b_{\mathbf k}^\dagger
+=\frac{P_{\mathbf k}^\dagger+P_{-\mathbf k}^\dagger}{\sqrt2}},
+\qquad b_{-\mathbf k}^\dagger=b_{\mathbf k}^\dagger.
+\]
+Per i $b^\dagger$ si usa un rappresentante per $\pm\mathbf k$,
+con normalizzazione coerente di $V_{kk'}$.
+I termini $V_{kk'}b_k^\dagger b_{k'}$ trasferiscono una coppia fra configurazioni.
+\end{column}
+\begin{column}{0.49\textwidth}
+\textbf{Stato: occupazione e coerenza.}
+\[
+|\mathrm{BCS}\rangle
+=\prod_{\mathbf k}(u_k+v_kP_{\mathbf k}^\dagger)|0\rangle.
+\]
+Con $|u_k|^2+|v_k|^2=1$, nel singolo blocco:
+\[
+|\phi_{\mathbf k}\rangle=u_k|00\rangle+v_k|11\rangle.
+\]
+\[
+\begin{aligned}
+\langle n_{\mathbf k\uparrow}\rangle
+&=\langle n_{-\mathbf k\downarrow}\rangle=|v_k|^2,\\
+\kappa_{\mathbf k}\equiv\langle P_{\mathbf k}\rangle&=u_k^*v_k.
+\end{aligned}
+\]
+Qui $|u_k|^2$, $|v_k|^2$ sono le probabilit\`a di
+occupazione vuota e doppia; $\kappa_{\mathbf k}$ ne misura la coerenza.
+Nel prodotto i fattori $\mathbf k$ e $-\mathbf k$ usano \emph{quattro stati distinti}.
+\end{column}
+\end{columns}
+
+\smallskip
+\textbf{Il singoletto ricompare raggruppando i due fattori.}
+Per $u_{-k}=u_k$, $v_{-k}=v_k$ (pairing singoletto isotropo):
+\[
+\begin{aligned}
+&(u_k+v_kP_{\mathbf k}^\dagger)(u_k+v_kP_{-\mathbf k}^\dagger)\\
+&\quad=\underbrace{u_k^2}_{0}
++\underbrace{\sqrt2\,u_kv_k\,b_{\mathbf k}^\dagger}_{2}
++\underbrace{v_k^2P_{\mathbf k}^\dagger P_{-\mathbf k}^\dagger}_{4}
+\quad\text{neutroni},
+\qquad \langle b_{\mathbf k}\rangle=\sqrt2\,u_k^*v_k.
+\end{aligned}
+\]
+\textbf{Principio variazionale.}
+Gli operatori definiscono $H$; i coefficienti $u_k,v_k$ si determinano minimizzando
+\[
+\mathcal E[u,v]=\langle\mathrm{BCS}|H-\mu N|\mathrm{BCS}\rangle,
+\qquad |u_k|^2+|v_k|^2=1,
+\]
+ottenendo le equazioni BCS e l'autoconsistenza del gap.
+\par\smallskip
+{\scriptsize Rif.: Bardeen--Cooper--Schrieffer,
+\href{https://doi.org/10.1103/PhysRev.108.1175}{\emph{Theory of Superconductivity}, Phys. Rev. 108, 1175 (1957)}, Sec.~II.\par}
+\end{frame}
