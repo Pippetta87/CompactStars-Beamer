@@ -1,0 +1,435 @@
+% Dodici frame Beamer da includere con \input{bcs-decoupling-origine-gap-passaggi-20261215}.
+% Sostituiscono "Decoupling di campo medio e definizione del gap".
+% Include un raccordo ai frame successivi su Bogoliubov ed equazione di gap.
+% Non si aggiungono section/subsection, destinazioni o macro del progetto.
+% P_k e' il blocco orientato del prodotto BCS, distinto dal b_k singoletto.
+% V include la convenzione di proiezione e normalizzazione del canale di pairing.
+% Si mantiene la convenzione del progetto: Delta=-V*kappa, H_pair=-Delta P^dagger+h.c.
+% Si scrive k_B esplicitamente nelle formule termiche.
+
+\begin{frame}[t]{Decoupling BCS: operatori e Hamiltoniana di partenza}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Studiamo materia omogenea con pairing singoletto. Per brevit\`a $k\equiv\mathbf k$.
+Usiamo gli operatori del \emph{singolo blocco orientato} del prodotto BCS:
+\[
+P_k^\dagger=a_{\mathbf k\uparrow}^\dagger a_{-\mathbf k\downarrow}^\dagger,
+\qquad
+P_k=a_{-\mathbf k\downarrow}a_{\mathbf k\uparrow}.
+\]
+$P_k^\dagger$ crea due neutroni nei due stati indicati; $P_k$ li annichila.
+I fattori della proiezione nel canale ${}^1S_0$ e della normalizzazione
+sono inclusi negli elementi di matrice $V_{kk'}$.
+\[
+\begin{aligned}
+H_{\rm int}
+&=\sum_{kk'}V_{kk'}P_k^\dagger P_{k'}\\
+&=\sum_{kk'}V_{kk'}
+a_{\mathbf k\uparrow}^\dagger a_{-\mathbf k\downarrow}^\dagger
+a_{-\mathbf k'\downarrow}a_{\mathbf k'\uparrow}.
+\end{aligned}
+\]
+\begin{itemize}
+\item $P_k^\dagger P_{k'}$ trasferisce una coppia dalla configurazione $k'$ a $k$.
+Il termine \`e \textbf{quartico negli operatori fermionici}.
+\item L'hermiticit\`a richiede $V_{kk'}=V_{k'k}^*$:
+$H_{\rm int}^\dagger=H_{\rm int}$, dopo aver scambiato gli indici muti.
+\item Ci concentriamo sul canale di pairing. Gli eventuali contributi medi
+normali possono essere raccolti nello spettro a particella singola $\epsilon_k$.
+\end{itemize}
+L'obiettivo \`e ricavare una Hamiltoniana quadratica, mantenendo la coerenza di coppia.
+\end{frame}
+
+\begin{frame}[t]{Origine della media anomala $\kappa_k$}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Nel singolo blocco, lo stato variazionale BCS \`e
+\[
+|\phi_k\rangle=u_k|00\rangle+v_k|11\rangle,
+\qquad |11\rangle=P_k^\dagger|00\rangle,
+\qquad |u_k|^2+|v_k|^2=1.
+\]
+Poich\'e $P_k|00\rangle=0$ e $P_k|11\rangle=|00\rangle$,
+\[
+\begin{aligned}
+\kappa_k\equiv\langle P_k\rangle
+&=(u_k^*\langle00|+v_k^*\langle11|)
+P_k(u_k|00\rangle+v_k|11\rangle)\\
+&=(u_k^*\langle00|+v_k^*\langle11|)v_k|00\rangle
+=\boxed{u_k^*v_k}.
+\end{aligned}
+\]
+\textbf{Questa \`e una definizione di media nello stato scelto, non un'ulteriore
+interazione.} Misura la coerenza fra occupazione vuota e doppia.
+\[
+\begin{aligned}
+\langle P_k^\dagger\rangle
+&=\langle(a_{-\mathbf k\downarrow}a_{\mathbf k\uparrow})^\dagger\rangle\\
+&=\langle a_{\mathbf k\uparrow}^\dagger a_{-\mathbf k\downarrow}^\dagger\rangle
+=\kappa_k^*.
+\end{aligned}
+\]
+\begin{itemize}
+\item La densit\`a normale $\langle a^\dagger a\rangle$ conta occupazioni;
+la media \emph{anomala} $\langle aa\rangle$ descrive la coerenza di pairing.
+\item Una media $\kappa_k\ne0$ \`e possibile nello stato BCS non proiettato
+su un numero esatto di particelle. Il numero medio viene vincolato mediante $\mu_n$.
+\item Coniugare un prodotto inverte gi\`a l'ordine degli operatori:
+qui non si aggiunge un ulteriore segno fermionico.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[t]{Il decoupling: identit\`a esatta e approssimazione}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Separiamo ogni operatore dalla sua media:
+\[
+P_k=\kappa_k+\delta P_k,\qquad
+P_k^\dagger=\kappa_k^*+\delta P_k^\dagger,
+\qquad\langle\delta P_k\rangle=0.
+\]
+La moltiplicazione \`e esatta:
+\[
+\begin{aligned}
+P_k^\dagger P_{k'}
+&=(\kappa_k^*+\delta P_k^\dagger)(\kappa_{k'}+\delta P_{k'})\\
+&=\kappa_k^*\kappa_{k'}+\kappa_k^*\delta P_{k'}
++\delta P_k^\dagger\kappa_{k'}+\delta P_k^\dagger\delta P_{k'}.
+\end{aligned}
+\]
+\textbf{Il passaggio approssimato} consiste nel trascurare
+$\delta P_k^\dagger\delta P_{k'}$, il prodotto delle fluttuazioni residue
+nel canale di coppia. Risostituendo $\delta P=P-\kappa$:
+\[
+\begin{aligned}
+P_k^\dagger P_{k'}
+&\simeq\kappa_k^*\kappa_{k'}
++\kappa_k^*(P_{k'}-\kappa_{k'})
++(P_k^\dagger-\kappa_k^*)\kappa_{k'}\\
+&=\boxed{P_k^\dagger\kappa_{k'}+\kappa_k^*P_{k'}-\kappa_k^*\kappa_{k'}}.
+\end{aligned}
+\]
+I termini costanti hanno coefficienti $+1,-1,-1$: ne resta uno con segno meno.
+Le $\kappa_k$ sono numeri complessi e commutano con gli operatori.
+\smallskip
+L'approssimazione \`e di \emph{campo medio nel canale di pairing};
+il campo risultante verr\`a determinato autoconsistentemente.
+\end{frame}
+
+\begin{frame}[t]{Origine di $\Delta_k$: il coefficiente del termine di coppia}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Sostituendo il decoupling nell'interazione compaiono tre contributi:
+\[
+\begin{aligned}
+H_{\rm int}^{\rm MF}
+={}&\underbrace{\sum_{kk'}V_{kk'}P_k^\dagger\kappa_{k'}}_{T_1}
++\underbrace{\sum_{kk'}V_{kk'}\kappa_k^*P_{k'}}_{T_2}
+-\sum_{kk'}V_{kk'}\kappa_k^*\kappa_{k'}.
+\end{aligned}
+\]
+Nel primo, $P_k^\dagger$ non dipende da $k'$:
+\[
+T_1=\sum_kP_k^\dagger
+\left(\sum_{k'}V_{kk'}\kappa_{k'}\right).
+\]
+\textbf{La definizione nasce da questo coefficiente:}
+\[
+\boxed{\Delta_k\equiv-\sum_{k'}V_{kk'}\kappa_{k'}}
+\quad\Longrightarrow\quad
+\boxed{T_1=-\sum_k\Delta_kP_k^\dagger}.
+\]
+Per vedere che cosa \`e stato mediato, definiamo
+\[
+\widehat{\mathcal F}_k\equiv\sum_{k'}V_{kk'}P_{k'},
+\qquad
+\langle\widehat{\mathcal F}_k\rangle
+=\sum_{k'}V_{kk'}\kappa_{k'}=-\Delta_k.
+\]
+La configurazione $k$ risente cos\`i della media delle altre configurazioni
+di coppia, pesata dall'interazione. Il segno meno \`e una convenzione:
+una volta scelto, va mantenuto nell'Hamiltoniana e nell'equazione di gap.
+\end{frame}
+
+\begin{frame}[t]{Perch\'e $\Delta_k$ \`e un campo medio di pairing?}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+\textbf{Campo medio} significa qui un coefficiente numerico complesso,
+generato dalle medie del mezzo, che agisce sulle particelle nell'Hamiltoniana efficace:
+\[
+\Delta_k=-\sum_{k'}V_{kk'}\kappa_{k'},\qquad
+H_{\rm pair}^{\rm MF}=-\sum_k(\Delta_kP_k^\dagger+\Delta_k^*P_k)+C.
+\]
+\begin{itemize}
+\item \textbf{Origine della sorgente.}
+Il potenziale medio normale \`e generato da occupazioni $\langle a^\dagger a\rangle$;
+qui la sorgente \`e la coerenza anomala $\kappa=\langle aa\rangle$.
+\item \textbf{Che cosa fa il campo.}
+Nel blocco $|00\rangle,|11\rangle$, con $|11\rangle=P_k^\dagger|00\rangle$,
+\[
+-\Delta_kP_k^\dagger|00\rangle=-\Delta_k|11\rangle,
+\qquad
+-\Delta_k^*P_k|11\rangle=-\Delta_k^*|00\rangle.
+\]
+$\Delta_k$ \`e dunque il coefficiente che mescola coerentemente
+occupazione vuota e doppia: ha le dimensioni di un'energia.
+\item \textbf{Che cosa deve ancora essere determinato.}
+La relazione $\Delta=-V\kappa$ identifica il campo, ma non ne assegna
+un valore esterno: $\kappa$ deve essere calcolata nello stato generato da quel campo.
+\end{itemize}
+\textbf{A questo stadio \`e definito il campo di pairing.}
+Il suo rapporto con una soglia nello spettro si dimostra solo diagonalizzando
+l'Hamiltoniana. Nel sistema omogeneo pu\`o dipendere da $k$ anche senza
+dipendere dalla posizione.
+\end{frame}
+
+\begin{frame}[t]{Origine variazionale: il campo coniugato a $\kappa_k^*$}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+La parte fattorizzata dell'energia nel canale di pairing \`e
+\[
+\mathcal E_{\rm pair}[\kappa,\kappa^*]
+=\sum_{kk'}V_{kk'}\kappa_k^*\kappa_{k'}.
+\]
+Nella variazione trattiamo $\kappa$ e $\kappa^*$ come variabili formalmente indipendenti:
+\[
+\begin{aligned}
+\delta\mathcal E_{\rm pair}
+&=\sum_{kk'}V_{kk'}\bigl(\delta\kappa_k^*\,\kappa_{k'}
++\kappa_k^*\,\delta\kappa_{k'}\bigr)\\
+&=-\sum_k\bigl(\Delta_k\,\delta\kappa_k^*
++\Delta_k^*\,\delta\kappa_k\bigr).
+\end{aligned}
+\]
+Si riconosce quindi
+\[
+\boxed{\frac{\partial\mathcal E_{\rm pair}}{\partial\kappa_k^*}
+=\sum_{k'}V_{kk'}\kappa_{k'}=-\Delta_k}.
+\]
+\begin{itemize}
+\item Il campo \`e il coefficiente energetico \emph{coniugato} alla variazione
+della coerenza di coppia, analogamente al ruolo di un potenziale coniugato a una densit\`a.
+\item Questa derivata \emph{identifica il campo}: non si impone che la sola
+$\partial\mathcal E_{\rm pair}/\partial\kappa_k^*$ sia zero.
+\item L'equilibrio richiede la variazione dell'\emph{intera} energia
+(o energia libera), con i vincoli sullo stato e sul numero medio di particelle.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[t]{Il coniugato hermitiano: somme, indici e segni}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Il secondo contributo del decoupling \`e
+\[
+T_2=\sum_{kk'}V_{kk'}\kappa_k^*P_{k'}
+=\sum_{k'}\left(\sum_kV_{kk'}\kappa_k^*\right)P_{k'}.
+\]
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.49\textwidth}
+\textbf{Coniugare la definizione di $\Delta_{k'}$.}
+\[
+\begin{aligned}
+\Delta_{k'}^*
+&=-\left(\sum_kV_{k'k}\kappa_k\right)^*\\
+&=-\sum_kV_{k'k}^*\kappa_k^*\\
+&=-\sum_kV_{kk'}\kappa_k^*.
+\end{aligned}
+\]
+Nell'ultima riga si usa l'hermiticit\`a:
+$V_{k'k}^*=V_{kk'}$.
+\end{column}
+\begin{column}{0.48\textwidth}
+\textbf{Riconoscere il coefficiente di $P_{k'}$.}
+\[
+\begin{aligned}
+T_2&=-\sum_{k'}\Delta_{k'}^*P_{k'}\\
+&=\boxed{-\sum_k\Delta_k^*P_k}.
+\end{aligned}
+\]
+L'ultimo passaggio rinomina l'indice muto $k'\to k$.
+I due termini sono quindi coniugati:
+\[
+(\Delta_kP_k^\dagger)^\dagger=\Delta_k^*P_k.
+\]
+\end{column}
+\end{columns}
+\smallskip
+Ritornando agli operatori fermionici:
+\[
+T_1+T_2=-\sum_k\left(
+\Delta_k a_{\mathbf k\uparrow}^\dagger a_{-\mathbf k\downarrow}^\dagger
++\Delta_k^*a_{-\mathbf k\downarrow}a_{\mathbf k\uparrow}\right).
+\]
+La sigla \emph{h.c.} indica il secondo termine, che rende hermitiana l'Hamiltoniana.
+\end{frame}
+
+\begin{frame}[t]{Il termine $C$: energia e doppio conteggio}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Il termine senza operatori proviene direttamente dal decoupling:
+\[
+\boxed{C=-\sum_{kk'}V_{kk'}\kappa_k^*\kappa_{k'}
+=\sum_k\kappa_k^*\Delta_k\in\mathbb R}.
+\]
+Per vedere perch\'e serve, prendiamo la media dell'espressione approssimata:
+\[
+\begin{aligned}
+\langle P_k^\dagger P_{k'}\rangle_{\rm MF}
+&=\kappa_k^*\langle P_{k'}\rangle
++\langle P_k^\dagger\rangle\kappa_{k'}-\kappa_k^*\kappa_{k'}\\
+&=\kappa_k^*\kappa_{k'}+\kappa_k^*\kappa_{k'}-\kappa_k^*\kappa_{k'}\\
+&=\kappa_k^*\kappa_{k'}.
+\end{aligned}
+\]
+Senza la sottrazione, la parte fattorizzata sarebbe contata due volte.
+\begin{itemize}
+\item \textbf{Costante rispetto agli operatori, non allo stato.}
+$C$ dipende da $\kappa$, quindi da $u_k,v_k$: va conservato nell'energia
+variazionale e nel confronto fra le soluzioni.
+\item \textbf{Esempio attrattivo costante.}
+Se $V_{kk'}=-G$, $G>0$, sull'insieme di stati attivo del modello,
+\[
+\Delta=G\sum_k\kappa_k,\qquad
+C=G\left|\sum_k\kappa_k\right|^2=\frac{|\Delta|^2}{G}.
+\]
+\end{itemize}
+Il valore di $C$ non altera la diagonalizzazione a campi fissati;
+\`e essenziale per confrontare energie e determinare il campo variando lo stato.
+\end{frame}
+
+\begin{frame}[t]{Hamiltoniana di campo medio: ricomporre tutti i termini}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Il numero medio di neutroni viene vincolato tramite $\mu_n$.
+Nel problema variazionale usiamo quindi $H-\mu_nN$:
+\[
+\xi_k\equiv\epsilon_k-\mu_n,\qquad
+H_0-\mu_nN=\sum_k\xi_k(n_{\mathbf k\uparrow}+n_{-\mathbf k\downarrow}).
+\]
+Qui $n_{\mathbf k\sigma}=a_{\mathbf k\sigma}^\dagger a_{\mathbf k\sigma}$;
+ogni stato a particella singola compare una volta nella somma con spin espliciti.
+Con $H_{\rm int}^{\rm MF}=T_1+T_2+C$ si ottiene
+\[
+\boxed{\begin{aligned}
+H_{\rm MF}-\mu_nN={}&
+\sum_k\xi_k\left(a_{\mathbf k\uparrow}^\dagger a_{\mathbf k\uparrow}
++a_{-\mathbf k\downarrow}^\dagger a_{-\mathbf k\downarrow}\right)\\
+&-\sum_k\left(\Delta_k a_{\mathbf k\uparrow}^\dagger a_{-\mathbf k\downarrow}^\dagger
++\Delta_k^*a_{-\mathbf k\downarrow}a_{\mathbf k\uparrow}\right)+C.
+\end{aligned}}
+\]
+\begin{itemize}
+\item La parte normale contiene $a^\dagger a$; la parte di pairing contiene
+$a^\dagger a^\dagger$ e $aa$. Ogni termine ha al massimo \emph{due} operatori fermionici.
+\item $C$ corregge l'energia; i termini con $\Delta_k$ mescolano configurazioni
+che differiscono per l'occupazione di una coppia nel quadro BCS.
+\item La procedura \`e un'approssimazione nel canale di pairing,
+con campo autoconsistente; non richiede uno sviluppo finito in potenze di $V$.
+\end{itemize}
+Questa \`e l'Hamiltoniana del frame originale, con il coniugato hermitiano esplicito.
+\end{frame}
+
+\begin{frame}[t]{Dal campo di pairing al gap nello spettro}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+La definizione $\Delta=-V\kappa$ identifica il campo medio.
+Il suo significato \emph{spettrale} emerge diagonalizzando l'Hamiltoniana.
+Nella base di Nambu $\Psi_k=(a_{\mathbf k\uparrow},a_{-\mathbf k\downarrow}^\dagger)^T$,
+\[
+\mathcal H_k=\begin{pmatrix}\xi_k&-\Delta_k\\-\Delta_k^*&-\xi_k\end{pmatrix}.
+\]
+\[
+\begin{aligned}
+0&=\det(\mathcal H_k-\lambda I)\\
+&=(\xi_k-\lambda)(-\xi_k-\lambda)-|\Delta_k|^2\\
+&=\lambda^2-\xi_k^2-|\Delta_k|^2,
+\end{aligned}
+\qquad
+\boxed{\lambda_\pm=\pm E_k,\quad E_k=\sqrt{\xi_k^2+|\Delta_k|^2}}.
+\]
+\begin{itemize}
+\item Nel sistema normale, $\Delta=0$, l'energia $|\xi_k|$ pu\`o annullarsi
+sulla superficie di Fermi.
+\item Per $\Delta_k=\Delta$ isotropo e non nullo, se lo spettro normale attraversa
+$\mu_n$, il minimo \`e $E_{\min}=|\Delta|$: questo \`e il gap delle quasiparticelle fermioniche.
+\item In questo caso una quasiparticella costa almeno $|\Delta|$;
+rompere una coppia creando due quasiparticelle richiede almeno $2|\Delta|$.
+I modi collettivi sono un'altra classe di eccitazioni.
+\end{itemize}
+Per un campo dipendente da $k$ il gap fisico \`e $\min_k E_k$;
+nel regime BCS isotropo \`e spesso circa $|\Delta(k_F)|$.
+\end{frame}
+
+\begin{frame}[t]{Autoconsistenza: come si determina il valore di $\Delta_k$}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Per un campo assegnato, diagonalizzare l'Hamiltoniana determina lo stato BCS
+e i suoi coefficienti. A $T=0$, con le convenzioni adottate,
+\[
+|u_k|^2=\frac12\left(1+\frac{\xi_k}{E_k}\right),\qquad
+|v_k|^2=\frac12\left(1-\frac{\xi_k}{E_k}\right),\qquad
+\kappa_k=u_k^*v_k=\frac{\Delta_k}{2E_k}.
+\]
+Ma quel campo deve essere proprio quello generato dalla media ottenuta:
+\[
+\boxed{\Delta_k=-\sum_{k'}V_{kk'}\kappa_{k'}
+=-\sum_{k'}V_{kk'}\frac{\Delta_{k'}}{2\sqrt{\xi_{k'}^2+|\Delta_{k'}|^2}}}.
+\]
+A temperatura finita si usa la media termica delle quasiparticelle:
+\[
+\kappa_k(T)=\frac{\Delta_k}{2E_k}
+\tanh\!\left(\frac{E_k}{2k_BT}\right),
+\qquad
+\Delta_k=-\sum_{k'}V_{kk'}\frac{\Delta_{k'}}{2E_{k'}}
+\tanh\!\left(\frac{E_{k'}}{2k_BT}\right).
+\]
+\begin{itemize}
+\item $\Delta=0$ \`e una soluzione normale. Le soluzioni non nulle
+vanno confrontate mediante energia a $T=0$ o energia libera a $T>0$, includendo $C$.
+\item A densit\`a assegnata si risolve anche l'equazione del numero per $\mu_n$.
+La temperatura e la densit\`a sono dati del problema; $\kappa$, $\Delta$ e $u,v$ sono risultati.
+\item Il gap BCS descrive il sistema di molte coppie; non coincide con
+l'energia di legame della singola coppia aggiunta al mare inerte nel problema di Cooper.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[t]{Origine delle definizioni: che cosa si sceglie e che cosa si calcola}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{@{}p{0.25\textwidth}p{0.71\textwidth}@{}}
+\textbf{Oggetto}&\textbf{Origine e significato}\\\hline
+$V_{kk'}$, $\epsilon_k$&Interazione e spettro scelti o calcolati nel modello microscopico.\\
+$P_k^\dagger$, $P_k$&Notazione per creare e annichilare una coppia nei due stati specificati.\\
+$\kappa_k=\langle P_k\rangle$&Media nello stato BCS: coerenza fra occupazione vuota e doppia.\\
+$\Delta_k=-\sum_{k'}V_{kk'}\kappa_{k'}$&Coefficiente di $-P_k^\dagger$ nel decoupling: campo medio complesso di pairing.\\
+$C=-\sum_{kk'}V_{kk'}\kappa_k^*\kappa_{k'}$&Controtermine che evita il doppio conteggio della parte fattorizzata dell'energia.\\
+$E_k=\sqrt{\xi_k^2+|\Delta_k|^2}$&Risultato della diagonalizzazione; il minimo misura il gap fermionico.\\
+\end{tabular}
+\end{center}
+\textbf{Il campo si chiude sullo stato che esso stesso determina:}
+si prova $\Delta$, si calcola $\kappa$, si richiede $\Delta=-V\kappa$.
+La soluzione fisica deve soddisfare anche i vincoli e la stabilit\`a termodinamica.
+\smallskip
+\par{\scriptsize\raggedright
+\textbf{Letture:}
+Bardeen--Cooper--Schrieffer,
+\href{https://doi.org/10.1103/PhysRev.108.1175}{\emph{Theory of Superconductivity}, Phys. Rev. 108, 1175 (1957)}, Sec.~II:
+stato variazionale, energia ed eccitazioni.\par
+Dean--Hjorth-Jensen,
+\href{https://arxiv.org/abs/nucl-th/0210033}{\emph{Pairing in nuclear systems: from neutron stars to finite nuclei}},
+Rev. Mod. Phys. 75, 607 (2003), Sec.~II.B: equazioni di gap in materia nucleare.\par}
+\end{frame}
