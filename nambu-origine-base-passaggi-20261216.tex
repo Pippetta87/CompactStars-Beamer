@@ -1,0 +1,214 @@
+% Cinque frame Beamer: origine dello spinore di Nambu e diagonalizzazione BCS.
+% Inserire prima dei frame sulla diagonalizzazione di Bogoliubov.
+% Blocco da includere con \input{nambu-origine-base-passaggi-20261216}.
+% Richiede amsmath e amssymb; non ridefinisce macro del progetto.
+% Convenzione: Delta_k=-sum_{k'} V_{kk'} kappa_{k'};
+% K=H_MF-mu_n N ha termini di pairing -Delta a^dagger b^dagger-h.c.
+
+\begin{frame}[t]{Origine della base di Nambu: gli operatori accoppiati}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Per un blocco di stati time-reversed abbreviamo
+\[
+a\equiv a_{\mathbf k\uparrow},\qquad
+b\equiv a_{-\mathbf k\downarrow},\qquad
+\xi_k=\epsilon_k-\mu_n.
+\]
+Assumiamo $\xi_{\mathbf k}=\xi_{-\mathbf k}$ e lavoriamo con
+$K=H_{\rm MF}-\mu_nN=\sum_kK_k+C$:
+\[
+\boxed{K_k=\xi_k(a^\dagger a+b^\dagger b)
+-\Delta_k a^\dagger b^\dagger-\Delta_k^*ba.}
+\]
+\begin{itemize}
+\item La parte normale contiene $a^\dagger a$ e $b^\dagger b$.
+La parte di pairing crea o annichila la coppia negli stati specificati.
+\item Le equazioni del moto generate da $K$ accoppiano proprio
+$a$ e $b^\dagger$:
+\[
+[a,K_k]=\xi_k a-\Delta_k b^\dagger,\qquad
+[b^\dagger,K_k]=-\Delta_k^*a-\xi_k b^\dagger.
+\]
+L'evoluzione di ciascuno coinvolge soltanto questi due operatori:
+\textbf{il sistema di equazioni si chiude su $(a,b^\dagger)$.}
+\end{itemize}
+Questo suggerisce la definizione dello \textbf{spinore di Nambu}:
+\[
+\boxed{\Psi_k=\begin{pmatrix}a\\ b^\dagger\end{pmatrix}
+=\begin{pmatrix}a_{\mathbf k\uparrow}\\
+a^\dagger_{-\mathbf k\downarrow}\end{pmatrix}},\qquad
+\Psi_k^\dagger=(a^\dagger,b).
+\]
+Le componenti sono \textbf{operatori}. La scelta raccoglie in un vettore
+gli operatori mescolati dal pairing, senza aggiungere una nuova ipotesi fisica.
+\end{frame}
+
+\begin{frame}[t]{I commutatori che suggeriscono la base di Nambu}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Gli operatori dei due stati distinti soddisfano
+\[
+\{a,a^\dagger\}=\{b,b^\dagger\}=1,\qquad
+\{a,b\}=\{a,b^\dagger\}=0,
+\]
+con le analoghe relazioni coniugate. Per calcolare i commutatori con un prodotto
+usiamo l'identit\`a
+\[
+[A,BC]=\{A,B\}C-B\{A,C\}.
+\]
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.48\textwidth}
+\textbf{1. Commutare $a$ con $K_k$.}
+\begin{align*}
+[a,a^\dagger a]&=\{a,a^\dagger\}a=a,\\
+[a,b^\dagger b]&=0,\\
+[a,a^\dagger b^\dagger]&=\{a,a^\dagger\}b^\dagger=b^\dagger,\\
+[a,ba]&=0.
+\end{align*}
+Quindi
+\[
+\boxed{[a,K_k]=\xi_k a-\Delta_k b^\dagger.}
+\]
+\end{column}
+\begin{column}{0.48\textwidth}
+\textbf{2. Commutare $b^\dagger$ con $K_k$.}
+\begin{align*}
+[b^\dagger,a^\dagger a]&=0,\\
+[b^\dagger,b^\dagger b]&=-b^\dagger\{b^\dagger,b\}=-b^\dagger,\\
+[b^\dagger,a^\dagger b^\dagger]&=0,\\
+[b^\dagger,ba]&=\{b^\dagger,b\}a=a.
+\end{align*}
+Quindi
+\[
+\boxed{[b^\dagger,K_k]=-\Delta_k^*a-\xi_k b^\dagger.}
+\]
+\end{column}
+\end{columns}
+\medskip
+I campi $\xi_k,\Delta_k$ sono coefficienti numerici fissati nel calcolo.
+Le altre coppie di stati non contribuiscono a questi commutatori.
+Le equazioni di Heisenberg $i\hbar\dot O=[O,K]$ sono qui scritte nel
+riferimento di fase associato a $K$, con energie relative a $\mu_n$.
+\end{frame}
+
+\begin{frame}[t]{Forma matriciale: origine di $-\xi_k$ e della costante}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+I coefficienti delle due equazioni del moto formano la matrice
+\[
+i\hbar\frac{d\Psi_k}{dt}=\mathcal H_k\Psi_k,\qquad
+\boxed{\mathcal H_k=\begin{pmatrix}
+\xi_k&-\Delta_k\\-\Delta_k^*&-\xi_k
+\end{pmatrix}}.
+\]
+Verifichiamo la riscrittura dell'Hamiltoniana moltiplicando esplicitamente:
+\begin{align*}
+\Psi_k^\dagger\mathcal H_k\Psi_k
+&=(a^\dagger,b)
+\begin{pmatrix}\xi_k a-\Delta_k b^\dagger\\
+-\Delta_k^*a-\xi_k b^\dagger\end{pmatrix}\\
+&=\xi_k a^\dagger a-\Delta_k a^\dagger b^\dagger
+-\Delta_k^*ba-\xi_kbb^\dagger\\
+&=\xi_k(a^\dagger a+b^\dagger b)
+-\Delta_k a^\dagger b^\dagger-\Delta_k^*ba-\xi_k,
+\end{align*}
+dove $bb^\dagger=1-b^\dagger b$. Pertanto
+\[
+\boxed{K_k=\Psi_k^\dagger\mathcal H_k\Psi_k+\xi_k},\qquad
+K=\sum_k\Psi_k^\dagger\mathcal H_k\Psi_k+C+\sum_k\xi_k.
+\]
+\begin{itemize}
+\item Il segno $-\xi_k$ nella seconda componente \`e richiesto
+dall'anticommutazione: $-\xi_kbb^\dagger=\xi_kb^\dagger b-\xi_k$.
+\item La matrice $\mathcal H_k$ agisce nello spazio a due componenti
+di Nambu; $K$ resta un operatore sullo spazio di Fock di molti neutroni.
+\item Il termine senza operatori non modifica lo spettro a campi fissati;
+deve essere mantenuto quando si confrontano energie o energie libere.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[t]{Che cosa significa spazio particella--lacuna?}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Lo spinore di Nambu mette insieme annichilazione e creazione di neutroni:
+\[
+\Psi_k=\begin{pmatrix}a_{\mathbf k\uparrow}\\
+a^\dagger_{-\mathbf k\downarrow}\end{pmatrix}.
+\]
+\begin{itemize}
+\item \textbf{Componente di tipo particella.}
+$a_{\mathbf k\uparrow}$ annichila un neutrone nello stato
+$(\mathbf k,\uparrow)$.
+\item \textbf{Componente di tipo lacuna.}
+$a^\dagger_{-\mathbf k\downarrow}=b^\dagger$ crea un neutrone partner.
+Per un orbitale occupato del riferimento normale, creare un neutrone
+riempie una lacuna, cio\`e la annichila.
+Introducendo gli operatori di lacuna
+\[
+h^\dagger\equiv b,\qquad h\equiv b^\dagger,\qquad
+n_h=h^\dagger h=bb^\dagger=1-b^\dagger b,
+\]
+si vede che togliere il neutrone crea la lacuna e aggiungerlo la riempie.
+\item Una lacuna \`e un'assenza rispetto al riferimento occupato;
+\textbf{non \`e un antineutrone}. La notazione di Nambu riorganizza
+gli stessi operatori e non introduce nuove specie fisiche.
+\end{itemize}
+\textbf{Distinguere operatori e ampiezze dello stato BCS.}
+\[
+|\phi_k\rangle=u_k|00\rangle+v_k|11\rangle,\qquad
+|11\rangle=a^\dagger b^\dagger|00\rangle.
+\]
+Qui $u_k,v_k$ sono numeri: ampiezze delle configurazioni vuota e doppia.
+Invece le componenti di $\Psi_k$ sono operatori che cambiano l'occupazione
+di un singolo stato. La diagonalizzazione collega le due descrizioni.
+\end{frame}
+
+\begin{frame}[t]{Dalla base di Nambu alle quasiparticelle di Bogoliubov}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Cerchiamo una combinazione degli operatori accoppiati che evolva
+con energia definita:
+\[
+\gamma_k=\alpha_k a+\beta_k b^\dagger,\qquad
+|\alpha_k|^2+|\beta_k|^2=1.
+\]
+La normalizzazione garantisce $\{\gamma_k,\gamma_k^\dagger\}=1$.
+Usando i commutatori gi\`a calcolati,
+\begin{align*}
+[\gamma_k,K_k]
+&=\alpha_k[a,K_k]+\beta_k[b^\dagger,K_k]\\
+&=(\alpha_k\xi_k-\beta_k\Delta_k^*)a
++(-\alpha_k\Delta_k-\beta_k\xi_k)b^\dagger.
+\end{align*}
+Imponiamo $[\gamma_k,K_k]=E\gamma_k$, cio\`e
+\[
+\begin{cases}
+\xi_k\alpha_k-\Delta_k^*\beta_k=E\alpha_k,\\
+-\Delta_k\alpha_k-\xi_k\beta_k=E\beta_k.
+\end{cases}
+\quad\Longleftrightarrow\quad
+(\alpha_k,\beta_k)\mathcal H_k=E(\alpha_k,\beta_k).
+\]
+Esistono soluzioni non nulle quando
+\[
+0=\det(\mathcal H_k-EI)=E^2-\xi_k^2-|\Delta_k|^2
+\quad\Longrightarrow\quad
+\boxed{E=\pm E_k,\qquad E_k=\sqrt{\xi_k^2+|\Delta_k|^2}}.
+\]
+\textbf{La base di Nambu raccoglie gli operatori mescolati dal pairing;
+Bogoliubov trova le combinazioni che diagonalizzano il problema.}
+Le energie di eccitazione sono positive, $E_k$: il ramo $+E_k$
+descrive un operatore di annichilazione di quasiparticella,
+il ramo $-E_k$ un operatore di creazione del modo partner.
+\par\medskip
+{\scriptsize\raggedright
+\textbf{Riferimento:} F.~von Oppen, Y.~Peng, F.~Pientka,
+\href{https://boulderschool.yale.edu/sites/default/files/files/lecture_Oppen.pdf}
+{\emph{Topological superconducting phases in one dimension}},
+App.~A: spinore di Nambu, forma BdG e operatori di Bogoliubov.\par}
+\end{frame}
