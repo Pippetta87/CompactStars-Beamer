@@ -1,0 +1,221 @@
+% Cinque frame che sostituiscono "Coefficienti di coerenza u e v".
+% Includere dopo la diagonalizzazione di Bogoliubov e prima dell'equazione di gap.
+% \input{coefficienti-coerenza-uv-passaggi-20261216}
+% Convenzione del progetto: H_pair=-Delta a^dagger b^dagger-h.c.
+% Le formule termiche mantengono k_B esplicito; porre k_B=1 nelle unita' naturali.
+% Non si aggiungono section/subsection, linkdest o ridefinizioni di macro.
+
+\begin{frame}[t]{Coefficienti di coerenza: il rapporto $v_k/u_k$}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Per il blocco $a\equiv a_{\mathbf k\uparrow}$,
+$b\equiv a_{-\mathbf k\downarrow}$, poniamo
+$\xi_k=\epsilon_k-\mu_n$ e scegliamo inizialmente
+$\Delta_k>0$, $u_k,v_k$ reali. Con la convenzione del progetto,
+\[
+\mathcal H_k=\begin{pmatrix}\xi_k&-\Delta_k\\
+-\Delta_k&-\xi_k\end{pmatrix},\qquad
+E_k=\sqrt{\xi_k^2+\Delta_k^2}>0.
+\]
+L'operatore di quasiparticella \`e
+$\gamma_{1k}=u_ka-v_kb^\dagger$.
+Con questi segni l'autovettore di energia $+E_k$ \`e
+$(u_k,-v_k)^T$:
+\[
+\mathcal H_k\begin{pmatrix}u_k\\-v_k\end{pmatrix}
+=E_k\begin{pmatrix}u_k\\-v_k\end{pmatrix}
+\quad\Longrightarrow\quad
+\begin{cases}
+\xi_ku_k+\Delta_kv_k=E_ku_k,\\
+-\Delta_ku_k+\xi_kv_k=-E_kv_k.
+\end{cases}
+\]
+Riordinando separatamente le due equazioni,
+\[
+\Delta_kv_k=(E_k-\xi_k)u_k,\qquad
+\Delta_ku_k=(E_k+\xi_k)v_k,
+\]
+quindi
+\[
+\boxed{\frac{v_k}{u_k}
+=\frac{E_k-\xi_k}{\Delta_k}
+=\frac{\Delta_k}{E_k+\xi_k}}.
+\]
+\textbf{Il segno meno nell'autovettore \`e essenziale} con gli elementi
+fuori diagonale $-\Delta_k$. L'equazione agli autovalori fissa il rapporto
+fra le ampiezze; la normalizzazione ne fissa i valori.
+\end{frame}
+
+\begin{frame}[t]{Coefficienti di coerenza: normalizzazione e prodotto}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Da $E_k^2=\xi_k^2+\Delta_k^2$ segue
+\[
+\Delta_k^2=(E_k-\xi_k)(E_k+\xi_k),\qquad
+\frac{v_k^2}{u_k^2}
+=\frac{(E_k-\xi_k)^2}{\Delta_k^2}
+=\frac{E_k-\xi_k}{E_k+\xi_k}.
+\]
+Imponiamo $u_k^2+v_k^2=1$:
+\begin{align*}
+u_k^2\left(1+\frac{v_k^2}{u_k^2}\right)&=1,\\
+u_k^2
+&=\frac{1}{1+\dfrac{E_k-\xi_k}{E_k+\xi_k}}
+=\frac{E_k+\xi_k}{2E_k}.
+\end{align*}
+Pertanto
+\[
+\boxed{u_k^2=\frac12\left(1+\frac{\xi_k}{E_k}\right)},\qquad
+\boxed{v_k^2=1-u_k^2=\frac12\left(1-\frac{\xi_k}{E_k}\right)}.
+\]
+Per ricavare il prodotto, moltiplichiamo le due formule:
+\begin{align*}
+u_k^2v_k^2
+&=\frac14\left(1-\frac{\xi_k^2}{E_k^2}\right)
+=\frac{E_k^2-\xi_k^2}{4E_k^2}
+=\frac{\Delta_k^2}{4E_k^2},\\
+u_kv_k&=\boxed{\frac{\Delta_k}{2E_k}}\qquad
+(\Delta_k>0,\ u_k,v_k\geq0).
+\end{align*}
+Queste sono le formule del frame originale: derivano dall'autovettore
+e dalla normalizzazione, senza una nuova ipotesi sull'interazione.
+\end{frame}
+
+\begin{frame}[t]{Occupazione, coerenza di coppia e fase del gap}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+A $T=0$, nel blocco di coppia,
+\[
+|\phi_k\rangle=u_k|00\rangle+v_k|11\rangle,\qquad
+|11\rangle=a^\dagger b^\dagger|00\rangle,\qquad
+|u_k|^2+|v_k|^2=1.
+\]
+$|u_k|^2$ \`e la probabilit\`a del blocco vuoto;
+$|v_k|^2$ quella del blocco occupato dalla coppia. Poich\'e
+$a|\phi_k\rangle=v_kb^\dagger|00\rangle$ e
+$ba|\phi_k\rangle=v_k|00\rangle$,
+\[
+\langle a^\dagger a\rangle=\langle b^\dagger b\rangle=|v_k|^2,
+\qquad
+\kappa_k\equiv\langle ba\rangle=u_k^*v_k.
+\]
+I limiti delle probabilit\`a chiariscono l'interpretazione:
+\[
+\begin{array}{c|c|l}
+\xi_k\gg|\Delta_k|&|v_k|^2\simeq0&\text{stati quasi vuoti sopra }\mu_n\\
+\xi_k\ll-|\Delta_k|&|v_k|^2\simeq1&\text{stati quasi occupati sotto }\mu_n\\
+\xi_k=0&|u_k|^2=|v_k|^2=\tfrac12&\text{mescolamento massimo}
+\end{array}
+\]
+\textbf{Gap complesso.} Se $\Delta_k=|\Delta_k|e^{i\varphi_k}$,
+scegliendo la fase comune in modo che $u_k\geq0$ sia reale,
+\[
+u_k=\sqrt{\frac12\left(1+\frac{\xi_k}{E_k}\right)},\qquad
+v_k=e^{i\varphi_k}\sqrt{\frac12\left(1-\frac{\xi_k}{E_k}\right)},
+\qquad E_k=\sqrt{\xi_k^2+|\Delta_k|^2}.
+\]
+Quindi $u_k^*v_k=\Delta_k/(2E_k)$: il gap fissa anche la fase relativa.
+Con questa scelta, l'autovettore di Nambu di energia $+E_k$ \`e
+$(u_k,-v_k^*)^T$; nel caso reale torna $(u_k,-v_k)^T$.
+\end{frame}
+
+\begin{frame}[t]{A temperatura finita: occupazione degli stati}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Per svolgere i conti torniamo a $u_k,v_k$ reali. La trasformazione
+di Bogoliubov e la sua inversa sono
+\[
+\begin{cases}
+\gamma_{1k}=u_ka-v_kb^\dagger,\\
+\gamma_{2k}=u_kb+v_ka^\dagger,
+\end{cases}
+\qquad
+\begin{cases}
+a=u_k\gamma_{1k}+v_k\gamma_{2k}^\dagger,\\
+b=u_k\gamma_{2k}-v_k\gamma_{1k}^\dagger.
+\end{cases}
+\]
+Poich\'e $K_k=E_k(\gamma_{1k}^\dagger\gamma_{1k}
++\gamma_{2k}^\dagger\gamma_{2k})+\text{costante}$, in equilibrio termico
+\[
+\langle\gamma_{ik}^\dagger\gamma_{jk}\rangle=\delta_{ij}f(E_k),\qquad
+f(E_k)=\frac{1}{e^{E_k/(k_BT)}+1},\qquad
+\langle\gamma_{ik}\gamma_{jk}\rangle=0.
+\]
+L'anticommutazione d\`a inoltre
+$\langle\gamma_{ik}\gamma_{ik}^\dagger\rangle=1-f(E_k)$.
+Espandendo l'occupazione del neutrone,
+\begin{align*}
+a^\dagger a
+&=u_k^2\gamma_{1k}^\dagger\gamma_{1k}
++v_k^2\gamma_{2k}\gamma_{2k}^\dagger
++u_kv_k(\gamma_{1k}^\dagger\gamma_{2k}^\dagger
++\gamma_{2k}\gamma_{1k}),\\
+n_k\equiv\langle a^\dagger a\rangle
+&=u_k^2f(E_k)+v_k^2[1-f(E_k)]\\
+&=v_k^2+(u_k^2-v_k^2)f(E_k)\\
+&=\boxed{\frac12\left[1-\frac{\xi_k}{E_k}
+\bigl(1-2f(E_k)\bigr)\right]}.
+\end{align*}
+La stessa occupazione vale per $b$. A $T=0$, $f(E_k)=0$ e
+$n_k=v_k^2$; a temperatura finita si aggiungono le occupazioni termiche
+delle quasiparticelle.
+\end{frame}
+
+\begin{frame}[t]{A temperatura finita: origine del fattore $\tanh$}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Dalla trasformazione inversa calcoliamo la media anomala:
+\begin{align*}
+ba
+&=(u_k\gamma_{2k}-v_k\gamma_{1k}^\dagger)
+(u_k\gamma_{1k}+v_k\gamma_{2k}^\dagger)\\
+&=u_k^2\gamma_{2k}\gamma_{1k}
++u_kv_k\gamma_{2k}\gamma_{2k}^\dagger
+-u_kv_k\gamma_{1k}^\dagger\gamma_{1k}
+-v_k^2\gamma_{1k}^\dagger\gamma_{2k}^\dagger.
+\end{align*}
+Nella media termica il primo e l'ultimo termine si annullano, mentre
+\[
+\kappa_k(T)\equiv\langle ba\rangle
+=u_kv_k\bigl([1-f(E_k)]-f(E_k)\bigr)
+=\frac{\Delta_k}{2E_k}[1-2f(E_k)].
+\]
+Ponendo $x=E_k/(k_BT)$, il fattore termico si riscrive
+\[
+1-2f(E_k)=1-\frac{2}{e^x+1}
+=\frac{e^x-1}{e^x+1}
+=\tanh\!\left(\frac{x}{2}\right).
+\]
+Pertanto, anche ripristinando un gap complesso,
+\[
+\boxed{\kappa_k(T)=\frac{\Delta_k}{2E_k}
+\tanh\!\left(\frac{E_k}{2k_BT}\right)},\qquad
+\boxed{n_k(T)=\frac12\left[1-\frac{\xi_k}{E_k}
+\tanh\!\left(\frac{E_k}{2k_BT}\right)\right]}.
+\]
+\begin{itemize}
+\item A $T=0$ si recuperano $\kappa_k=u_k^*v_k=\Delta_k/(2E_k)$
+e $n_k=|v_k|^2$.
+\item Il fattore $\tanh$ modifica le \textbf{medie termiche}.
+I coefficienti di coerenza mantengono la stessa forma algebrica,
+con $\Delta_k(T)$ e $\mu_n(T)$ determinati autoconsistentemente.
+\end{itemize}
+{\scriptsize\raggedright
+\textbf{Riferimenti:} Bardeen--Cooper--Schrieffer,
+\href{https://doi.org/10.1103/PhysRev.108.1175}
+{\emph{Theory of Superconductivity}}, Phys.~Rev.~108, 1175 (1957),
+Sec.~II--III; von Oppen--Peng--Pientka,
+\href{https://boulderschool.yale.edu/sites/default/files/files/lecture_Oppen.pdf}
+{\emph{Topological superconducting phases in one dimension}}, App.~A.\par}
+\end{frame}
