@@ -1,0 +1,221 @@
+% Cinque frame Beamer: derivazione dell'equazione del numero in materia neutronica BCS.
+% Sostituiscono "Equazione del numero e autoconsistenza".
+% Inserire dopo i frame sull'equazione di gap.
+% \input{equazione-numero-neutroni-bcs-passaggi-20261216}
+% Unita': hbar=1; k_B e' esplicito nelle formule termiche.
+% V calligrafico indica il volume; la somma sui k copre tutto lo spazio dei momenti.
+% Non si aggiungono section/subsection, linkdest o ridefinizioni di macro.
+
+\begin{frame}[t]{Equazione del numero: dall'operatore alla densit\`a}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Consideriamo materia neutronica omogenea, non polarizzata, nel quadro BCS
+con pairing singoletto isotropo. Nel volume $\mathcal V$, l'operatore
+che conta i neutroni \`e
+\[
+\boxed{\widehat N_n=\sum_{\mathbf k,\sigma}
+a^\dagger_{\mathbf k\sigma}a_{\mathbf k\sigma}},
+\qquad
+\boxed{n_n=\frac{\langle\widehat N_n\rangle}{\mathcal V}}.
+\]
+Definiamo l'occupazione media di un singolo stato di spin:
+\[
+\bar n_k\equiv
+\langle a^\dagger_{\mathbf k\uparrow}a_{\mathbf k\uparrow}\rangle
+=\langle a^\dagger_{\mathbf k\downarrow}a_{\mathbf k\downarrow}\rangle.
+\]
+La somma sui due spin si svolge esplicitamente:
+\begin{align*}
+\langle\widehat N_n\rangle
+&=\sum_{\mathbf k}\left(
+\langle a^\dagger_{\mathbf k\uparrow}a_{\mathbf k\uparrow}\rangle
++\langle a^\dagger_{\mathbf k\downarrow}a_{\mathbf k\downarrow}\rangle
+\right)\\
+&=2\sum_{\mathbf k}\bar n_k,
+\qquad
+\boxed{n_n=\frac{2}{\mathcal V}\sum_{\mathbf k}\bar n_k}.
+\end{align*}
+\begin{itemize}
+\item $\bar n_k$ \`e un numero adimensionale tra $0$ e $1$:
+misura l'occupazione di uno stato a particella singola.
+\item $n_n$ \`e una densit\`a: numero medio di neutroni per unit\`a di volume.
+\item Il fattore $2$ conta i \textbf{due stati di spin}.
+La somma su $\mathbf k$ percorre tutto lo spazio dei momenti.
+\end{itemize}
+Per ricavare l'equazione del numero resta da calcolare $\bar n_k$
+nello stato BCS, oppure nella sua generalizzazione termica.
+\end{frame}
+
+\begin{frame}[t]{Occupazione BCS: trasformazione inversa e media termica}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Abbreviamo $a=a_{\mathbf k\uparrow}$,
+$b=a_{-\mathbf k\downarrow}$ e scegliamo inizialmente $u_k,v_k$ reali.
+La trasformazione di Bogoliubov e la sua inversa sono
+\[
+\begin{cases}
+\gamma_{1k}=u_ka-v_kb^\dagger,\\
+\gamma_{2k}=u_kb+v_ka^\dagger,
+\end{cases}
+\qquad
+\begin{cases}
+a=u_k\gamma_{1k}+v_k\gamma_{2k}^\dagger,\\
+b=u_k\gamma_{2k}-v_k\gamma_{1k}^\dagger.
+\end{cases}
+\]
+Moltiplichiamo $a^\dagger$ per $a$:
+\begin{align*}
+a^\dagger a
+&=(u_k\gamma_{1k}^\dagger+v_k\gamma_{2k})
+(u_k\gamma_{1k}+v_k\gamma_{2k}^\dagger)\\
+&=u_k^2\gamma_{1k}^\dagger\gamma_{1k}
++v_k^2\gamma_{2k}\gamma_{2k}^\dagger\\
+&\quad+u_kv_k(\gamma_{1k}^\dagger\gamma_{2k}^\dagger
++\gamma_{2k}\gamma_{1k}).
+\end{align*}
+In equilibrio termico, per le quasiparticelle,
+\[
+\langle\gamma_{ik}^\dagger\gamma_{jk}\rangle
+=\delta_{ij}f(E_k),\qquad
+f(E_k)=\frac{1}{e^{E_k/(k_BT)}+1},\qquad
+\langle\gamma_{ik}\gamma_{jk}\rangle=0.
+\]
+L'anticommutazione d\`a
+$\langle\gamma_{2k}\gamma_{2k}^\dagger\rangle=1-f(E_k)$.
+Quindi
+\[
+\boxed{\bar n_k=u_k^2f(E_k)+v_k^2[1-f(E_k)]
+=v_k^2+(u_k^2-v_k^2)f(E_k)}.
+\]
+$f(E_k)$ \`e l'occupazione della quasiparticella;
+$\bar n_k$ \`e quella del neutrone, ricostruita dalla trasformazione.
+\end{frame}
+
+\begin{frame}[t]{Dai coefficienti di coerenza alla distribuzione BCS}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+I coefficienti di coerenza soddisfano, anche per un gap complesso,
+\[
+|v_k|^2=\frac12\left(1-\frac{\xi_k}{E_k}\right),\qquad
+|u_k|^2-|v_k|^2=\frac{\xi_k}{E_k},
+\]
+\[
+\xi_k=\epsilon(k)-\mu_n,\qquad
+E_k=\sqrt{\xi_k^2+|\Delta(k)|^2}.
+\]
+Le fasi non cambiano l'occupazione: nella formula precedente
+si sostituiscono $u_k^2,v_k^2$ con $|u_k|^2,|v_k|^2$.
+Inserendo le espressioni esplicite,
+\begin{align*}
+\bar n_k
+&=|v_k|^2+(|u_k|^2-|v_k|^2)f(E_k)\\
+&=\frac12\left(1-\frac{\xi_k}{E_k}\right)
++\frac{\xi_k}{E_k}f(E_k)\\
+&=\frac12\left[1-\frac{\xi_k}{E_k}
+\bigl(1-2f(E_k)\bigr)\right].
+\end{align*}
+Ponendo $x=E_k/(k_BT)$, ricaviamo
+\[
+1-2f(E_k)=1-\frac{2}{e^x+1}
+=\frac{e^x-1}{e^x+1}
+=\tanh\!\left(\frac{x}{2}\right).
+\]
+Pertanto, per \textbf{un singolo stato di spin},
+\[
+\boxed{\bar n_k=\frac12\left[
+1-\frac{\xi_k}{E_k}
+\tanh\!\left(\frac{E_k}{2k_BT}\right)\right]}.
+\]
+Il potenziale chimico dei neutroni \`e gi\`a contenuto in $\xi_k$ e in $E_k$;
+la distribuzione termica delle quasiparticelle usa l'energia positiva $E_k$.
+\end{frame}
+
+\begin{frame}[t]{Dalla somma sui momenti all'integrale per $n_n$}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+In una scatola cubica con condizioni periodiche,
+$\mathcal V=L^3$, $k_i=2\pi n_i/L$.
+Ogni stato occupa una cella di volume
+$\delta^3k=(2\pi)^3/\mathcal V$ nello spazio dei momenti. Perci\`o
+\[
+\frac1{\mathcal V}\sum_{\mathbf k}F(\mathbf k)
+=\frac1{(2\pi)^3}\sum_{\mathbf k}F(\mathbf k)\,\delta^3k
+\ \longrightarrow\
+\int\frac{d^3k}{(2\pi)^3}F(\mathbf k).
+\]
+Ora sostituiamo la distribuzione BCS nella densit\`a:
+\begin{align*}
+n_n
+&=\frac{2}{\mathcal V}\sum_{\mathbf k}
+\frac12\left[1-\frac{\xi_k}{E_k}
+\tanh\!\left(\frac{E_k}{2k_BT}\right)\right]\\
+&=\frac1{\mathcal V}\sum_{\mathbf k}
+\left[1-\frac{\xi_k}{E_k}
+\tanh\!\left(\frac{E_k}{2k_BT}\right)\right].
+\end{align*}
+\textbf{Il fattore $2$ degli spin cancella il $1/2$ dei coefficienti di coerenza.}
+Nel limite termodinamico,
+\[
+\boxed{n_n=\int\frac{d^3k}{(2\pi)^3}
+\left[1-\frac{\xi_k}{E_k}
+\tanh\!\left(\frac{E_k}{2k_BT}\right)\right]}.
+\]
+Se il sistema \`e isotropo, $d^3k=4\pi k^2dk$ dopo integrazione angolare:
+\[
+\boxed{n_n=\frac1{2\pi^2}\int_0^\infty k^2\,dk\,
+\left[1-\frac{\xi_k}{E_k}
+\tanh\!\left(\frac{E_k}{2k_BT}\right)\right]}.
+\]
+Qui $\hbar=1$ e $k_B$ \`e esplicito; nel frame originale si usa anche $k_B=1$.
+\end{frame}
+
+\begin{frame}[t]{Limiti di controllo ed equazione del numero}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+\textbf{1. Limite $T=0$.}
+Per $T\to0$, $\tanh[E_k/(2k_BT)]\to1$ e si recupera
+\[
+n_n=\int\frac{d^3k}{(2\pi)^3}
+\left(1-\frac{\xi_k}{E_k}\right)
+=\boxed{2\int\frac{d^3k}{(2\pi)^3}|v_k|^2}.
+\]
+\textbf{2. Limite normale a $T=0$.}
+Quando $\Delta(k)\to0$, $E_k\to|\xi_k|$, quindi
+\[
+|v_k|^2\ \longrightarrow\
+\frac12\bigl[1-\operatorname{sgn}(\xi_k)\bigr]
+=\Theta(-\xi_k)=\Theta(\mu_n-\epsilon(k)).
+\]
+Per un gas libero isotropo, gli stati occupati hanno $k<k_F$:
+\[
+n_n=2\,\frac{4\pi}{(2\pi)^3}\int_0^{k_F}k^2\,dk
+=\frac1{\pi^2}\frac{k_F^3}{3}
+=\boxed{\frac{k_F^3}{3\pi^2}}.
+\]
+\textbf{3. Autoconsistenza a densit\`a assegnata.}
+L'equazione del numero impone il numero medio di neutroni per unit\`a di volume:
+\begin{itemize}
+\item si risolvono insieme l'equazione di gap per $\Delta(k)$
+e l'equazione del numero per $\mu_n$;
+\item se necessario, si determinano anche lo spettro $\epsilon(k)$,
+la massa efficace e i campi medi del modello.
+\end{itemize}
+Nella materia stellare la composizione deve inoltre soddisfare
+neutralit\`a elettrica e $\beta$-equilibrio.
+\par\medskip
+{\scriptsize\raggedright
+\textbf{Riferimento:} Bardeen--Cooper--Schrieffer,
+\href{https://doi.org/10.1103/PhysRev.108.1175}
+{\emph{Theory of Superconductivity}}, Phys.~Rev.~108, 1175 (1957),
+Sec.~II--III: coefficienti di coerenza e occupazioni termiche.\par}
+\end{frame}
