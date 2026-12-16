@@ -1,0 +1,261 @@
+% Sei frame Beamer di raccordo concettuale: Cooper, campo medio e quasiparticelle.
+% Inserire dopo i frame sulla diagonalizzazione e sui coefficienti u,v,
+% prima dell'equazione di gap, come riepilogo della costruzione BCS.
+% \input{quasiparticelle-dal-potenziale-al-campo-medio-20261216}
+% Convenzione: Delta=-V*kappa; H_pair=-Delta P^dagger-Delta^*P+C.
+% Nel caso illustrativo si scelgono u,v e Delta reali.
+% Non si aggiungono section/subsection, linkdest o macro del progetto.
+
+\begin{frame}[t]{Dal problema di Cooper alla descrizione BCS}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Partiamo dall'interazione tra neutroni $V_{nn}$, proiettata nel canale
+di pairing scelto, per esempio $ {}^1S_0$. Il potenziale resta
+l'input microscopico; cambia il problema di molti corpi che trattiamo.
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{0.19\textwidth}p{0.36\textwidth}p{0.38\textwidth}@{}}
+\textbf{Aspetto}&\textbf{Problema di Cooper}&\textbf{Descrizione BCS}\\\hline
+Gradi di libert\`a&
+Due neutroni aggiunti sopra il mare di Fermi.&
+Occupazioni correlate di tutti i blocchi di pairing attivi.\\
+Mare di Fermi&
+Il riferimento \`e congelato.&
+Lo stato di riferimento viene determinato variazionalmente.\\
+Risultato&
+Stato ed energia della singola coppia nel mezzo ideale.&
+Stato superfluido di molti neutroni e sue eccitazioni.
+\end{tabular}
+\end{center}
+Per un blocco orientato definiamo
+\[
+P_k^\dagger=a^\dagger_{\mathbf k\uparrow}
+a^\dagger_{-\mathbf k\downarrow},\qquad
+P_k=a_{-\mathbf k\downarrow}a_{\mathbf k\uparrow}.
+\]
+Lo stato variazionale BCS mette in sovrapposizione occupazione vuota
+e doppia di ciascun blocco:
+\[
+|\mathrm{BCS}\rangle=\prod_{\mathbf k}(u_k+v_kP_k^\dagger)|0\rangle,
+\qquad |u_k|^2+|v_k|^2=1.
+\]
+\textbf{Lo stato di molti corpi fornisce le medie per il decoupling.}
+La media $\kappa_k=\langle P_k\rangle$ viene calcolata in questo stato
+e riassume la coerenza di coppia del mezzo.
+\end{frame}
+
+\begin{frame}[t]{Il passaggio preciso: dal potenziale al campo di pairing}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+L'interazione di partenza \`e quartica negli operatori dei neutroni:
+\[
+H_{\rm int}=\sum_{kk'}V_{kk'}P_k^\dagger P_{k'},\qquad
+\kappa_k=\langle P_k\rangle,\qquad
+\delta P_k=P_k-\kappa_k.
+\]
+Trascurando il prodotto delle fluttuazioni
+$\delta P_k^\dagger\delta P_{k'}$, il decoupling fornisce
+\[
+P_k^\dagger P_{k'}\simeq
+P_k^\dagger\kappa_{k'}+\kappa_k^*P_{k'}
+-\kappa_k^*\kappa_{k'}.
+\]
+\textbf{Qui viene introdotta l'approssimazione di campo medio:}
+una parte dell'interazione con le altre configurazioni di coppia
+\`e sostituita dalla sua media nello stato di molti neutroni.
+Raccogliendo i coefficienti degli operatori,
+\[
+\boxed{\Delta_k=-\sum_{k'}V_{kk'}\kappa_{k'}},\qquad
+\boxed{H_{\rm pair}^{\rm MF}
+=-\sum_k(\Delta_kP_k^\dagger+\Delta_k^*P_k)+C},
+\]
+\[
+C=-\sum_{kk'}V_{kk'}\kappa_k^*\kappa_{k'}.
+\]
+\begin{itemize}
+\item $\Delta_k$ \`e un coefficiente numerico complesso con dimensioni
+di energia: il campo medio nel canale di pairing.
+\item Il potenziale $V_{kk'}$ rimane nella definizione di $\Delta_k$;
+il suo effetto \`e raccolto nelle medie $\kappa_{k'}$ pesate dall'interazione.
+\item Lo stato generato da $\Delta_k$ deve restituire proprio
+le medie che lo producono: $\Delta=-V\kappa$ \`e una condizione
+di \textbf{autoconsistenza}.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[t]{Campo medio normale e campo medio di pairing}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Nel modello possono essere presenti due contributi medi distinti:
+le medie normali $\langle a^\dagger a\rangle$ entrano nello spettro,
+le medie anomale $\langle aa\rangle$ nel campo di pairing.
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{0.18\textwidth}p{0.35\textwidth}p{0.40\textwidth}@{}}
+\textbf{Campo}&\textbf{Termine efficace}&\textbf{Ruolo}\\\hline
+Normale $U(k)$&
+$U(k)a_k^\dagger a_k$&
+Modifica lo spettro.\\
+Pairing $\Delta_k$&
+$-\Delta_kP_k^\dagger-\Delta_k^*P_k$&
+Mescola particella e lacuna.
+\end{tabular}
+\end{center}
+Un campo normale poteva essere gi\`a incluso nello spettro:
+\[
+\epsilon(k)=\frac{k^2}{2m}+U(k),\qquad
+\xi_k=\epsilon(k)-\mu_n
+\qquad(\hbar=1).
+\]
+Il pairing aggiunge gli elementi fuori diagonale nella rappresentazione
+di Nambu:
+\[
+\Psi_k=\begin{pmatrix}a_{\mathbf k\uparrow}\\
+a^\dagger_{-\mathbf k\downarrow}\end{pmatrix},\qquad
+\mathcal H_k=
+\begin{pmatrix}\xi_k&-\Delta_k\\-\Delta_k^*&-\xi_k\end{pmatrix}.
+\]
+L'Hamiltoniana di campo medio \`e \textbf{quadratica nei fermioni}:
+si tratta come un problema efficace a un corpo
+\textbf{nello spazio particella--lacuna}.
+Il campo $\Delta_k$ mescola le due componenti; il campo $U(k)$
+\`e gi\`a contenuto in $\xi_k$.
+\end{frame}
+
+\begin{frame}[t]{Perch\'e l'eccitazione \`e una quasiparticella?}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Una volta costruita l'Hamiltoniana efficace, la trasformazione di
+Bogoliubov identifica gli operatori che la diagonalizzano.
+Con $a=a_{\mathbf k\uparrow}$, $b=a_{-\mathbf k\downarrow}$
+e $u_k,v_k$ reali,
+\[
+\boxed{\gamma^\dagger_{1k}=u_ka^\dagger-v_kb}
+=u_ka^\dagger_{\mathbf k\uparrow}
+-v_ka_{-\mathbf k\downarrow}.
+\]
+L'operatore combina coerentemente due possibilit\`a:
+\begin{itemize}
+\item aggiungere un neutrone nello stato $(\mathbf k,\uparrow)$;
+\item togliere il neutrone partner nello stato $(-\mathbf k,\downarrow)$.
+\end{itemize}
+La normalizzazione d\`a
+$\{\gamma_{1k},\gamma^\dagger_{1k}\}=u_k^2+v_k^2=1$:
+si tratta di un'eccitazione \textbf{fermionica}.
+Nel campo medio,
+\[
+K\equiv H_{\rm MF}-\mu_nN_n
+=\sum_{k,i=1,2}E_k\gamma^\dagger_{ik}\gamma_{ik}
++\mathrm{costante},
+\]
+\[
+\boxed{E_k=\sqrt{[\epsilon(k)-\mu_n]^2+|\Delta_k|^2}}.
+\]
+A $T=0$, $\gamma_{ik}|\mathrm{BCS}\rangle=0$ e
+$\gamma^\dagger_{ik}|\mathrm{BCS}\rangle$ crea un'eccitazione
+di energia $E_k$ nel formalismo con energie relative a $\mu_n$.
+\par\medskip
+\textbf{Quasiparticella di Bogoliubov} significa un modo fermionico
+di eccitazione del mezzo superfluido: la sua composizione e la sua
+energia dipendono dallo stato correlato attraverso
+$u_k,v_k,\Delta_k,\mu_n$ e $\epsilon(k)$.
+\end{frame}
+
+\begin{frame}[t]{Un esempio: creare un neutrone spaiato}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Nel singolo blocco consideriamo
+\[
+|\phi_k\rangle=u_k|00\rangle+v_k|11\rangle,\qquad
+|11\rangle=a^\dagger b^\dagger|00\rangle,\qquad
+|10\rangle=a^\dagger|00\rangle,
+\]
+con $u_k,v_k$ reali e $u_k^2+v_k^2=1$.
+Calcoliamo separatamente le due operazioni presenti in
+$\gamma^\dagger_{1k}=u_ka^\dagger-v_kb$:
+\begin{align*}
+a^\dagger|\phi_k\rangle
+&=u_ka^\dagger|00\rangle
++v_k(a^\dagger)^2b^\dagger|00\rangle
+=u_k|10\rangle,\\
+b|\phi_k\rangle
+&=v_kba^\dagger b^\dagger|00\rangle\\
+&=-v_ka^\dagger bb^\dagger|00\rangle
+=-v_k|10\rangle.
+\end{align*}
+Si usano $(a^\dagger)^2=0$, $ba^\dagger=-a^\dagger b$
+e $bb^\dagger|00\rangle=|00\rangle$.
+Le due operazioni raggiungono lo stesso stato finale:
+\[
+\begin{aligned}
+\gamma^\dagger_{1k}|\phi_k\rangle
+&=u_k\bigl(u_k|10\rangle\bigr)
+-v_k\bigl(-v_k|10\rangle\bigr)\\
+&=(u_k^2+v_k^2)|10\rangle
+=\boxed{|10\rangle}.
+\end{aligned}
+\]
+L'aggiunta al blocco vuoto e la rimozione del partner dal blocco doppio
+contribuiscono coerentemente allo stato con \textbf{un neutrone spaiato}.
+L'operatore $\gamma^\dagger$ crea questa eccitazione del riferimento BCS;
+la coppia descrive invece la correlazione presente nel riferimento.
+\end{frame}
+
+\begin{frame}[t]{Numero di neutroni e significato del campo medio}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Nel modello con soli neutroni e interazione $nn$, l'Hamiltoniana
+microscopica conserva il numero totale $N_n$.
+Infatti,
+\[
+[N_n,P_k^\dagger]=2P_k^\dagger,\qquad
+[N_n,P_k]=-2P_k,
+\]
+\[
+\begin{aligned}
+[N_n,H_{\rm int}]
+&=\sum_{kk'}V_{kk'}[N_n,P_k^\dagger P_{k'}]\\
+&=\sum_{kk'}V_{kk'}\left(
+2P_k^\dagger P_{k'}-2P_k^\dagger P_{k'}\right)=0.
+\end{aligned}
+\]
+Nella descrizione di campo medio, invece,
+\[
+[N_n,H_{\rm pair}^{\rm MF}]
+=-2\sum_k(\Delta_kP_k^\dagger-\Delta_k^*P_k)
+\ne0\qquad(\Delta\ne0).
+\]
+\begin{itemize}
+\item Lo stato BCS mette in sovrapposizione settori con diverso numero
+di coppie. I termini $P^\dagger$ e $P$ rappresentano lo scambio di coppie
+con il condensato, che appartiene al sistema.
+\item Nel formalismo gran canonico il potenziale chimico impone
+$\langle N_n\rangle=n_n\mathcal V$: si risolvono insieme
+equazione del numero ed equazione di gap.
+\item Se serve uno stato a numero esatto, si pu\`o proiettare lo stato
+BCS sul settore con $N_n$ fissato.
+\end{itemize}
+{\scriptsize\raggedright
+\textbf{Riferimenti:} Bardeen--Cooper--Schrieffer,
+\href{https://doi.org/10.1103/PhysRev.108.1175}
+{\emph{Theory of Superconductivity}}, Phys.~Rev.~108, 1175 (1957),
+Sec.~II--III;
+Dean--Hjorth-Jensen,
+\href{https://arxiv.org/abs/nucl-th/0210033}
+{\emph{Pairing in nuclear systems: from neutron stars to finite nuclei}},
+Rev.~Mod.~Phys.~75, 607 (2003), Sec.~II.B.\par}
+\end{frame}
