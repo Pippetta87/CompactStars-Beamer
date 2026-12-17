@@ -1,0 +1,250 @@
+% Sei frame Beamer: derivazione dell'energia di condensazione BCS a T=0.
+% Inserire prima di "Energia di condensazione e scala spaziale":
+% il frame originale resta come riepilogo e introduce la lunghezza di coerenza.
+% \input{energia-condensazione-bcs-passaggi-20261216}
+% N(0) indica la densita' di stati per spin, per volume e per energia.
+% V calligrafico e' il volume; V_0>0 e' l'intensita' del kernel attrattivo continuo.
+% Non si aggiungono section/subsection, linkdest o macro del progetto.
+
+\begin{frame}[t]{Energia di condensazione: modello e quantit\`a confrontate}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Usiamo il modello BCS ridotto per un gas uniforme, con spettro normale
+$\epsilon(k)$ assegnato. Poniamo $\Delta_0=\Delta(T=0)>0$ e
+\[
+\xi_k=\epsilon(k)-\mu_n,\qquad
+E_k=\sqrt{\xi_k^2+\Delta_0^2}.
+\]
+Le ipotesi sono:
+\begin{itemize}
+\item attrazione costante nella finestra simmetrica $|\xi_k|<\omega_c$;
+\item gap isotropo e costante nella finestra, nullo fuori;
+\item densit\`a di stati circa costante,
+$N(\xi)\simeq N(0)$, \textbf{per spin, per volume e per energia}.
+\end{itemize}
+Se il kernel continuo vale $-V_0$, con $V_0>0$, nella scatola di volume
+$\mathcal V$ si ha
+\[
+V^{\rm scatola}_{kk'}=-\frac{V_0}{\mathcal V},
+\qquad
+\boxed{C=\frac{\mathcal V\Delta_0^2}{V_0}}.
+\]
+La diagonalizzazione usa $K=H_{\rm MF}-\mu_nN_n$.
+A $T=0$, il potenziale gran canonico \`e
+\[
+\Omega=E-\mu_n\langle N_n\rangle,\qquad
+\delta\Omega=\delta E-\mu_n\,\delta N_n
+\quad\text{alla stessa }\mu_n.
+\]
+Calcoliamo prima $\delta\Omega=\Omega_{\rm SF}-\Omega_{\rm normal}$.
+Verificheremo poi quando coincide con la differenza di energie
+a numero medio fissato.
+\end{frame}
+
+\begin{frame}[t]{Sottrarre lo stato normale: perch\'e serve il termine $C$}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+L'Hamiltoniana di campo medio diagonalizzata \`e
+\[
+K=\sum_{\mathbf k}\left[
+\xi_k-E_k+
+E_k(\gamma^\dagger_{1k}\gamma_{1k}
++\gamma^\dagger_{2k}\gamma_{2k})\right]
++\frac{\mathcal V\Delta_0^2}{V_0}.
+\]
+A $T=0$, il vuoto BCS non contiene quasiparticelle eccitate:
+$\langle\gamma^\dagger_{ik}\gamma_{ik}\rangle=0$. Pertanto
+\[
+\boxed{\Omega_{\rm SF}
+=\sum_{\mathbf k}(\xi_k-E_k)
++\frac{\mathcal V\Delta_0^2}{V_0}}.
+\]
+Nello stato normale, $\Delta=0$ ed $E_k=|\xi_k|$:
+\[
+\Omega_{\rm normal}
+=2\sum_{\xi_k<0}\xi_k
+=\sum_{\mathbf k}(\xi_k-|\xi_k|).
+\]
+Il fattore $2$ nella prima espressione conta i due spin.
+Sottraendo,
+\[
+\boxed{\frac{\delta\Omega}{\mathcal V}
+=\frac{\Delta_0^2}{V_0}
++\frac1{\mathcal V}\sum_{\mathbf k}
+\left(|\xi_k|-\sqrt{\xi_k^2+\Delta_0^2}\right)}.
+\]
+Fuori dalla finestra attiva il gap \`e nullo e i contributi si cancellano.
+\textbf{Il termine $C$ va mantenuto:} \`e costante negli operatori,
+ma dipende da $\Delta_0$ e contribuisce alla differenza di energie.
+\end{frame}
+
+\begin{frame}[t]{Passaggio all'integrale e sua valutazione}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Nella finestra attiva, la somma sui momenti si converte usando
+$N(\xi)\simeq N(0)$:
+\[
+\frac1{\mathcal V}\sum_{\mathbf k}F(\xi_k)
+\longrightarrow N(0)\int_{-\omega_c}^{\omega_c}F(\xi)\,d\xi.
+\]
+Poich\'e $|\xi|-\sqrt{\xi^2+\Delta_0^2}$ \`e pari,
+\[
+\frac{\delta\Omega}{\mathcal V}
+=\frac{\Delta_0^2}{V_0}+2N(0)I,\qquad
+I=\int_0^{\omega_c}
+\left(\xi-\sqrt{\xi^2+\Delta_0^2}\right)d\xi.
+\]
+Il fattore $2$ qui viene dai semintervalli $\xi>0$ e $\xi<0$.
+La primitiva necessaria \`e
+\[
+\int\sqrt{\xi^2+\Delta_0^2}\,d\xi
+=\frac12\left[
+\xi\sqrt{\xi^2+\Delta_0^2}
++\Delta_0^2\operatorname{arsinh}\!\left(\frac{\xi}{\Delta_0}\right)
+\right].
+\]
+Definiamo, per abbreviare,
+\[
+A\equiv\operatorname{arsinh}\!\left(\frac{\omega_c}{\Delta_0}\right)
+=\ln\!\left(
+\frac{\omega_c+\sqrt{\omega_c^2+\Delta_0^2}}{\Delta_0}
+\right).
+\]
+Valutando agli estremi,
+\[
+\boxed{I=\frac12\left[
+\omega_c^2-\omega_c\sqrt{\omega_c^2+\Delta_0^2}
+-\Delta_0^2A\right]}.
+\]
+\end{frame}
+
+\begin{frame}[t]{L'equazione di gap cancella il termine logaritmico}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Dall'integrale appena calcolato,
+\[
+\frac{\delta\Omega}{\mathcal V}
+=\frac{\Delta_0^2}{V_0}
++N(0)\left[
+\omega_c^2-\omega_c\sqrt{\omega_c^2+\Delta_0^2}
+-\Delta_0^2A\right].
+\]
+La soluzione non nulla dell'equazione di gap a $T=0$ soddisfa
+\[
+1=N(0)V_0\int_0^{\omega_c}
+\frac{d\xi}{\sqrt{\xi^2+\Delta_0^2}}
+=N(0)V_0A.
+\]
+Quindi
+\[
+\frac1{V_0}=N(0)A
+\quad\Longrightarrow\quad
+\boxed{\frac{\Delta_0^2}{V_0}-N(0)\Delta_0^2A=0}.
+\]
+Il contributo del termine costante $C/\mathcal V$ cancella
+esattamente il termine logaritmico dell'integrale. Rimane
+\[
+\boxed{\frac{\delta\Omega}{\mathcal V}
+=N(0)\left[
+\omega_c^2-\omega_c\sqrt{\omega_c^2+\Delta_0^2}\right]}.
+\]
+\begin{itemize}
+\item Questa espressione vale nel modello a densit\`a di stati costante,
+con attrazione e gap costanti nella finestra scelta.
+\item Per $\Delta_0>0$ il risultato \`e negativo, poich\'e
+$\sqrt{\omega_c^2+\Delta_0^2}>\omega_c$.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[t]{Accoppiamento debole e convenzione sulla densit\`a di stati}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+Per $g=N(0)V_0\ll1$, la soluzione
+$\Delta_0\simeq2\omega_c e^{-1/g}$ soddisfa $\Delta_0\ll\omega_c$.
+Espandiamo quindi la radice:
+\begin{align*}
+\omega_c\sqrt{\omega_c^2+\Delta_0^2}
+&=\omega_c^2\sqrt{1+\frac{\Delta_0^2}{\omega_c^2}}\\
+&=\omega_c^2+\frac{\Delta_0^2}{2}
++O\!\left(\frac{\Delta_0^4}{\omega_c^2}\right).
+\end{align*}
+Sostituendo nel risultato esatto,
+\[
+\frac{\delta\Omega}{\mathcal V}
+=N(0)\left[
+\omega_c^2-\omega_c^2-\frac{\Delta_0^2}{2}
++O\!\left(\frac{\Delta_0^4}{\omega_c^2}\right)\right],
+\]
+da cui
+\[
+\boxed{\frac{\delta\Omega}{\mathcal V}
+\simeq-\frac12N(0)\Delta_0^2}.
+\]
+\textbf{Il coefficiente dipende dalla convenzione per la densit\`a di stati.}
+Qui $N(0)$ \`e definita per spin. Se un riferimento somma entrambi gli spin,
+\[
+N_{\rm tot}(0)=2N(0)
+\quad\Longrightarrow\quad
+\boxed{\frac{\delta\Omega}{\mathcal V}
+\simeq-\frac14N_{\rm tot}(0)\Delta_0^2}.
+\]
+Le due formule esprimono lo stesso risultato con definizioni diverse
+della densit\`a di stati.
+\end{frame}
+
+\begin{frame}[t]{Da $\delta\Omega$ a $\delta E$: confronto a numero fissato}
+\vspace*{3mm}
+\small\raggedright
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+A $T=0$, alla stessa $\mu_n$,
+\[
+\delta\Omega=\delta E-\mu_n\,\delta N_n.
+\]
+Nel modello con densit\`a di stati costante e finestra simmetrica,
+il pairing non cambia il numero medio alla stessa $\mu_n$.
+Usando le occupazioni per spin
+$\bar n_{\rm SF}=(1-\xi/E)/2$ e
+$\bar n_{\rm normal}=\Theta(-\xi)$, troviamo
+\begin{align*}
+\delta n_n
+&=N(0)\int_{-\omega_c}^{\omega_c}
+\left[1-\frac{\xi}{\sqrt{\xi^2+\Delta_0^2}}
+-2\Theta(-\xi)\right]d\xi\\
+&=N(0)\int_{-\omega_c}^{\omega_c}
+\left[\operatorname{sgn}\xi
+-\frac{\xi}{\sqrt{\xi^2+\Delta_0^2}}\right]d\xi
+=0.
+\end{align*}
+L'integrando \`e dispari: l'aumento di occupazione sopra $\mu_n$
+compensa la diminuzione sotto $\mu_n$.
+Quindi $\delta N_n=\mathcal V\delta n_n=0$ e
+\[
+\boxed{\delta E=\delta\Omega},\qquad
+\boxed{\frac{E_{\rm SF}-E_{\rm normal}}{\mathcal V}
+\simeq-\frac12N(0)\Delta(0)^2}.
+\]
+Il segno negativo esprime il guadagno energetico dello stato superfluido.
+Per uno spettro con densit\`a di stati variabile, il confronto a densit\`a
+fissata richiede anche la soluzione dell'equazione del numero per $\mu_n$.
+\par\medskip
+{\scriptsize\raggedright
+\textbf{Riferimenti:}
+Casalbuoni, \href{https://arxiv.org/pdf/1810.11125}
+{\emph{Lecture Notes on Superconductivity}}, Sec.~III.B,
+eq.~(3.54)--(3.65);
+Bardeen--Cooper--Schrieffer,
+\href{https://doi.org/10.1103/PhysRev.108.1175}
+{\emph{Theory of Superconductivity}}, Phys.~Rev.~108, 1175 (1957),
+eq.~(2.42)--(2.44).\par}
+\end{frame}
